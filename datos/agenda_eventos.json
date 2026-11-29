@@ -63,7 +63,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "22:00",
       "date": "title_day",
       "time": "mec_card",
@@ -154,7 +154,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "16:00",
       "date": "title_days",
       "time": "mec_card",
@@ -230,7 +230,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "19:30",
       "date": "title_day",
       "time": "mec_card",
@@ -243,90 +243,6 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "d5b2cde6df976e60dc8a746c707e316916bfb3d56beb69f22253687d32f615ba"
-  },
-  {
-    "id": "47760",
-    "source": "MEC",
-    "title": "27 y 28 de Noviembre | El Cementerio del Oeste abre sus puertas de noche con visitas guiadas gratuitas",
-    "url": "https://agendatucuman.com.ar/eventos/27-y-28-de-noviembre-el-cementerio-del-oeste-abre-sus-puertas-de-noche-con-visitas-guiadas-gratuitas/",
-    "date_start": "2026-11-27",
-    "date_end": "2026-11-28",
-    "time_start": "20:00",
-    "time_end": "",
-    "start_datetime": "2026-11-27T20:00:00-03:00",
-    "end_datetime": "",
-    "description": "¿Buscás un plan diferente para el fin de semana? El Cementerio del Oeste , una de las necrópolis más antiguas de San Miguel de Tucumán, ofrece visitas guiadas nocturnas el viernes 27 y el sábado 28 de noviembre, a las 20, con entrada libre y gratuita . Los recorridos los organiza la Dirección de Cementerios de la Municipalidad capitalina. Historia, arquitectura y escultura Las visitas invitan a vecinos y turistas a descubrir la riqueza histórica, arquitectónica y escultórica del cementerio ubicado en Asunción 150. Entre bóvedas, mausoleos y obras de arte funerario, el recorrido permite conocer otra cara de la historia tucumana, con el atractivo especial que suma la noche. Sin inscripción y sin cupo Los circuitos nocturnos no requieren inscripción previa y no tienen cupo máximo, así que solo hace falta acercarse a la hora indicada. Además, durante la semana se realizan visitas diurnas de lunes a jueves a las 17. Los días feriados las actividades se suspenden. Recorridos para grupos Los grupos particulares y estudiantiles de al menos 10 personas pueden coordinar recorridos guiados sin costo en días y horarios a convenir. Las consultas se reciben por correo electrónico en cementerios@smt.gob.ar y en la línea 381 646 2344, que también atiende mensajes de WhatsApp. Si nunca recorriste el Cementerio del Oeste, esta es la oportunidad: llevá calzado cómodo, sumá a tu familia o a tus amigos y animate a una visita distinta por uno de los sitios patrimoniales de la ciudad. Resumen Actividad: Visitas guiadas nocturnas al Cementerio del Oeste Fechas: viernes 27 y sábado 28 de noviembre Hora: 20 Lugar: Cementerio del Oeste, Asunción 150, San Miguel de Tucumán Entrada: libre y gratuita, sin inscripción previa ni cupo Consultas y grupos: cementerios@smt.gob.ar – 381 646 2344 Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/visitas-guiadas-nocturnas-cementerio-del-oeste.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Cementerio del Oeste",
-    "address": "Asunción 150, San Miguel de Tucumán, Tucumán, Argentina",
-    "city": "San Miguel de Tucumán",
-    "organizer": "la Dirección de Cementerios de la Municipalidad capitalina",
-    "contact_email": [
-      "cementerios@smt.gob.ar"
-    ],
-    "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Cementerio+del+Oeste%2C+Asunci%C3%B3n+150%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n%2C+Argentina",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-27",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-11-27T20:00:00-03:00",
-        "end_datetime": ""
-      },
-      {
-        "date": "2026-11-28",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T20:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_days",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "20:00",
-      "date": "title_days",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El Cementerio del Oeste ofrece visitas guiadas nocturnas gratuitas para descubrir su historia, arquitectura y esculturas. Los recorridos serán el viernes 27 y sábado 28 de noviembre a las 20 en Asunción 150, San Miguel de Tucumán. La actividad no requiere inscripción previa ni tiene cupo máximo.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "55ec063ea9aaf14d63321e3a0c3c8ea5322aaedf35884c19a4e5d811e3fb77a4"
   },
   {
     "id": "47821",
@@ -391,7 +307,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "21:00",
       "date": "title_day",
       "time": "mec_card",
@@ -468,7 +384,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "21:00",
       "date": "title_day",
       "time": "mec_card",
@@ -546,7 +462,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "21:00",
       "date": "title_day",
       "time": "mec_card",
@@ -623,7 +539,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "21:00",
       "date": "title_day",
       "time": "mec_card",
@@ -701,7 +617,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "22:00",
       "date": "title_day",
       "time": "mec_card",
@@ -790,7 +706,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "22:00",
       "date": "title_days",
       "time": "mec_card",
@@ -803,80 +719,6 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "439c55fa7cee6225df4096eb3441ef52c62668bba9f2e4675de7e57b249b63ab"
-  },
-  {
-    "id": "47728",
-    "source": "MEC",
-    "title": "28 de Noviembre | La Feria Marga llega al Virla con una edición navideña de emprendedores y artesanos",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-la-feria-marga-llega-al-virla-con-una-edicion-navidena-de-emprendedores-y-artesanos/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "14:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T14:00:00-03:00",
-    "end_datetime": "",
-    "description": "¿Ya estás pensando en los regalos de fin de año? El sábado 28 de noviembre, de 14 a 22, el subsuelo del Centro Cultural Virla recibe la Feria Marga en su edición navideña , organizada por Casa Marga junto al centro cultural. Emprendedores de todos los rubros La feria reúne emprendedores de todos los rubros y artesanos locales, con propuestas pensadas para las fiestas: regalos con sentido y hechos con mucho amor, ideales para sorprender y, de paso, apoyar el trabajo de productores tucumanos. Una tarde larga para recorrer Con ocho horas de feria, hay tiempo de sobra para pasear, comparar y elegir sin apuro. Y si te quedás hasta la noche, ese mismo sábado el auditorio del Virla ofrece el concierto «Cuerdas de tres mundos» a las 21. Resumen Evento: Feria Marga, edición navideña Fecha: sábado 28 de noviembre Horario: de 14 a 22 Lugar: Subsuelo del Centro Cultural Virla, 25 de Mayo 265 Propuesta: emprendedores de todos los rubros, artesanos locales y regalos navideños Fuente: Centro Cultural Virla (Instagram @centroculturalvirla), cartelera semanal del 24 al 29 de noviembre.",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/feria-marga-navidena-virla.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Centro Cultural Virla",
-    "address": "25 de Mayo 265 - San Miguel De Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "Casa Marga junto al centro cultural",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "14:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T14:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "14:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre, de 14 a 22, el Centro Cultural Virla (25 de Mayo 265) recibe la Feria Marga en su edición navideña. La actividad reúne a emprendedores y artesanos locales con propuestas de regalos para fin de año.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "eb32291b0fd885cfec8a086980d203f4e935eb1136eaee0090bdf2491051c4fc"
   },
   {
     "id": "47850",
@@ -940,7 +782,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "16:00",
       "date": "title_day",
       "time": "mec_card",
@@ -1017,7 +859,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "17:00",
       "date": "title_day",
       "time": "mec_card",
@@ -1094,7 +936,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "18:00",
       "date": "title_day",
       "time": "mec_card",
@@ -1171,7 +1013,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "18:00",
       "date": "title_day",
       "time": "mec_card",
@@ -1184,80 +1026,6 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "0d93959db76532e56ca150b57cd4a649ef53af8c4f8551fecc9236388c753a6d"
-  },
-  {
-    "id": "47686",
-    "source": "MEC",
-    "title": "28 de Noviembre | Circo, clown y música: la Ranchada Cultural copa La Taberna de Saturno en Yerba Buena",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-circo-clown-y-musica-la-ranchada-cultural-copa-la-taberna-de-saturno-en-yerba-buena/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "19:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T19:00:00-03:00",
-    "end_datetime": "",
-    "description": "El sábado 28 de noviembre, La Taberna de Saturno vuelve a abrir sus puertas a la Ranchada Cultural con una jornada de arte, música, circo y clown junto a artistas y espacios culturales independientes de Tucumán. Desde las 19 h, en Chacho Peñaloza y Pringles, Yerba Buena, con entrada a la gorra. La programación La tarde arranca a las 19 h con Mariposa Naty Díaz (circo). A las 19:40 siguen Los Ensayistas (música); a las 20:15 llega La Valija (clown); a las 21 h toca Nico Malacresta , y a las 21:30 cierra Polaroid . La conducción está a cargo de El Comadreja y la jornada cuenta con la participación de Qoqi Méndez . Más de 20 espacios independientes La Ranchada Cultural reúne a más de 20 espacios independientes en una semana, del 25 al 30 de noviembre, para celebrar y sostener la cultura autogestiva. «Porque lo que el gobierno ignora, la comunidad sostiene», es la consigna que acompaña cada actividad. Un plan para toda la familia Con propuestas de circo y clown en el arranque y música en vivo después, es un buen plan para ir con chicos o con amigos. La entrada es a la gorra: ¡vení a compartir y a bancar el arte independiente! Resumen Evento: Ranchada Cultural en La Taberna de Saturno Fecha: sábado 28 de noviembre Programación: 19 h Mariposa Naty Díaz (circo); 19:40 h Los Ensayistas (música); 20:15 h La Valija (clown); 21 h Nico Malacresta (música); 21:30 h Polaroid (música) Conduce: El Comadreja Lugar: La Taberna de Saturno, Chacho Peñaloza y Pringles, Yerba Buena Entrada: a la gorra Fuente: La Taberna de Saturno (Instagram @latabernadesaturno).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/ranchada-taberna-de-saturno-sabado.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "La Taberna de Saturno",
-    "address": "Chacho Peñaloza y Pringles, Yerba Buena",
-    "city": "Yerba Buena",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Taberna+de+Saturno%2C+Chacho+Pe%C3%B1aloza+y+Pringles%2C+Yerba+Buena%2C+Tucum%C3%A1n%2C+Argentina",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "19:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T19:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "19:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "La Ranchada Cultural llega a La Taberna de Saturno con una jornada familiar de circo, clown y música en vivo de artistas independientes. El evento se realiza el sábado 28 de noviembre desde las 19 h en Chacho Peñaloza y Pringles, Yerba Buena. La entrada es a la gorra.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "564c46c469a91759ca7566ac2c9e82063d097dd1ab95fc16a4cfaae01b883d7a"
   },
   {
     "id": "47826",
@@ -1322,7 +1090,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "19:00",
       "date": "title_day",
       "time": "mec_card",
@@ -1335,82 +1103,6 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "2ff08ea1423e2c0bcd98fbbef467f0a19ad6e405e72b163956e29709d718ac74"
-  },
-  {
-    "id": "47671",
-    "source": "MEC",
-    "title": "28 de Noviembre | «Las olorosas aventuras de William Calderón», un plan teatral para toda la familia en La Colorida",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-las-olorosas-aventuras-de-william-calderon-un-plan-teatral-para-toda-la-familia-en-la-colorida/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "19:30",
-    "time_end": "",
-    "start_datetime": "2026-11-28T19:30:00-03:00",
-    "end_datetime": "",
-    "description": "El sábado de la Ranchada Cultural arranca en familia en La Colorida Teatro con «Las olorosas aventuras de William Calderón» , un espectáculo pensado para grandes y chicos que se presenta el sábado 28 de noviembre a las 19:30 h, en Mendoza 2955. Un espectáculo para toda la familia En escena están Lucas Acevedo y Lucas Ferrán Gómez , con vestuario y espacio escénico de Patricia Mariscal y dirección de Máximo Gómez . Una propuesta de humor y aventuras para compartir con los más chicos en el comienzo de la noche del sábado. Parte de la Ranchada Cultural La función integra la grilla de La Colorida para la Ranchada Cultural, el movimiento autogestivo de artistas y espacios independientes de Tucumán que del 25 al 30 de noviembre propone funciones a la gorra en distintas salas de la provincia. Reservá tu lugar La entrada es a la gorra y se puede reservar por WhatsApp al 3815754143. Llevá a los chicos y disfrutá de una tarde-noche de teatro en familia. ¡Los esperan! Resumen Obra: «Las olorosas aventuras de William Calderón» Actuaciones: Lucas Acevedo y Lucas Ferrán Gómez Vestuario y espacio escénico: Patricia Mariscal Dirección: Máximo Gómez Fecha: sábado 28 de noviembre Hora: 19:30 h Lugar: La Colorida Teatro, Mendoza 2955, San Miguel de Tucumán Entrada: a la gorra (reservas por WhatsApp al 3815754143) Público: toda la familia Fuente: La Colorida Teatro (Instagram @lacoloridateatro).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/colorida-s8.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "La Colorida Teatro",
-    "address": "Mendoza 2955, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [
-      "3815754143"
-    ],
-    "categories": [
-      "Teatro"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Colorida+Teatro%2C+Mendoza+2955%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "19:30",
-        "time_end": "",
-        "start_datetime": "2026-11-28T19:30:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "19:30",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 19:30 h se presenta la obra familiar Las olorosas aventuras de William Calderón en La Colorida Teatro, ubicada en Mendoza 2955, San Miguel de Tucumán. Esta propuesta de humor y aventuras forma parte de la Ranchada Cultural. La entrada es a la gorra y se requiere reserva previa por WhatsApp al 3815754143.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "402e8775eb9cfd7a918dfed7a4a39c1edd1803c643d8e161632a0c1f23658a62"
   },
   {
     "id": "47819",
@@ -1475,7 +1167,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "20:00",
       "date": "title_day",
       "time": "mec_card",
@@ -1488,80 +1180,6 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "7141d202bf46b833d4eaad1cf08d2d65f42337dd547b7425bb2e887b67b67d32"
-  },
-  {
-    "id": "47680",
-    "source": "MEC",
-    "title": "28 de Noviembre | Jorge Figueroa expone «Chimeneas», una mirada artística y política sobre los ingenios tucumanos",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-jorge-figueroa-expone-chimeneas-una-mirada-artistica-y-politica-sobre-los-ingenios-tucumanos/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "20:00",
-    "time_end": "23:00",
-    "start_datetime": "2026-11-28T20:00:00-03:00",
-    "end_datetime": "2026-11-28T23:00:00-03:00",
-    "description": "Las chimeneas de los ingenios, esos «obeliscos de la industria» que marcan el paisaje tucumano, son las protagonistas de «Chimeneas» , la propuesta de Jorge Figueroa que se presenta el sábado 28 de noviembre de 20 a 23 h en el Teatro Puerto Libertad , Las Piedras 1850, en el marco de la Ranchada Cultural . Videoperformance, fotoperformance y fotografías La exposición reúne imágenes de chimeneas de tres ingenios, una videoperformance, fotoperformance y fotografías que dan cuenta de su carácter político y artístico. Figueroa trabajó en diferentes chimeneas de ingenios, e incluso en la de la cerámica Mata, explorando el adentro y el afuera, el centro y el margen. Memoria de una provincia El trabajo comenzó hace años por un interés en las formas, las columnas, el arte y la arquitectura, y luego se cruzó con la nostalgia por la llamada modernidad perdida: la prosperidad que concluyó con el cierre de 11 ingenios en la provincia entre 1966 y 1968, una decisión de la dictadura de Juan Carlos Onganía que por estos días cumple 60 años. Una cita con el arte contemporáneo Si te interesan la fotografía, la performance y la historia tucumana, acercate el sábado a Puerto Libertad y recorré esta muestra que dialoga con nuestra identidad. Resumen Propuesta: «Chimeneas», de Jorge Figueroa (videoperformance, fotoperformance y fotografías) Fecha: sábado 28 de noviembre Horario: de 20 a 23 h Lugar: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Marco: Ranchada Cultural 2026 Fuente: Teatro Puerto Libertad (Instagram @teatropuertolibertad_).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/chimeneas-jorge-figueroa.webp",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Puerto Cultural Libertad",
-    "address": "Las Piedras 1850",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Puerto+Cultural+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "20:00",
-        "time_end": "23:00",
-        "start_datetime": "2026-11-28T20:00:00-03:00",
-        "end_datetime": "2026-11-28T23:00:00-03:00"
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": true
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "20:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre, de 20 a 23 h, se presenta Chimeneas, una exposición artística y política de Jorge Figueroa en el Teatro Puerto Libertad, ubicado en Las Piedras 1850. La muestra incluye videoperformance, fotoperformance y fotografías sobre los ingenios tucumanos en el marco de la Ranchada Cultural.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "6a20a9534bd5149c50dec0acf33e7e583ffa4cda856127658b7f2938c663e787"
   },
   {
     "id": "47812",
@@ -1625,7 +1243,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "20:00",
       "date": "title_day",
       "time": "mec_card",
@@ -1638,228 +1256,6 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "08832939eacc99e908ef41e7b68aa140e5f6494fd66a21d0297e880637a78aa1"
-  },
-  {
-    "id": "47732",
-    "source": "MEC",
-    "title": "28 de Noviembre | «Imagina: cada página, un nuevo mundo»: la Escuela de Danzas Andrea Gómez presenta su gala en el Teatro Alberdi",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-imagina-cada-pagina-un-nuevo-mundo-la-escuela-de-danzas-andrea-gomez-presenta-su-gala-en-el-teatro-alberdi/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "20:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T20:00:00-03:00",
-    "end_datetime": "",
-    "description": "El sábado 28 de noviembre, a las 20, la Sala Mayor del Teatro Alberdi recibe la gala show «Imagina: cada página, un nuevo mundo» , de la Escuela de Danzas Andrea Gómez . Un viaje entre páginas Como anticipa su nombre, la gala propone recorrer distintos mundos a través de la danza, con cada cuadro como una nueva página. Es la gran cita de fin de año de la escuela para mostrar el trabajo de sus alumnos en uno de los escenarios más emblemáticos de Tucumán. Entradas Las entradas se consiguen en la web de Mi Entrada Digital o en la boletería del teatro, que atiende martes, jueves y sábado de 10 a 13 y de 18 a 21, y el sábado también de 17 a 20. Una noche para aplaudir Si tenés familia o amigos en la escuela, o te gusta la danza, el sábado tenés una cita en el Alberdi. ¡Sacá tu entrada con tiempo! Resumen Espectáculo: gala show «Imagina: cada página, un nuevo mundo» Escuela: Escuela de Danzas Andrea Gómez Fecha: sábado 28 de noviembre Hora: 20 Lugar: Teatro Alberdi (Sala Mayor), Jujuy y Crisóstomo Álvarez Entradas: Mi Entrada Digital y boletería del teatro Fuentes: Teatro Alberdi (Instagram @teatroalberdi_oficial), agenda semanal del 24 al 29 de noviembre.",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/imagina-escuela-andrea-gomez-alberdi.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Teatro Alberdi",
-    "address": "Jujuy 92, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Alberdi%2C+Jujuy+92%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T20:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "20:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 20, la Escuela de Danzas Andrea Gómez presenta su gala show «Imagina: cada página, un nuevo mundo» en la Sala Mayor del Teatro Alberdi, ubicado en Jujuy 92. Las entradas se pueden adquirir en la web de Mi Entrada Digital o en la boletería del teatro.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "3897bcd23b3a3d48a7b12b4f9e55c44723369693d7dc8157c16a2d4dbf42f454"
-  },
-  {
-    "id": "47682",
-    "source": "MEC",
-    "title": "28 de Noviembre | «Ese Palomo Herido» lleva la poesía de Lorca y la música en vivo a El Atelier",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-ese-palomo-herido-lleva-la-poesia-de-lorca-y-la-musica-en-vivo-a-el-atelier/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "20:30",
-    "time_end": "",
-    "start_datetime": "2026-11-28T20:30:00-03:00",
-    "end_datetime": "",
-    "description": "La poesía de Federico García Lorca se hace teatro en «Ese Palomo Herido» , la obra de Rafael Nofal que se presenta el sábado 28 de noviembre a las 20:30 h en El Atelier Espacio Cultural , Av. Mate de Luna 2930, como parte de la Ranchada Cultural 2026 . Una actriz entre la poesía y las anécdotas En escena, una actriz entra y sale de la poesía lorquiana a través de diversas anécdotas, acompañada por música en vivo. Una propuesta íntima que recorre los textos del poeta granadino desde la emoción y el humor de lo cotidiano. Un homenaje con sello tucumano La obra lleva la firma de Rafael Nofal, uno de los nombres más queridos del teatro tucumano, y se suma a la grilla de la Ranchada Cultural, el movimiento autogestivo de artistas y espacios independientes que del 25 al 30 de noviembre propone funciones a la gorra en toda la provincia. Espectáculo a la gorra La función es a la gorra. Si te gusta la poesía, el teatro y la música en vivo, el sábado tenés una cita en El Atelier. ¡Te esperan! Resumen Obra: «Ese Palomo Herido», de Rafael Nofal, con textos de Federico García Lorca Fecha: sábado 28 de noviembre Hora: 20:30 h Lugar: El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán Entrada: a la gorra Marco: Ranchada Cultural 2026 Fuente: El Atelier Espacio Cultural (Instagram @elatelierespaciocultural).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/ese-palomo-herido-el-atelier.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "El Atelier Espacio Cultural",
-    "address": "Av. Mate de Luna 2930, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Teatro"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=El+Atelier+Espacio+Cultural%2C+Av.+Mate+de+Luna+2930%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "20:30",
-        "time_end": "",
-        "start_datetime": "2026-11-28T20:30:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "20:30",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 20:30 h, El Atelier Espacio Cultural ubicado en Av. Mate de Luna 2930, San Miguel de Tucumán, presenta la obra teatral «Ese Palomo Herido». La propuesta combina la poesía de Federico García Lorca, música en vivo y anécdotas en el marco de la Ranchada Cultural 2026. La función es a la gorra.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "f0c5f9486a47ca3b8ba3e351174da6df2e2b939a5dbe9281accf576a93c78073"
-  },
-  {
-    "id": "47679",
-    "source": "MEC",
-    "title": "28 de Noviembre | Malamba y Kimsa Juy comparten escenario en el Teatro Puerto Libertad",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-malamba-y-kimsa-juy-comparten-escenario-en-el-teatro-puerto-libertad/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "La música también es parte de la Ranchada Cultural . El sábado 28 de noviembre a las 21 h, el Teatro Puerto Libertad recibe a Malamba y Kimsa Juy en una noche compartida, en Las Piedras 1850, San Miguel de Tucumán. Dos propuestas en una misma noche Malamba y Kimsa Juy se suben al mismo escenario para una velada musical dentro de la programación de la Ranchada Cultural, que durante esa semana llena de actividades a los espacios independientes de la provincia. La Ranchada Cultural La Ranchada Cultural es un movimiento autogestivo de artistas, trabajadores de la cultura y espacios independientes de Tucumán que, del 25 al 30 de noviembre, organiza funciones, recitales y muestras para visibilizar la importancia del trabajo cultural independiente. Puerto Libertad suma varias propuestas a la grilla de ese sábado. Entrada libre y a la gorra La entrada es libre y a la gorra. Si buscás un plan musical para el sábado a la noche, acercate a Puerto Libertad y disfrutá de estas dos propuestas en vivo. Resumen Artistas: Malamba y Kimsa Juy Fecha: sábado 28 de noviembre Hora: 21 h Lugar: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entrada: libre y a la gorra Marco: Ranchada Cultural 2026 Fuente: Teatro Puerto Libertad (Instagram @teatropuertolibertad_).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/malamba-kimsa-juy-puerto-libertad.webp",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Puerto Cultural Libertad",
-    "address": "Las Piedras 1850",
-    "city": "San Miguel de Tucumán",
-    "organizer": "funciones, recitales y muestras para visibilizar la importancia del trabajo cultural independiente",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Puerto+Cultural+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "Malamba y Kimsa Juy se presentan en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, en el marco de la Ranchada Cultural. El espectáculo musical será el sábado 28 de noviembre a las 21 horas. La entrada es libre y a la gorra.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "22a5afe0e1731d268548133cebe588ed6e63d29f412d2c254997b686fa7d7ade"
   },
   {
     "id": "47822",
@@ -1923,7 +1319,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "21:00",
       "date": "title_day",
       "time": "mec_card",
@@ -1936,527 +1332,6 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "91335cbc19591f5330b644aed901c2dcac3d825450f84d287ea1cd553b7d040d"
-  },
-  {
-    "id": "47729",
-    "source": "MEC",
-    "title": "28 de Noviembre | «Cuerdas de tres mundos» une violín, arpa y guitarra en un viaje por la música latinoamericana en el Virla",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-cuerdas-de-tres-mundos-une-violin-arpa-y-guitarra-en-un-viaje-por-la-musica-latinoamericana-en-el-virla/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "Rusia, Países Bajos y Argentina se encuentran en un mismo escenario: el sábado 28 de noviembre, a las 21, el auditorio del Centro Cultural Virla recibe al ensamble «Cuerdas de tres mundos» . Quiénes son El trío está integrado por Marianna Kazakova en violín (Rusia), Ineke Herstel en arpa (Países Bajos) y Daniel Pascual en guitarra (Argentina). Juntos proponen un encuentro musical entre tradiciones, paisajes y culturas. Un recorrido por América Latina El concierto ofrece un recorrido por la música popular y folclórica de América Latina, con la mirada particular que aporta esta combinación de instrumentos y orígenes. La noche contará con José Décima como artista invitado y la participación especial de Rafael Segovia en danza. Entradas Las anticipadas cuestan $12.000 y se pueden reservar al 381 557 5534. Una propuesta distinta y muy cálida para el sábado por la noche: ¡no te la pierdas! Resumen Concierto: «Cuerdas de tres mundos» Integrantes: Marianna Kazakova (violín), Ineke Herstel (arpa), Daniel Pascual (guitarra) Invitados: José Décima; participación especial de Rafael Segovia (danza) Fecha: sábado 28 de noviembre Hora: 21 Lugar: Auditorio del Centro Cultural Virla, 25 de Mayo 265 Entradas: anticipadas $12.000 (381 557 5534) Fuente: Centro Cultural Virla (Instagram @centroculturalvirla), cartelera semanal del 24 al 29 de noviembre.",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/cuerdas-de-tres-mundos-virla.jpg",
-    "price": 12000.0,
-    "currency": "ARS",
-    "is_free": false,
-    "location": "Centro Cultural Virla",
-    "address": "25 de Mayo 265 - San Miguel De Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [
-      "000 (381 557"
-    ],
-    "categories": [
-      "Musica"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El ensamble Cuerdas de tres mundos presenta un concierto de música popular y folclórica latinoamericana con violín, arpa y guitarra. La cita es el sábado 28 de noviembre a las 21 en el auditorio del Centro Cultural Virla, ubicado en 25 de Mayo 265. Las entradas anticipadas cuestan 12.000 pesos y se pueden reservar al 381 557 5534.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "87ffd81b7ed7f32f21a78ea8d39923273054ba432944d3b5c280abeee2afdb8b"
-  },
-  {
-    "id": "47684",
-    "source": "MEC",
-    "title": "28 de Noviembre | «El Día del Enemigo»: Ayahuasca, Brahmans y Carola Mabel ponen rock a La Gesta Cultural",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-el-dia-del-enemigo-ayahuasca-brahmans-y-carola-mabel-ponen-rock-a-la-gesta-cultural/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "El rock tucumano tiene una cita el sábado 28 de noviembre a las 21 h en La Gesta Cultural , Av. Alem 747. Bajo el nombre de «El Día del Enemigo» , Ayahuasca , Brahmans y Carola Mabel comparten una noche de canciones nuevas y algunas viejas. Tres bandas, una sola noche Ayahuasca promete un repertorio que mezcla canciones nuevas con algunas de siempre, y para Brahmans será la última fecha de 2026 en Tucumán. Completa la grilla Carola Mabel, que se suma a la invitación para compartir escenario con las otras dos bandas. Rock en La Gesta La Gesta Cultural, el espacio cooperativo de calle Alem que combina arte, gastronomía y comunidad, vuelve a abrir sus puertas a la escena local para una noche de rock en vivo. Entradas anticipadas Las entradas anticipadas cuestan $15.000 con consumición y se consiguen en La Rockería, en Norteticket o por mensaje privado a las bandas. Si sos de los que no se pierden una fecha del rock tucumano, agendá este sábado. Resumen Evento: El Día del Enemigo Bandas: Ayahuasca, Brahmans y Carola Mabel Fecha: sábado 28 de noviembre Hora: 21 h Lugar: La Gesta Cultural, Av. Alem 747, San Miguel de Tucumán Entradas: anticipadas $15.000 con consumición (La Rockería, Norteticket y por mensaje privado) Fuentes: La Gesta Cultural (Instagram @lagestacultural) y publicaciones de Ayahuasca y Brahmans.",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/dia-del-enemigo-ayahuasca-brahmans-carola-mabel.jpg",
-    "price": 15000.0,
-    "currency": "ARS",
-    "is_free": false,
-    "location": "La Gesta Cultural",
-    "address": "Av. Alem 747, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Gesta+Cultural%2C+Av.+Alem+747%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 21 h, La Gesta Cultural (Av. Alem 747, San Miguel de Tucumán) recibe el festival de rock «El Día del Enemigo» con las bandas Ayahuasca, Brahmans y Carola Mabel. Las entradas anticipadas cuestan $15.000 con consumición e incluyen acceso a la última fecha del año en la provincia para Brahmans. Se pueden conseguir en La Rockería, Norteticket o por mensaje privado a las bandas.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "74d8e85095185397d7b480452f756858b404a0f00460c7415b492fcb747f446d"
-  },
-  {
-    "id": "47677",
-    "source": "MEC",
-    "title": "28 de Noviembre | «Leyendas del Viejo Timbó», una obra para todo público en Casa Luján",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-leyendas-del-viejo-timbo-una-obra-para-todo-publico-en-casa-lujan/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "El sábado 28 de noviembre a las 21 h, Casa Luján suma a su cartelera de la Ranchada Cultural la obra «Leyendas del Viejo Timbó» , una propuesta para todo público que se presenta en Saavedra 74 con entrada libre y salida a la gorra. Leyendas para compartir «Leyendas del Viejo Timbó» es una obra apta para todo público, con una duración aproximada de 40 minutos. Una buena opción para ir en familia o con amigos y disfrutar de una noche de teatro independiente en una de las salas más activas de la ciudad. Casa Luján en la Ranchada Cultural Durante la semana del 25 al 29 de noviembre, Casa Luján presenta una función por día en el marco de la Ranchada Cultural, un movimiento autogestivo de la comunidad teatral tucumana que busca visibilizar la situación de las salas y grupos independientes y reclamar el cumplimiento de las leyes vigentes. Entrada libre, salida a la gorra No hace falta comprar entrada: se paga a la gorra, a la salida. Acercate el sábado y sumá tu apoyo al teatro independiente tucumano. Resumen Obra: «Leyendas del Viejo Timbó» Público: todo público (duración aproximada: 40 minutos) Fecha: sábado 28 de noviembre Hora: 21 h Lugar: Casa Luján, Saavedra 74, San Miguel de Tucumán Entrada: libre, salida a la gorra Marco: Ranchada Cultural 2026 Fuente: Casa Luján Teatro (Instagram @casalujan.teatro).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/casalujan-s5.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Casa Luján Centro Cultural Alternativo",
-    "address": "Saavedra 74, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Teatro"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+Luj%C3%A1n+Centro+Cultural+Alternativo%2C+Saavedra+74%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 21 h se presentará la obra «Leyendas del Viejo Timbó» en Casa Luján, ubicada en Saavedra 74, San Miguel de Tucumán. Esta propuesta familiar de teatro independiente tiene una duración de 40 minutos y forma parte del movimiento Ranchada Cultural. La entrada es libre con salida a la gorra.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "f9ffbe15967eac3f80f0b33a81e15ee5a6fdc1d64f3dd8e73fbd2dfc01e3e886"
-  },
-  {
-    "id": "47595",
-    "source": "MEC",
-    "title": "Del 20 al 28 de Noviembre | El grupo de teatro de niños del Ente Cultural presenta «La Patria Necesita de estos Locos» en el Teatro Orestes Caviglia",
-    "url": "https://agendatucuman.com.ar/eventos/del-20-al-28-de-noviembre-el-grupo-de-teatro-de-ninos-del-ente-cultural-presenta-la-patria-necesita-de-estos-locos-en-el-teatro-orestes-caviglia/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "La historia del General José de San Martín sube al escenario de la mano de los más chicos. El grupo de teatro de niños del Ente Cultural de Tucumán presenta «La Patria Necesita de estos Locos» , de Nicolás Aráoz, con funciones el 20, 21, 27 y 28 de noviembre a las 21 h en el Teatro Orestes Caviglia (San Martín 251). La vida de San Martín contada por niños La obra recorre la vida del Libertador desde su infancia hasta su muerte, en un relato que combina historia, emoción y el entusiasmo de un elenco infantil que se luce sobre el escenario. Una propuesta ideal para ir en familia y acercar a chicos y grandes a uno de los grandes héroes de nuestra historia. Un elenco numeroso y un gran equipo detrás En escena actúan Florencia Rojo, Briana Lucero, Amanda Girbau, Lisa Mirkin, Guillermina Moroni, Florentina Guzmán, Valentín Lorenzo Minué, Luisa Flores Guerra, Gerónimo Suárez, Emma Gutierrez, Augusto Grondona, Salvador Armanini, Luján Sanchez, Felipe Prado Maldonado, Corina Armanini, Alma Salas Barber, Máximo Canducci y Eva Rodriguez Vaisblat. La música original es de Fernando Flores Blasco, el diseño de vestuario de Elizabeth Cárdenas y la dirección general de Lilian Mirkin, acompañados por un amplio equipo técnico de operación, utilería y asistencia de escena. Entradas con promoción 2×1 La entrada general cuesta $10.000 con promoción 2×1. Se consiguen en la boletería del teatro y online a través de la ticketera oficial de Cultura de Tucumán (Entradanet). Elegí tu fecha y no te pierdas esta puesta llena de compromiso y talento local. Resumen Obra: «La Patria Necesita de estos Locos», de Nicolás Aráoz Elenco: Grupo de teatro de niños del Ente Cultural de Tucumán Fechas: 20, 21, 27 y 28 de noviembre Horario: 21 h Lugar: Teatro Orestes Caviglia, San Martín 251 Entradas: $10.000 con promoción 2×1, en boletería y en culturadetucuman.entradanet.com Dirección general: Lilian Mirkin Fuente: Ente Cultural de Tucumán.",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/ente_patria_locos.jpg",
-    "price": 10000.0,
-    "currency": "ARS",
-    "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Teatro"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "",
-        "score": 0
-      },
-      "overall": 0.78
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El grupo de teatro de niños del Ente Cultural presenta la obra histórica La Patria Necesita de estos Locos en el Teatro Orestes Caviglia, ubicado en San Martín 251. Las funciones serán los días 20, 21, 27 y 28 de noviembre a las 21 h. Las entradas generales cuestan $10.000 con promoción 2×1 y se pueden adquirir en la boletería del teatro o en la plataforma Entradanet.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "42a7fcc173f7f9c6a9d6477d5cd24825daec0e8573c67cde876d79120a849150"
-  },
-  {
-    "id": "47741",
-    "source": "MEC",
-    "title": "28 de Noviembre | La Morrigan presenta una noche de impro experimental a la gorra en La Veleta",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-la-morrigan-presenta-una-noche-de-impro-experimental-a-la-gorra-en-la-veleta/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "21:30",
-    "time_end": "",
-    "start_datetime": "2026-11-28T21:30:00-03:00",
-    "end_datetime": "",
-    "description": "El sábado 28 de noviembre, a las 21:30, La Veleta Espacio Cultural recibe a La Morrigan con una función de impro experimental , con Valentina Odo y Chino Vega . Teatro que nace en el momento La improvisación propone escenas que se construyen en vivo, sin guion previo, a partir del juego y la complicidad con el público. En clave experimental, cada función es única e irrepetible. En el marco de la Ranchada Cultural La actividad forma parte de la Ranchada Cultural , que del 25 al 30 de noviembre reúne a artistas, trabajadores de la cultura, colectivos y espacios independientes de Tucumán bajo la consigna «lo que el gobierno ignora, la comunidad sostiene». A la gorra La entrada es a la gorra. Un plan distinto para el sábado a la noche: ¡dejate sorprender y bancá el teatro independiente! Resumen Espectáculo: La Morrigan, impro experimental Con: Valentina Odo y Chino Vega Fecha: sábado 28 de noviembre Hora: 21:30 Lugar: La Veleta Espacio Cultural, Crisóstomo Álvarez 124 Entrada: a la gorra Fuente: La Veleta Espacio Cultural (Instagram @la_veleta_).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/la-morrigan-impro-experimental-la-veleta.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "La Veleta Espacio Cultural",
-    "address": "Crisóstomo Álvarez 124, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Teatro"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Veleta+Espacio+Cultural%2C+Cris%C3%B3stomo+%C3%81lvarez+124%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "21:30",
-        "time_end": "",
-        "start_datetime": "2026-11-28T21:30:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "21:30",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 21:30, La Morrigan presenta una función de impro experimental con Valentina Odo y Chino Vega en La Veleta Espacio Cultural, ubicado en Crisóstomo Álvarez 124. Esta actividad forma parte de la Ranchada Cultural y la entrada es a la gorra.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "5294f9150aee26959b90b989bac6c82b97a82af4c1faa58c4f51d6301d59af01"
-  },
-  {
-    "id": "47672",
-    "source": "MEC",
-    "title": "28 de Noviembre | «El sueño de los Serbios», de Nicolás Aráoz, cierra el sábado de la Ranchada en La Colorida",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-el-sueno-de-los-serbios-de-nicolas-araoz-cierra-el-sabado-de-la-ranchada-en-la-colorida/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "21:30",
-    "time_end": "",
-    "start_datetime": "2026-11-28T21:30:00-03:00",
-    "end_datetime": "",
-    "description": "La noche del sábado en La Colorida Teatro cierra con «El sueño de los Serbios» , la obra de Nicolás Aráoz que se presenta el sábado 28 de noviembre a las 21:30 h en Mendoza 2955, como parte de la programación de la Ranchada Cultural . Una obra de Nicolás Aráoz La propuesta lleva la firma del dramaturgo tucumano Nicolás Aráoz y llega de la mano de Grupo Tajo . Es la segunda función del sábado en la sala, que ese día abre a las 19:30 h con «Las olorosas aventuras de William Calderón». La Ranchada Cultural, en todas las salas Del 25 al 30 de noviembre, la Ranchada Cultural reúne a artistas, trabajadores de la cultura y espacios independientes de Tucumán en una semana de funciones a la gorra, con el objetivo de visibilizar la situación de las salas y grupos de teatro independiente. Un cierre de sábado con teatro Si buscás una salida distinta para el sábado a la noche, esta función es una gran opción. La entrada es a la gorra: acercate a La Colorida y acompañá al teatro independiente tucumano. Resumen Obra: «El sueño de los Serbios» Autor: Nicolás Aráoz Fecha: sábado 28 de noviembre Hora: 21:30 h Lugar: La Colorida Teatro, Mendoza 2955, San Miguel de Tucumán Entrada: a la gorra Marco: Ranchada Cultural 2026 Fuente: La Colorida Teatro (Instagram @lacoloridateatro).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/colorida-s9.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "La Colorida Teatro",
-    "address": "Mendoza 2955, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Teatro"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Colorida+Teatro%2C+Mendoza+2955%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "21:30",
-        "time_end": "",
-        "start_datetime": "2026-11-28T21:30:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "21:30",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 21:30 h, La Colorida Teatro (Mendoza 2955) presenta la obra El sueño de los Serbios, escrita por Nicolás Aráoz y del Grupo Tajo. La función forma parte de la Ranchada Cultural. La entrada es a la gorra.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "7d94bd56cbd5dbb9d990b4446cffbf1d1f51a3e02edfd3c864b5dea4a520464e"
-  },
-  {
-    "id": "47838",
-    "source": "MEC",
-    "title": "28 de Noviembre | El Ciclo Kino Federal proyecta «Gotteskinder», cine alemán gratis en el Espacio INCAA Tucumán",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-el-ciclo-kino-federal-proyecta-gotteskinder-cine-aleman-gratis-en-el-espacio-incaa-tucuman/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "El cine alemán tiene su lugar en la agenda tucumana. El sábado 28 de noviembre , a las 22 , el Ciclo Kino Federal proyecta «Gotteskinder» , de Frauke Lodders , en la Sala Hynes O’Connor del Espacio INCAA Tucumán , con entrada libre y gratuita . De qué se trata «Gotteskinder» sigue a dos hermanos criados en una familia conservadora que enfrentan una crisis cuando sus verdaderas identidades y deseos chocan con los valores tradicionales que les inculcaron sus padres. Un drama sobre la fe, la familia y la libertad de ser quien uno es. Una película alemana por mes Kino Federal es un ciclo que recorre distintas ciudades de la Argentina con una selección de películas del archivo cinematográfico del Goethe-Institut Buenos Aires , a razón de un título por mes. En Tucumán se presenta en el Espacio INCAA, que gestiona el Ente Cultural de Tucumán, y es una oportunidad para acceder a producciones europeas que no suelen llegar a las salas comerciales. Un plan distinto para el sábado Si te gusta el cine de autor y querés cerrar el sábado con una historia intensa, acercate a la sala. La entrada es gratuita, así que conviene llegar con tiempo. Resumen Película: «Gotteskinder», de Frauke Lodders Ciclo: Kino Federal – Una película alemana por mes Fecha: sábado 28 de noviembre Hora: 22 Lugar: Espacio INCAA Tucumán – Sala Hynes O’Connor Entrada: libre y gratuita Fuente: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/gotteskinder-incaa.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Espacio INCAA – Sala Hynes O'Connor",
-    "address": "San Martín 251",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Cine",
-      "Gratis"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Espacio+INCAA+%E2%80%93+Sala+Hynes+O%27Connor%2C+San+Mart%C3%ADn+251%2C+Tucum%C3%A1n%2C+Argentina",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 22 se proyectará el drama alemán Gotteskinder en el marco del Ciclo Kino Federal. La función será en la Sala Hynes O'Connor del Espacio INCAA Tucumán, ubicada en San Martín 251. La entrada es libre y gratuita.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "0d1b6520ad7a2a5f3ad26d40fdbd761f2809325a664cb60928390426325ab262"
   },
   {
     "id": "47810",
@@ -2521,7 +1396,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "22:00",
       "date": "title_day",
       "time": "mec_card",
@@ -2599,7 +1474,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "22:00",
       "date": "title_day",
       "time": "mec_card",
@@ -2612,154 +1487,6 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "b253b4efa5a7d247f018a71e88f504482497dd0f02b75f985d97e1655b041c9c"
-  },
-  {
-    "id": "47758",
-    "source": "MEC",
-    "title": "28 de Noviembre | Lourdes Brito encabeza una noche de peña folklórica en El Cardón con artistas invitados",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-lourdes-brito-encabeza-una-noche-de-pena-folklorica-en-el-cardon-con-artistas-invitados/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "El sábado 28 de noviembre, a las 22, Peña El Cardón abre sus puertas para una nueva peña folklórica con Lourdes Brito como artista principal. La cantante estará acompañada por un grupo de invitados que asegura una noche larga de folclore en vivo en el corazón de San Miguel de Tucumán. Lourdes Brito, la voz de la noche Lourdes Brito será la encargada de encabezar la velada con un repertorio de raíz folklórica, ideal para quienes disfrutan de escuchar, cantar y bailar en una peña de las de antes. Artistas invitados La grilla se completa con Gero Solohaga , Ale González , Joaquín Ibáñez y Sol Villavicencio , que sumarán sus voces y estilos para darle variedad a la noche y mantener el ambiente arriba hasta el final. Cierre del fin de semana en El Cardón La peña del sábado completa la propuesta de fin de semana del patio de comidas y peña, que el viernes 27 tiene el tributo de Juan Carlos de la Rosa a Hernán Figueroa Reyes. Con comidas regionales y música en vivo, es una opción perfecta para salir con amigos o en familia: reservá tu lugar, preparate para el pañuelo y vení a vivir el folclore tucumano. Resumen Espectáculo: Peña folklórica con Lourdes Brito Invitados: Gero Solohaga, Ale González, Joaquín Ibáñez y Sol Villavicencio Fecha: sábado 28 de noviembre Hora: 22 Lugar: Peña El Cardón, Las Heras 50, San Miguel de Tucumán Fuente: Patio de Comidas El Cardón (Instagram @elcardonpatiodecomidas).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/lourdes-brito-pena-folklorica-el-cardon.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Peña El Cardón",
-    "address": "Las Heras 50, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+El+Card%C3%B3n%2C+Las+Heras+50%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El sábado 28 de noviembre a las 22 se realizará una peña folklórica encabezada por Lourdes Brito en la Peña El Cardón, ubicada en Las Heras 50, San Miguel de Tucumán. La velada contará con la participación de los artistas invitados Gero Solohaga, Ale González, Joaquín Ibáñez y Sol Villavicencio.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "754428065be06d959ad6b1b04a877c06ced3241bf3c5c1f703bdd138e462ca10"
-  },
-  {
-    "id": "47828",
-    "source": "MEC",
-    "title": "28 de Noviembre | Sábado Campero en La Escondida con Benjamín Jiménez, Juan Ángel, Miguel Aragón y Wakallas",
-    "url": "https://agendatucuman.com.ar/eventos/28-de-noviembre-sabado-campero-en-la-escondida-con-benjamin-jimenez-juan-angel-miguel-aragon-y-wakallas/",
-    "date_start": "2026-11-28",
-    "date_end": "2026-11-28",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-11-28T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "El sábado se viste de poncho y sombrero en La Escondida . La peña tucumana de la calle Miguel Lillo propone un Sábado Campero el 28 de noviembre , desde las 22 , con una grilla bien folclórica para cerrar la semana entre zambas, chacareras y guitarreada. Quiénes suben al escenario La cartelera de la noche reúne a Benjamín Jiménez , Juan Ángel , Miguel Aragón y el grupo Wakallas . Cada uno aporta su estilo dentro del cancionero de raíz, en una velada pensada para escuchar, cantar a coro y salir a bailar entre las mesas. Una peña con identidad propia La Escondida, que se define como un lugar de «encuentro, tradición y amistad», abre jueves, viernes y sábados con su fórmula de bar, peña y guitarreada. El espacio, ubicado en Miguel Lillo 234 , en San Miguel de Tucumán, ya se prepara además para su gran peña de fin de año, anunciada para el lunes 7 de diciembre. Cómo reservar Las reservas de mesa se toman al 381 561 6818 . Si querés vivir una noche de folclore auténtico en la capital tucumana, reservá tu lugar, llevá ganas de bailar y sumate a este Sábado Campero. Resumen Evento: Sábado Campero – bar, peña y guitarreada Artistas: Benjamín Jiménez, Juan Ángel, Miguel Aragón y Wakallas Fecha: sábado 28 de noviembre Hora: desde las 22 Lugar: Peña La Escondida, Miguel Lillo 234, San Miguel de Tucumán Reservas: 381 561 6818 Fuente: Instagram de La Escondida (@laescondida.tucuman).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/sabado-campero-la-escondida-28-noviembre.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Peña La Escondida",
-    "address": "Miguel Lillo 234, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+La+Escondida%2C+Miguel+Lillo+234%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-11-28",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-11-28T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-11-28",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-11"
-    },
-    "summary": "El Sábado Campero se realizará el sábado 28 de noviembre desde las 22 en la Peña La Escondida, ubicada en Miguel Lillo 234, San Miguel de Tucumán. La noche de folclore contará con las actuaciones de Benjamín Jiménez, Juan Ángel, Miguel Aragón y Wakallas. Las reservas de mesa se pueden realizar al 381 561 6818.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "79bd0bce4af4537463201e1c7765af12451252cf31766f867fbe2adb702a61ea"
   },
   {
     "id": "47851",
@@ -2897,7 +1624,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "10:00",
       "date": "title_day",
       "time": "mec_card",
@@ -3870,7 +2597,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-11-28",
+      "card_date": "2026-11-29",
       "card_time": "",
       "date": "title_day",
       "time": "",

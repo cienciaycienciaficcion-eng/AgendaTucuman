@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-11-28T17:21:03.886742-03:00",
-  "reference_date": "2026-11-28",
+  "generated_at": "2026-11-29T04:39:43.045874-03:00",
+  "reference_date": "2026-11-29",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "9cf74d32f2d3a62deaf8887cfe238cb31f85e285637b77854621978d4fa1169f"
+    "pdf_sha256": "ed60fbe7cc009183a0d9ba80fb63fdd7338d31632e5d96636ec8b0556c1b6f17"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -35,10 +35,7 @@
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [
-            "16:30",
-            "19:00"
-          ],
+          "sábado": [],
           "domingo": [
             "16:30",
             "19:00"
@@ -57,18 +54,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-11-28",
-            "time": "16:30",
-            "datetime": "2026-11-28T16:30:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "19:00",
-            "datetime": "2026-11-28T19:00:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-11-29",
             "time": "16:30",
@@ -123,7 +108,7 @@
           "title": "EL GATO CON SOMBRERO - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-11-28",
+          "release_date": "2026-11-29",
           "duration_minutes": 114,
           "genres": [
             "Animación Familiar"
@@ -175,11 +160,7 @@
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [
-            "16:00",
-            "19:10",
-            "22:20"
-          ],
+          "sábado": [],
           "domingo": [
             "16:00",
             "19:10",
@@ -202,24 +183,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-11-28",
-            "time": "16:00",
-            "datetime": "2026-11-28T16:00:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "19:10",
-            "datetime": "2026-11-28T19:10:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "22:20",
-            "datetime": "2026-11-28T22:20:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-11-29",
             "time": "16:00",
@@ -298,7 +261,7 @@
           "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-11-28",
+          "release_date": "2026-11-29",
           "duration_minutes": 158,
           "genres": [
             "Acción Ciencia Ficción"
@@ -357,9 +320,7 @@
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [
-            "21:30"
-          ],
+          "sábado": [],
           "domingo": [
             "21:30"
           ],
@@ -374,12 +335,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-11-28",
-            "time": "21:30",
-            "datetime": "2026-11-28T21:30:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-11-29",
             "time": "21:30",
@@ -410,7 +365,7 @@
           "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D SUB",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-11-28",
+          "release_date": "2026-11-29",
           "duration_minutes": 158,
           "genres": [
             "Acción Ciencia Ficción"
@@ -469,9 +424,7 @@
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [
-            "22:40"
-          ],
+          "sábado": [],
           "domingo": [
             "22:40"
           ],
@@ -486,12 +439,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-11-28",
-            "time": "22:40",
-            "datetime": "2026-11-28T22:40:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-11-29",
             "time": "22:40",
@@ -522,7 +469,7 @@
           "title": "YO SOY ROCKY - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-11-28",
+          "release_date": "2026-11-29",
           "duration_minutes": 127,
           "genres": [
             "Biográfica"
@@ -582,11 +529,7 @@
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [
-            "17:50",
-            "20:10",
-            "22:30"
-          ],
+          "sábado": [],
           "domingo": [
             "17:50",
             "20:10"
@@ -607,24 +550,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-11-28",
-            "time": "17:50",
-            "datetime": "2026-11-28T17:50:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "20:10",
-            "datetime": "2026-11-28T20:10:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "22:30",
-            "datetime": "2026-11-28T22:30:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-11-29",
             "time": "17:50",
@@ -691,7 +616,7 @@
           "title": "LA NUEVA FOCKER - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-11-28",
+          "release_date": "2026-11-29",
           "duration_minutes": 105,
           "genres": [
             "Comedia Familiar"
@@ -836,12 +761,7 @@
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [
-            "18:00",
-            "19:20",
-            "20:20",
-            "21:40"
-          ],
+          "sábado": [],
           "domingo": [
             "18:00",
             "19:20",
@@ -868,30 +788,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-11-28",
-            "time": "18:00",
-            "datetime": "2026-11-28T18:00:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "19:20",
-            "datetime": "2026-11-28T19:20:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "20:20",
-            "datetime": "2026-11-28T20:20:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "21:40",
-            "datetime": "2026-11-28T21:40:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-11-29",
             "time": "18:00",
@@ -994,7 +890,7 @@
           "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-11-28",
+          "release_date": "2026-11-29",
           "duration_minutes": 109,
           "genres": [
             "Animación"
@@ -1049,9 +945,7 @@
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [
-            "17:00"
-          ],
+          "sábado": [],
           "domingo": [
             "17:00"
           ],
@@ -1066,12 +960,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-11-28",
-            "time": "17:00",
-            "datetime": "2026-11-28T17:00:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-11-29",
             "time": "17:00",
@@ -1102,7 +990,7 @@
           "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-11-28",
+          "release_date": "2026-11-29",
           "duration_minutes": 109,
           "genres": [
             "Animación"
