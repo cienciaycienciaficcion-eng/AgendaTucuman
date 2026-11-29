@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-11-29T04:39:43.045874-03:00",
+  "generated_at": "2026-11-29T17:40:20.353117-03:00",
   "reference_date": "2026-11-29",
   "source": {
     "name": "Cinemacenter",
@@ -8,7 +8,7 @@
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "ed60fbe7cc009183a0d9ba80fb63fdd7338d31632e5d96636ec8b0556c1b6f17"
+    "pdf_sha256": "4a89759915ea837047e18725a14a85fbba9084fc1f2cee5f426672bd7c39ff05"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
