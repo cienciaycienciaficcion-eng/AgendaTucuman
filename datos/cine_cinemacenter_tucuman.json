@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-01T23:55:59.030458-03:00",
-  "reference_date": "2026-12-01",
+  "generated_at": "2026-12-04T17:58:48.911373-03:00",
+  "reference_date": "2026-12-04",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "c3e9818ccdd196f11881516c7b358ac7089049539ce079bb785dbc12395335fd"
+    "pdf_sha256": "fe78a95efebe474f131ceae36d1586f3e9eb2ab973aa3c8ff46622e45fdd2d45"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -17,8 +17,8 @@
     "country": "Argentina"
   },
   "cartelera": {
-    "week_start": "2026-11-26",
-    "week_end": "2026-12-02",
+    "week_start": "2026-12-03",
+    "week_end": "2026-12-09",
     "movies": [
       {
         "id": "cinemacenter-tucuman-el-gato-con-sombrero-2d-cast",
@@ -30,31 +30,64 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-11-26",
-        "week_end": "2026-12-02",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
+          "viernes": [
+            "16:40"
+          ],
+          "sábado": [
+            "16:40"
+          ],
+          "domingo": [
+            "16:40"
+          ],
+          "lunes": [
+            "16:40"
+          ],
+          "martes": [
+            "16:40"
+          ],
           "miércoles": [
-            "16:30",
-            "19:00"
+            "16:40"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-02",
-            "time": "16:30",
-            "datetime": "2026-12-02T16:30:00",
-            "weekday": "miércoles"
+            "date": "2026-12-04",
+            "time": "16:40",
+            "datetime": "2026-12-04T16:40:00",
+            "weekday": "viernes"
           },
           {
-            "date": "2026-12-02",
-            "time": "19:00",
-            "datetime": "2026-12-02T19:00:00",
+            "date": "2026-12-05",
+            "time": "16:40",
+            "datetime": "2026-12-05T16:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "16:40",
+            "datetime": "2026-12-06T16:40:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "16:40",
+            "datetime": "2026-12-07T16:40:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "16:40",
+            "datetime": "2026-12-08T16:40:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "16:40",
+            "datetime": "2026-12-09T16:40:00",
             "weekday": "miércoles"
           }
         ],
@@ -63,7 +96,7 @@
           "title": "EL GATO CON SOMBRERO - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-02",
+          "release_date": "2026-12-04",
           "duration_minutes": 114,
           "genres": [
             "Animación Familiar"
@@ -110,46 +143,99 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-11-26",
-        "week_end": "2026-12-02",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
+          "viernes": [
+            "19:20",
+            "22:30"
+          ],
+          "sábado": [
+            "19:20",
+            "22:30"
+          ],
+          "domingo": [
+            "19:20"
+          ],
+          "lunes": [
+            "19:20",
+            "22:30"
+          ],
           "martes": [
-            "22:20"
+            "19:20",
+            "22:30"
           ],
           "miércoles": [
-            "16:00",
-            "19:10",
-            "22:20"
+            "19:20",
+            "22:30"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-01",
-            "time": "22:20",
-            "datetime": "2026-12-01T22:20:00",
+            "date": "2026-12-04",
+            "time": "19:20",
+            "datetime": "2026-12-04T19:20:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "22:30",
+            "datetime": "2026-12-04T22:30:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "19:20",
+            "datetime": "2026-12-05T19:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "22:30",
+            "datetime": "2026-12-05T22:30:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "19:20",
+            "datetime": "2026-12-06T19:20:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "19:20",
+            "datetime": "2026-12-07T19:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "22:30",
+            "datetime": "2026-12-07T22:30:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "19:20",
+            "datetime": "2026-12-08T19:20:00",
             "weekday": "martes"
           },
           {
-            "date": "2026-12-02",
-            "time": "16:00",
-            "datetime": "2026-12-02T16:00:00",
+            "date": "2026-12-08",
+            "time": "22:30",
+            "datetime": "2026-12-08T22:30:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "19:20",
+            "datetime": "2026-12-09T19:20:00",
             "weekday": "miércoles"
           },
           {
-            "date": "2026-12-02",
-            "time": "19:10",
-            "datetime": "2026-12-02T19:10:00",
-            "weekday": "miércoles"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "22:20",
-            "datetime": "2026-12-02T22:20:00",
+            "date": "2026-12-09",
+            "time": "22:30",
+            "datetime": "2026-12-09T22:30:00",
             "weekday": "miércoles"
           }
         ],
@@ -158,7 +244,7 @@
           "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-01",
+          "release_date": "2026-12-04",
           "duration_minutes": 158,
           "genres": [
             "Acción Ciencia Ficción"
@@ -212,33 +298,25 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "SUB",
-        "week_start": "2026-11-26",
-        "week_end": "2026-12-02",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [
-            "21:30"
+          "domingo": [
+            "22:30"
           ],
-          "miércoles": [
-            "21:30"
-          ]
+          "lunes": [],
+          "martes": [],
+          "miércoles": []
         },
         "occurrences": [
           {
-            "date": "2026-12-01",
-            "time": "21:30",
-            "datetime": "2026-12-01T21:30:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "21:30",
-            "datetime": "2026-12-02T21:30:00",
-            "weekday": "miércoles"
+            "date": "2026-12-06",
+            "time": "22:30",
+            "datetime": "2026-12-06T22:30:00",
+            "weekday": "domingo"
           }
         ],
         "cinemacenter_movie_id": 6091,
@@ -246,7 +324,7 @@
           "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D SUB",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-01",
+          "release_date": "2026-12-06",
           "duration_minutes": 158,
           "genres": [
             "Acción Ciencia Ficción"
@@ -291,95 +369,6 @@
         }
       },
       {
-        "id": "cinemacenter-tucuman-yo-soy-rocky-2d-cast",
-        "source": "cinemacenter",
-        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
-        "cinema": "Cinemacenter Tucumán",
-        "city": "San Miguel de Tucumán",
-        "title": "YO SOY ROCKY",
-        "status": "cartelera_vigente",
-        "format": "2D",
-        "language": "CAST",
-        "week_start": "2026-11-26",
-        "week_end": "2026-12-02",
-        "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [
-            "22:40"
-          ],
-          "miércoles": [
-            "22:40"
-          ]
-        },
-        "occurrences": [
-          {
-            "date": "2026-12-01",
-            "time": "22:40",
-            "datetime": "2026-12-01T22:40:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "22:40",
-            "datetime": "2026-12-02T22:40:00",
-            "weekday": "miércoles"
-          }
-        ],
-        "cinemacenter_movie_id": 6116,
-        "metadata": {
-          "title": "YO SOY ROCKY - 2D CAST",
-          "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-01",
-          "duration_minutes": 127,
-          "genres": [
-            "Biográfica"
-          ],
-          "director": [
-            "Peter Farrelly"
-          ],
-          "cast": [
-            "Anthony Ippolito",
-            "Stephan James",
-            "Matt Dillon",
-            "AnnaSophia Robb",
-            "P.J. Byrne",
-            "Jay Duplass",
-            "Kiki Seto",
-            "Toby Kebbell",
-            "Tracy Letts",
-            "Robert Morgan"
-          ],
-          "synopsis": "Esta es la historia real detrás de una de las películas más icónicas de todos los tiempos. Un actor desconocido, sin dinero ni contactos, tenía una sola convicción: no solo escribiría Rocky, sino que él sería Rocky Balboa. Rechazado una y otra vez por los estudios, Sylvester Stallone lo apostó todo por sí mismo y se negó a ceder el papel, incluso cuando le ofrecieron una fortuna por hacerlo.",
-          "poster": "https://www.cinemacenter.com.ar/img_movies/3636_img2.jpg",
-          "classification": "SP - Supervisión Parental sugerida",
-          "nationality": "Estados Unidos",
-          "distributor": "Diamond Films",
-          "trailer": "https://www.youtube.com/embed/KKquTgKlXJY",
-          "source_url": "https://www.cinemacenter.com.ar/ficha/6116-YO-SOY-ROCKY---2D-CAST",
-          "source": "Cinemacenter",
-          "trailer_source": "iframe",
-          "metadata_missing": [],
-          "metadata_unavailable_on_source": [
-            "original_title"
-          ],
-          "metadata_warnings": [
-            "Fecha de estreno de Cinemacenter no válida: Jueves 19 de Noviembre de 2026",
-            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
-          ],
-          "metadata_status": "complete_source",
-          "cinemacenter_movie_id": 6116,
-          "cinemacenter_cinema_id": null,
-          "cinemacenter_city_id": 13,
-          "cinemacenter_ficha_source": "direct_ficha_link",
-          "release_date_source": "Cinemacenter cartelera Tucumán"
-        }
-      },
-      {
         "id": "cinemacenter-tucuman-la-nueva-focker-2d-cast",
         "source": "cinemacenter",
         "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
@@ -389,46 +378,64 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-11-26",
-        "week_end": "2026-12-02",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
+          "viernes": [
+            "21:30"
+          ],
+          "sábado": [
+            "21:30"
+          ],
+          "domingo": [
+            "21:30"
+          ],
+          "lunes": [
+            "21:30"
+          ],
           "martes": [
-            "20:10"
+            "21:30"
           ],
           "miércoles": [
-            "17:50",
-            "20:10",
-            "22:30"
+            "21:30"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-01",
-            "time": "20:10",
-            "datetime": "2026-12-01T20:10:00",
+            "date": "2026-12-04",
+            "time": "21:30",
+            "datetime": "2026-12-04T21:30:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "21:30",
+            "datetime": "2026-12-05T21:30:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "21:30",
+            "datetime": "2026-12-06T21:30:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "21:30",
+            "datetime": "2026-12-07T21:30:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "21:30",
+            "datetime": "2026-12-08T21:30:00",
             "weekday": "martes"
           },
           {
-            "date": "2026-12-02",
-            "time": "17:50",
-            "datetime": "2026-12-02T17:50:00",
-            "weekday": "miércoles"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "20:10",
-            "datetime": "2026-12-02T20:10:00",
-            "weekday": "miércoles"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "22:30",
-            "datetime": "2026-12-02T22:30:00",
+            "date": "2026-12-09",
+            "time": "21:30",
+            "datetime": "2026-12-09T21:30:00",
             "weekday": "miércoles"
           }
         ],
@@ -437,7 +444,7 @@
           "title": "LA NUEVA FOCKER - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-01",
+          "release_date": "2026-12-04",
           "duration_minutes": 105,
           "genres": [
             "Comedia Familiar"
@@ -481,85 +488,6 @@
         }
       },
       {
-        "id": "cinemacenter-tucuman-la-nueva-focker-2d-sub",
-        "source": "cinemacenter",
-        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
-        "cinema": "Cinemacenter Tucumán",
-        "city": "San Miguel de Tucumán",
-        "title": "LA NUEVA FOCKER",
-        "status": "cartelera_vigente",
-        "format": "2D",
-        "language": "SUB",
-        "week_start": "2026-11-26",
-        "week_end": "2026-12-02",
-        "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [
-            "22:30"
-          ],
-          "miércoles": []
-        },
-        "occurrences": [
-          {
-            "date": "2026-12-01",
-            "time": "22:30",
-            "datetime": "2026-12-01T22:30:00",
-            "weekday": "martes"
-          }
-        ],
-        "cinemacenter_movie_id": 6130,
-        "metadata": {
-          "title": "LA NUEVA FOCKER - 2D SUB",
-          "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-01",
-          "duration_minutes": 105,
-          "genres": [
-            "Comedia Familiar"
-          ],
-          "director": [
-            "John Hamburg"
-          ],
-          "cast": [
-            "Robert De Niro",
-            "Ben Stiller",
-            "Ariana Grande",
-            "Owen Wilson",
-            "Blythe Danner",
-            "Teri Polo",
-            "Skyler Gisondo",
-            "Liza Koshy"
-          ],
-          "synopsis": "Diez años después de los últimos eventos, los papeles se invierten y Greg Focker (Ben Stiller) se enfrenta a su mayor reto: ser el suegro. Cuando su hijo Henry anuncia su compromiso, Greg intenta ser el patriarca comprensivo que nunca tuvo, pero la presión hace que afloren en él inseguridades y termina recurriendo a las tácticas de espionaje y paranoia que aprendió del mismísimo Jack Byrnes (Robert De Niro)... Cuarta entrega de la saga \"Los padres de ella\".",
-          "poster": "https://www.cinemacenter.com.ar/img_movies/3546_img2.jpg",
-          "classification": "G - Audiencia General",
-          "nationality": "Estados Unidos",
-          "distributor": "UIP",
-          "trailer": "https://www.youtube.com/embed/eCpW1ykb6js",
-          "source_url": "https://www.cinemacenter.com.ar/ficha/6130-LA-NUEVA-FOCKER---2D-SUB",
-          "source": "Cinemacenter",
-          "trailer_source": "iframe",
-          "metadata_missing": [],
-          "metadata_unavailable_on_source": [
-            "original_title"
-          ],
-          "metadata_warnings": [
-            "Fecha de estreno de Cinemacenter no válida: Jueves 26 de Noviembre de 2026",
-            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
-          ],
-          "metadata_status": "complete_source",
-          "cinemacenter_movie_id": 6130,
-          "cinemacenter_cinema_id": null,
-          "cinemacenter_city_id": 13,
-          "cinemacenter_ficha_source": "direct_ficha_link",
-          "release_date_source": "Cinemacenter cartelera Tucumán"
-        }
-      },
-      {
         "id": "cinemacenter-tucuman-hechizo-bienvenidos-a-hexe-2d-cast",
         "source": "cinemacenter",
         "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
@@ -569,60 +497,225 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-11-26",
-        "week_end": "2026-12-02",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [
+          "viernes": [
+            "17:00",
+            "18:00",
+            "19:30",
             "20:20",
-            "21:40"
+            "21:50"
+          ],
+          "sábado": [
+            "18:00",
+            "19:30",
+            "20:20",
+            "21:50"
+          ],
+          "domingo": [
+            "17:00",
+            "18:00",
+            "19:30",
+            "20:20",
+            "21:50"
+          ],
+          "lunes": [
+            "17:00",
+            "18:00",
+            "19:30",
+            "20:20",
+            "21:50"
+          ],
+          "martes": [
+            "17:00",
+            "18:00",
+            "19:30",
+            "20:20",
+            "21:50"
           ],
           "miércoles": [
+            "17:00",
             "18:00",
-            "19:20",
+            "19:30",
             "20:20",
-            "21:40"
+            "21:50"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-01",
-            "time": "20:20",
-            "datetime": "2026-12-01T20:20:00",
-            "weekday": "martes"
+            "date": "2026-12-04",
+            "time": "17:00",
+            "datetime": "2026-12-04T17:00:00",
+            "weekday": "viernes"
           },
           {
-            "date": "2026-12-01",
-            "time": "21:40",
-            "datetime": "2026-12-01T21:40:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-02",
+            "date": "2026-12-04",
             "time": "18:00",
-            "datetime": "2026-12-02T18:00:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-04T18:00:00",
+            "weekday": "viernes"
           },
           {
-            "date": "2026-12-02",
-            "time": "19:20",
-            "datetime": "2026-12-02T19:20:00",
-            "weekday": "miércoles"
+            "date": "2026-12-04",
+            "time": "19:30",
+            "datetime": "2026-12-04T19:30:00",
+            "weekday": "viernes"
           },
           {
-            "date": "2026-12-02",
+            "date": "2026-12-04",
             "time": "20:20",
-            "datetime": "2026-12-02T20:20:00",
+            "datetime": "2026-12-04T20:20:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "21:50",
+            "datetime": "2026-12-04T21:50:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "18:00",
+            "datetime": "2026-12-05T18:00:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "19:30",
+            "datetime": "2026-12-05T19:30:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "20:20",
+            "datetime": "2026-12-05T20:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "21:50",
+            "datetime": "2026-12-05T21:50:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "17:00",
+            "datetime": "2026-12-06T17:00:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "18:00",
+            "datetime": "2026-12-06T18:00:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "19:30",
+            "datetime": "2026-12-06T19:30:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "20:20",
+            "datetime": "2026-12-06T20:20:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "21:50",
+            "datetime": "2026-12-06T21:50:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "17:00",
+            "datetime": "2026-12-07T17:00:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "18:00",
+            "datetime": "2026-12-07T18:00:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "19:30",
+            "datetime": "2026-12-07T19:30:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "20:20",
+            "datetime": "2026-12-07T20:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "21:50",
+            "datetime": "2026-12-07T21:50:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "17:00",
+            "datetime": "2026-12-08T17:00:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "18:00",
+            "datetime": "2026-12-08T18:00:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "19:30",
+            "datetime": "2026-12-08T19:30:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "20:20",
+            "datetime": "2026-12-08T20:20:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "21:50",
+            "datetime": "2026-12-08T21:50:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "17:00",
+            "datetime": "2026-12-09T17:00:00",
             "weekday": "miércoles"
           },
           {
-            "date": "2026-12-02",
-            "time": "21:40",
-            "datetime": "2026-12-02T21:40:00",
+            "date": "2026-12-09",
+            "time": "18:00",
+            "datetime": "2026-12-09T18:00:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "19:30",
+            "datetime": "2026-12-09T19:30:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "20:20",
+            "datetime": "2026-12-09T20:20:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "21:50",
+            "datetime": "2026-12-09T21:50:00",
             "weekday": "miércoles"
           }
         ],
@@ -631,7 +724,7 @@
           "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-01",
+          "release_date": "2026-12-04",
           "duration_minutes": 109,
           "genres": [
             "Animación"
@@ -672,63 +765,367 @@
         }
       },
       {
-        "id": "cinemacenter-tucuman-hechizo-bienvenidos-a-hexe-3d-cast",
+        "id": "cinemacenter-tucuman-spider-man-un-nuevo-nuevo-dia-2d-sub",
         "source": "cinemacenter",
         "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
         "cinema": "Cinemacenter Tucumán",
         "city": "San Miguel de Tucumán",
-        "title": "HECHIZO: BIENVENIDOS A HEXE",
+        "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA",
         "status": "cartelera_vigente",
-        "format": "3D",
-        "language": "CAST",
-        "week_start": "2026-11-26",
-        "week_end": "2026-12-02",
+        "format": "2D",
+        "language": "SUB",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [],
+          "domingo": [
+            "22:20"
+          ],
           "lunes": [],
           "martes": [],
+          "miércoles": []
+        },
+        "occurrences": [
+          {
+            "date": "2026-12-06",
+            "time": "22:20",
+            "datetime": "2026-12-06T22:20:00",
+            "weekday": "domingo"
+          }
+        ],
+        "cinemacenter_movie_id": 6140,
+        "metadata": {
+          "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA - 2D SUB",
+          "original_title": null,
+          "year": 2026,
+          "release_date": "2026-12-06",
+          "duration_minutes": 163,
+          "genres": [
+            "Acción Ciencia Ficción"
+          ],
+          "director": [
+            "Destin Daniel Cretton"
+          ],
+          "cast": [
+            "Tom Holland",
+            "Zendaya",
+            "Jon Bernthal"
+          ],
+          "synopsis": "Tras el éxito mundial sin precedentes de Spider-Man: Lejos de casa, Spider-Man: Un Nuevo Día, marca un capítulo totalmente nuevo para Peter Parker y el Hombre Araña. Han pasado cuatro años desde los eventos de Lejos de casa, y Peter es ahora un adulto que vive completamente solo, tras haber decidido voluntariamente borrarse de las vidas y los recuerdos de aquellos a quienes ama. Mientras lucha contra el crimen en una Nueva York que ya no conoce su nombre, se ha entregado por completo a proteger su ciudad siendo Spider-Man a tiempo completo. Sin embargo, a medida que las exigencias sobre él se intensifican, la presión desencadena una sorprendente evolución física que pone en riesgo su existencia, al mismo tiempo que un extraño y nuevo patrón de crímenes da lugar a una de las amenazas más poderosas que jamás haya enfrentado.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3696_img2.jpg",
+          "classification": "SP - Supervisión Parental sugerida",
+          "nationality": "Estados Unidos",
+          "distributor": "UIP",
+          "trailer": null,
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6140-SPIDER-MAN-UN-NUEVO-NUEVO-D-A---2D-SUB",
+          "source": "Cinemacenter",
+          "trailer_source": null,
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6140,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-spider-man-un-nuevo-nuevo-dia-2d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "CAST",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
+        "schedule": {
+          "jueves": [],
+          "viernes": [
+            "17:10",
+            "22:20"
+          ],
+          "sábado": [
+            "17:10",
+            "22:20"
+          ],
+          "domingo": [
+            "17:10"
+          ],
+          "lunes": [
+            "17:10",
+            "22:20"
+          ],
+          "martes": [
+            "17:10",
+            "22:20"
+          ],
           "miércoles": [
-            "17:00"
+            "17:10",
+            "22:20"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-02",
-            "time": "17:00",
-            "datetime": "2026-12-02T17:00:00",
+            "date": "2026-12-04",
+            "time": "17:10",
+            "datetime": "2026-12-04T17:10:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "22:20",
+            "datetime": "2026-12-04T22:20:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "17:10",
+            "datetime": "2026-12-05T17:10:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "22:20",
+            "datetime": "2026-12-05T22:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "17:10",
+            "datetime": "2026-12-06T17:10:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "17:10",
+            "datetime": "2026-12-07T17:10:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "22:20",
+            "datetime": "2026-12-07T22:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "17:10",
+            "datetime": "2026-12-08T17:10:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "22:20",
+            "datetime": "2026-12-08T22:20:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "17:10",
+            "datetime": "2026-12-09T17:10:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "22:20",
+            "datetime": "2026-12-09T22:20:00",
             "weekday": "miércoles"
           }
         ],
-        "cinemacenter_movie_id": 6132,
+        "cinemacenter_movie_id": 6146,
         "metadata": {
-          "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
+          "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-02",
-          "duration_minutes": 109,
+          "release_date": "2026-12-04",
+          "duration_minutes": 163,
+          "genres": [
+            "Acción Ciencia Ficción"
+          ],
+          "director": [
+            "Destin Daniel Cretton"
+          ],
+          "cast": [
+            "Tom Holland",
+            "Zendaya",
+            "Jon Bernthal"
+          ],
+          "synopsis": "Tras el éxito mundial sin precedentes de Spider-Man: Lejos de casa, Spider-Man: Un Nuevo Día, marca un capítulo totalmente nuevo para Peter Parker y el Hombre Araña. Han pasado cuatro años desde los eventos de Lejos de casa, y Peter es ahora un adulto que vive completamente solo, tras haber decidido voluntariamente borrarse de las vidas y los recuerdos de aquellos a quienes ama. Mientras lucha contra el crimen en una Nueva York que ya no conoce su nombre, se ha entregado por completo a proteger su ciudad siendo Spider-Man a tiempo completo. Sin embargo, a medida que las exigencias sobre él se intensifican, la presión desencadena una sorprendente evolución física que pone en riesgo su existencia, al mismo tiempo que un extraño y nuevo patrón de crímenes da lugar a una de las amenazas más poderosas que jamás haya enfrentado.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3696_img2.jpg",
+          "classification": "SP - Supervisión Parental sugerida",
+          "nationality": "Estados Unidos",
+          "distributor": "UIP",
+          "trailer": null,
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6146-SPIDER-MAN-UN-NUEVO-NUEVO-D-A---2D-CAST",
+          "source": "Cinemacenter",
+          "trailer_source": null,
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6146,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-shaun-el-cordero-el-monstruo-de-mossy-bottom-2d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "CAST",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
+        "schedule": {
+          "jueves": [],
+          "viernes": [
+            "17:20",
+            "20:30"
+          ],
+          "sábado": [
+            "17:20",
+            "20:30"
+          ],
+          "domingo": [
+            "17:20",
+            "20:30"
+          ],
+          "lunes": [
+            "17:20",
+            "20:30"
+          ],
+          "martes": [
+            "17:20",
+            "20:30"
+          ],
+          "miércoles": [
+            "17:20",
+            "20:30"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2026-12-04",
+            "time": "17:20",
+            "datetime": "2026-12-04T17:20:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "20:30",
+            "datetime": "2026-12-04T20:30:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "17:20",
+            "datetime": "2026-12-05T17:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "20:30",
+            "datetime": "2026-12-05T20:30:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "17:20",
+            "datetime": "2026-12-06T17:20:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "20:30",
+            "datetime": "2026-12-06T20:30:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "17:20",
+            "datetime": "2026-12-07T17:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "20:30",
+            "datetime": "2026-12-07T20:30:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "17:20",
+            "datetime": "2026-12-08T17:20:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "20:30",
+            "datetime": "2026-12-08T20:30:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "17:20",
+            "datetime": "2026-12-09T17:20:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "20:30",
+            "datetime": "2026-12-09T20:30:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 6161,
+        "metadata": {
+          "title": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM - 2D CAST",
+          "original_title": null,
+          "year": 2026,
+          "release_date": "2026-12-04",
+          "duration_minutes": 80,
           "genres": [
             "Animación"
           ],
           "director": [
-            "Fawn Veerasunthorn",
-            "Jason Hand"
+            "Steve Cox",
+            "Matthew Walker"
           ],
           "cast": [
-            "Hailee Steinfeld",
-            "Rashida Jones",
-            "Tracey Ullman",
-            "Stephen Fry"
+            "Justin Fletcher",
+            "John Sparkes",
+            "Kate Harbour"
           ],
-          "synopsis": "Una adolescente torpe y su madre aprenden que sus peculiaridades podrían ser poderes mágicos, transformando sus vidas y revelando un reino mágico oculto.",
-          "poster": "https://www.cinemacenter.com.ar/img_movies/3581_img2.jpg",
+          "synopsis": "En los días previos a Halloween, en la granja de Mossy Bottom, el granjero destruye sin querer el huerto de calabazas de su rebaño de ovejas. Shaun se convierte en un científico loco para solucionar el problema, pero la situación empeora a partir de ahí: el granjero desaparece y se descubre que una bestia salvaje merodea por los bosques de Mossingham.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3700_img2.jpg",
           "classification": "G - Audiencia General",
           "nationality": "Estados Unidos",
-          "distributor": "Disney",
-          "trailer": "https://www.youtube.com/embed/aew6VXYxYtg",
-          "source_url": "https://www.cinemacenter.com.ar/ficha/6132-HECHIZO-BIENVENIDOS-A-HEXE---2D-CAST",
+          "distributor": "Imagen Films",
+          "trailer": "https://www.youtube.com/embed/UIL2Fg3BOPk",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6161-SHAUN-EL-CORDERO-EL-MONSTRUO-DE-MOSSY-BOTTOM---2D-CAST",
           "source": "Cinemacenter",
           "trailer_source": "iframe",
           "metadata_missing": [],
@@ -736,11 +1133,237 @@
             "original_title"
           ],
           "metadata_warnings": [
-            "Fecha de estreno de Cinemacenter no válida: Jueves 26 de Noviembre de 2026",
+            "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
             "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
           ],
           "metadata_status": "complete_source",
-          "cinemacenter_movie_id": 6132,
+          "cinemacenter_movie_id": 6161,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-la-psicopata-2d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "LA PSICÓPATA",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "CAST",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
+        "schedule": {
+          "jueves": [],
+          "viernes": [
+            "19:10",
+            "22:40"
+          ],
+          "sábado": [
+            "17:00",
+            "19:10",
+            "22:40"
+          ],
+          "domingo": [
+            "19:10"
+          ],
+          "lunes": [
+            "19:10",
+            "22:40"
+          ],
+          "martes": [
+            "19:10",
+            "22:40"
+          ],
+          "miércoles": [
+            "19:10",
+            "22:40"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2026-12-04",
+            "time": "19:10",
+            "datetime": "2026-12-04T19:10:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "22:40",
+            "datetime": "2026-12-04T22:40:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "17:00",
+            "datetime": "2026-12-05T17:00:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "19:10",
+            "datetime": "2026-12-05T19:10:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "22:40",
+            "datetime": "2026-12-05T22:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "19:10",
+            "datetime": "2026-12-06T19:10:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "19:10",
+            "datetime": "2026-12-07T19:10:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "22:40",
+            "datetime": "2026-12-07T22:40:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "19:10",
+            "datetime": "2026-12-08T19:10:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "22:40",
+            "datetime": "2026-12-08T22:40:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "19:10",
+            "datetime": "2026-12-09T19:10:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "22:40",
+            "datetime": "2026-12-09T22:40:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 6162,
+        "metadata": {
+          "title": "LA PSICÓPATA - 2D CAST",
+          "original_title": null,
+          "year": 2026,
+          "release_date": "2026-12-04",
+          "duration_minutes": 90,
+          "genres": [
+            "Thriller"
+          ],
+          "director": [
+            "Zachary Wigon"
+          ],
+          "cast": [
+            "Maika Monroe"
+          ],
+          "synopsis": "En 1858, la institutriz psicópata Winifred Notty llega a la Casa Ensor para enseñar a los niños. A medida que los empleados desaparecen misteriosamente, los propietarios comienzan a sospechar de sus verdaderos motivos.​",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3616_img2.jpg",
+          "classification": "R17 - Restringida para menores de 17 años",
+          "nationality": "Reino Unido",
+          "distributor": "Diamond Films",
+          "trailer": "https://www.youtube.com/embed/DwlyKbkkuuM",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6162-LA-PSIC-PATA---2D-CAST",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6162,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-la-psicopata-2d-sub",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "LA PSICÓPATA",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "SUB",
+        "week_start": "2026-12-03",
+        "week_end": "2026-12-09",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [],
+          "domingo": [
+            "22:40"
+          ],
+          "lunes": [],
+          "martes": [],
+          "miércoles": []
+        },
+        "occurrences": [
+          {
+            "date": "2026-12-06",
+            "time": "22:40",
+            "datetime": "2026-12-06T22:40:00",
+            "weekday": "domingo"
+          }
+        ],
+        "cinemacenter_movie_id": 6165,
+        "metadata": {
+          "title": "LA PSICÓPATA - 2D SUB",
+          "original_title": null,
+          "year": 2026,
+          "release_date": "2026-12-06",
+          "duration_minutes": 90,
+          "genres": [
+            "Thriller"
+          ],
+          "director": [
+            "Zachary Wigon"
+          ],
+          "cast": [
+            "Maika Monroe"
+          ],
+          "synopsis": "En 1858, la institutriz psicópata Winifred Notty llega a la Casa Ensor para enseñar a los niños. A medida que los empleados desaparecen misteriosamente, los propietarios comienzan a sospechar de sus verdaderos motivos.​",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3616_img2.jpg",
+          "classification": "R17 - Restringida para menores de 17 años",
+          "nationality": "Reino Unido",
+          "distributor": "Diamond Films",
+          "trailer": "https://www.youtube.com/embed/DwlyKbkkuuM",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6165-LA-PSIC-PATA---2D-SUB",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6165,
           "cinemacenter_cinema_id": null,
           "cinemacenter_city_id": 13,
           "cinemacenter_ficha_source": "direct_ficha_link",
@@ -793,9 +1416,9 @@
   ],
   "mi_boleteria_url": "https://www.miboleteria.com.ar",
   "summary": {
-    "cartelera_total": 8,
-    "metadata_con_movie_id": 8,
-    "metadata_ok": 8,
+    "cartelera_total": 10,
+    "metadata_con_movie_id": 10,
+    "metadata_ok": 10,
     "metadata_failures": 0,
     "metadata_source": "Cinemacenter-only",
     "failures": []

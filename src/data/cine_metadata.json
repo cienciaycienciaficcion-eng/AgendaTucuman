@@ -1,13 +1,13 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-01T23:55:59.030276-03:00",
+  "generated_at": "2026-12-04T17:58:48.911216-03:00",
   "source_policy": "Cinemacenter-only",
   "movies": [
     {
       "title": "EL GATO CON SOMBRERO - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-02",
+      "release_date": "2026-12-04",
       "duration_minutes": 114,
       "genres": [
         "Animación Familiar"
@@ -47,7 +47,7 @@
       "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-01",
+      "release_date": "2026-12-04",
       "duration_minutes": 158,
       "genres": [
         "Acción Ciencia Ficción"
@@ -94,7 +94,7 @@
       "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D SUB",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-01",
+      "release_date": "2026-12-06",
       "duration_minutes": 158,
       "genres": [
         "Acción Ciencia Ficción"
@@ -138,58 +138,10 @@
       "release_date_source": "Cinemacenter cartelera Tucumán"
     },
     {
-      "title": "YO SOY ROCKY - 2D CAST",
-      "original_title": null,
-      "year": 2026,
-      "release_date": "2026-12-01",
-      "duration_minutes": 127,
-      "genres": [
-        "Biográfica"
-      ],
-      "director": [
-        "Peter Farrelly"
-      ],
-      "cast": [
-        "Anthony Ippolito",
-        "Stephan James",
-        "Matt Dillon",
-        "AnnaSophia Robb",
-        "P.J. Byrne",
-        "Jay Duplass",
-        "Kiki Seto",
-        "Toby Kebbell",
-        "Tracy Letts",
-        "Robert Morgan"
-      ],
-      "synopsis": "Esta es la historia real detrás de una de las películas más icónicas de todos los tiempos. Un actor desconocido, sin dinero ni contactos, tenía una sola convicción: no solo escribiría Rocky, sino que él sería Rocky Balboa. Rechazado una y otra vez por los estudios, Sylvester Stallone lo apostó todo por sí mismo y se negó a ceder el papel, incluso cuando le ofrecieron una fortuna por hacerlo.",
-      "poster": "https://www.cinemacenter.com.ar/img_movies/3636_img2.jpg",
-      "classification": "SP - Supervisión Parental sugerida",
-      "nationality": "Estados Unidos",
-      "distributor": "Diamond Films",
-      "trailer": "https://www.youtube.com/embed/KKquTgKlXJY",
-      "source_url": "https://www.cinemacenter.com.ar/ficha/6116-YO-SOY-ROCKY---2D-CAST",
-      "source": "Cinemacenter",
-      "trailer_source": "iframe",
-      "metadata_missing": [],
-      "metadata_unavailable_on_source": [
-        "original_title"
-      ],
-      "metadata_warnings": [
-        "Fecha de estreno de Cinemacenter no válida: Jueves 19 de Noviembre de 2026",
-        "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
-      ],
-      "metadata_status": "complete_source",
-      "cinemacenter_movie_id": 6116,
-      "cinemacenter_cinema_id": null,
-      "cinemacenter_city_id": 13,
-      "cinemacenter_ficha_source": "direct_ficha_link",
-      "release_date_source": "Cinemacenter cartelera Tucumán"
-    },
-    {
       "title": "LA NUEVA FOCKER - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-01",
+      "release_date": "2026-12-04",
       "duration_minutes": 105,
       "genres": [
         "Comedia Familiar"
@@ -232,120 +184,155 @@
       "release_date_source": "Cinemacenter cartelera Tucumán"
     },
     {
-      "title": "LA NUEVA FOCKER - 2D SUB",
+      "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-01",
-      "duration_minutes": 105,
+      "release_date": "2026-12-04",
+      "duration_minutes": 109,
       "genres": [
-        "Comedia Familiar"
+        "Animación"
       ],
       "director": [
-        "John Hamburg"
+        "Fawn Veerasunthorn",
+        "Jason Hand"
       ],
       "cast": [
-        "Robert De Niro",
-        "Ben Stiller",
-        "Ariana Grande",
-        "Owen Wilson",
-        "Blythe Danner",
-        "Teri Polo",
-        "Skyler Gisondo",
-        "Liza Koshy"
+        "Hailee Steinfeld",
+        "Rashida Jones",
+        "Tracey Ullman",
+        "Stephen Fry"
       ],
-      "synopsis": "Diez años después de los últimos eventos, los papeles se invierten y Greg Focker (Ben Stiller) se enfrenta a su mayor reto: ser el suegro. Cuando su hijo Henry anuncia su compromiso, Greg intenta ser el patriarca comprensivo que nunca tuvo, pero la presión hace que afloren en él inseguridades y termina recurriendo a las tácticas de espionaje y paranoia que aprendió del mismísimo Jack Byrnes (Robert De Niro)... Cuarta entrega de la saga \"Los padres de ella\".",
-      "poster": "https://www.cinemacenter.com.ar/img_movies/3546_img2.jpg",
+      "synopsis": "Una adolescente torpe y su madre aprenden que sus peculiaridades podrían ser poderes mágicos, transformando sus vidas y revelando un reino mágico oculto.",
+      "poster": "https://www.cinemacenter.com.ar/img_movies/3581_img2.jpg",
       "classification": "G - Audiencia General",
+      "nationality": "Estados Unidos",
+      "distributor": "Disney",
+      "trailer": "https://www.youtube.com/embed/aew6VXYxYtg",
+      "source_url": "https://www.cinemacenter.com.ar/ficha/6132-HECHIZO-BIENVENIDOS-A-HEXE---2D-CAST",
+      "source": "Cinemacenter",
+      "trailer_source": "iframe",
+      "metadata_missing": [],
+      "metadata_unavailable_on_source": [
+        "original_title"
+      ],
+      "metadata_warnings": [
+        "Fecha de estreno de Cinemacenter no válida: Jueves 26 de Noviembre de 2026",
+        "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+      ],
+      "metadata_status": "complete_source",
+      "cinemacenter_movie_id": 6132,
+      "cinemacenter_cinema_id": null,
+      "cinemacenter_city_id": 13,
+      "cinemacenter_ficha_source": "direct_ficha_link",
+      "release_date_source": "Cinemacenter cartelera Tucumán"
+    },
+    {
+      "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA - 2D SUB",
+      "original_title": null,
+      "year": 2026,
+      "release_date": "2026-12-06",
+      "duration_minutes": 163,
+      "genres": [
+        "Acción Ciencia Ficción"
+      ],
+      "director": [
+        "Destin Daniel Cretton"
+      ],
+      "cast": [
+        "Tom Holland",
+        "Zendaya",
+        "Jon Bernthal"
+      ],
+      "synopsis": "Tras el éxito mundial sin precedentes de Spider-Man: Lejos de casa, Spider-Man: Un Nuevo Día, marca un capítulo totalmente nuevo para Peter Parker y el Hombre Araña. Han pasado cuatro años desde los eventos de Lejos de casa, y Peter es ahora un adulto que vive completamente solo, tras haber decidido voluntariamente borrarse de las vidas y los recuerdos de aquellos a quienes ama. Mientras lucha contra el crimen en una Nueva York que ya no conoce su nombre, se ha entregado por completo a proteger su ciudad siendo Spider-Man a tiempo completo. Sin embargo, a medida que las exigencias sobre él se intensifican, la presión desencadena una sorprendente evolución física que pone en riesgo su existencia, al mismo tiempo que un extraño y nuevo patrón de crímenes da lugar a una de las amenazas más poderosas que jamás haya enfrentado.",
+      "poster": "https://www.cinemacenter.com.ar/img_movies/3696_img2.jpg",
+      "classification": "SP - Supervisión Parental sugerida",
       "nationality": "Estados Unidos",
       "distributor": "UIP",
-      "trailer": "https://www.youtube.com/embed/eCpW1ykb6js",
-      "source_url": "https://www.cinemacenter.com.ar/ficha/6130-LA-NUEVA-FOCKER---2D-SUB",
+      "trailer": null,
+      "source_url": "https://www.cinemacenter.com.ar/ficha/6140-SPIDER-MAN-UN-NUEVO-NUEVO-D-A---2D-SUB",
       "source": "Cinemacenter",
-      "trailer_source": "iframe",
+      "trailer_source": null,
       "metadata_missing": [],
       "metadata_unavailable_on_source": [
         "original_title"
       ],
       "metadata_warnings": [
-        "Fecha de estreno de Cinemacenter no válida: Jueves 26 de Noviembre de 2026",
+        "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
         "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
       ],
       "metadata_status": "complete_source",
-      "cinemacenter_movie_id": 6130,
+      "cinemacenter_movie_id": 6140,
       "cinemacenter_cinema_id": null,
       "cinemacenter_city_id": 13,
       "cinemacenter_ficha_source": "direct_ficha_link",
       "release_date_source": "Cinemacenter cartelera Tucumán"
     },
     {
-      "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
+      "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-01",
-      "duration_minutes": 109,
+      "release_date": "2026-12-04",
+      "duration_minutes": 163,
       "genres": [
-        "Animación"
+        "Acción Ciencia Ficción"
       ],
       "director": [
-        "Fawn Veerasunthorn",
-        "Jason Hand"
+        "Destin Daniel Cretton"
       ],
       "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Tracey Ullman",
-        "Stephen Fry"
+        "Tom Holland",
+        "Zendaya",
+        "Jon Bernthal"
       ],
-      "synopsis": "Una adolescente torpe y su madre aprenden que sus peculiaridades podrían ser poderes mágicos, transformando sus vidas y revelando un reino mágico oculto.",
-      "poster": "https://www.cinemacenter.com.ar/img_movies/3581_img2.jpg",
-      "classification": "G - Audiencia General",
+      "synopsis": "Tras el éxito mundial sin precedentes de Spider-Man: Lejos de casa, Spider-Man: Un Nuevo Día, marca un capítulo totalmente nuevo para Peter Parker y el Hombre Araña. Han pasado cuatro años desde los eventos de Lejos de casa, y Peter es ahora un adulto que vive completamente solo, tras haber decidido voluntariamente borrarse de las vidas y los recuerdos de aquellos a quienes ama. Mientras lucha contra el crimen en una Nueva York que ya no conoce su nombre, se ha entregado por completo a proteger su ciudad siendo Spider-Man a tiempo completo. Sin embargo, a medida que las exigencias sobre él se intensifican, la presión desencadena una sorprendente evolución física que pone en riesgo su existencia, al mismo tiempo que un extraño y nuevo patrón de crímenes da lugar a una de las amenazas más poderosas que jamás haya enfrentado.",
+      "poster": "https://www.cinemacenter.com.ar/img_movies/3696_img2.jpg",
+      "classification": "SP - Supervisión Parental sugerida",
       "nationality": "Estados Unidos",
-      "distributor": "Disney",
-      "trailer": "https://www.youtube.com/embed/aew6VXYxYtg",
-      "source_url": "https://www.cinemacenter.com.ar/ficha/6132-HECHIZO-BIENVENIDOS-A-HEXE---2D-CAST",
+      "distributor": "UIP",
+      "trailer": null,
+      "source_url": "https://www.cinemacenter.com.ar/ficha/6146-SPIDER-MAN-UN-NUEVO-NUEVO-D-A---2D-CAST",
       "source": "Cinemacenter",
-      "trailer_source": "iframe",
+      "trailer_source": null,
       "metadata_missing": [],
       "metadata_unavailable_on_source": [
         "original_title"
       ],
       "metadata_warnings": [
-        "Fecha de estreno de Cinemacenter no válida: Jueves 26 de Noviembre de 2026",
+        "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
         "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
       ],
       "metadata_status": "complete_source",
-      "cinemacenter_movie_id": 6132,
+      "cinemacenter_movie_id": 6146,
       "cinemacenter_cinema_id": null,
       "cinemacenter_city_id": 13,
       "cinemacenter_ficha_source": "direct_ficha_link",
       "release_date_source": "Cinemacenter cartelera Tucumán"
     },
     {
-      "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
+      "title": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-02",
-      "duration_minutes": 109,
+      "release_date": "2026-12-04",
+      "duration_minutes": 80,
       "genres": [
         "Animación"
       ],
       "director": [
-        "Fawn Veerasunthorn",
-        "Jason Hand"
+        "Steve Cox",
+        "Matthew Walker"
       ],
       "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Tracey Ullman",
-        "Stephen Fry"
+        "Justin Fletcher",
+        "John Sparkes",
+        "Kate Harbour"
       ],
-      "synopsis": "Una adolescente torpe y su madre aprenden que sus peculiaridades podrían ser poderes mágicos, transformando sus vidas y revelando un reino mágico oculto.",
-      "poster": "https://www.cinemacenter.com.ar/img_movies/3581_img2.jpg",
+      "synopsis": "En los días previos a Halloween, en la granja de Mossy Bottom, el granjero destruye sin querer el huerto de calabazas de su rebaño de ovejas. Shaun se convierte en un científico loco para solucionar el problema, pero la situación empeora a partir de ahí: el granjero desaparece y se descubre que una bestia salvaje merodea por los bosques de Mossingham.",
+      "poster": "https://www.cinemacenter.com.ar/img_movies/3700_img2.jpg",
       "classification": "G - Audiencia General",
       "nationality": "Estados Unidos",
-      "distributor": "Disney",
-      "trailer": "https://www.youtube.com/embed/aew6VXYxYtg",
-      "source_url": "https://www.cinemacenter.com.ar/ficha/6132-HECHIZO-BIENVENIDOS-A-HEXE---2D-CAST",
+      "distributor": "Imagen Films",
+      "trailer": "https://www.youtube.com/embed/UIL2Fg3BOPk",
+      "source_url": "https://www.cinemacenter.com.ar/ficha/6161-SHAUN-EL-CORDERO-EL-MONSTRUO-DE-MOSSY-BOTTOM---2D-CAST",
       "source": "Cinemacenter",
       "trailer_source": "iframe",
       "metadata_missing": [],
@@ -353,11 +340,89 @@
         "original_title"
       ],
       "metadata_warnings": [
-        "Fecha de estreno de Cinemacenter no válida: Jueves 26 de Noviembre de 2026",
+        "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
         "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
       ],
       "metadata_status": "complete_source",
-      "cinemacenter_movie_id": 6132,
+      "cinemacenter_movie_id": 6161,
+      "cinemacenter_cinema_id": null,
+      "cinemacenter_city_id": 13,
+      "cinemacenter_ficha_source": "direct_ficha_link",
+      "release_date_source": "Cinemacenter cartelera Tucumán"
+    },
+    {
+      "title": "LA PSICÓPATA - 2D CAST",
+      "original_title": null,
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "duration_minutes": 90,
+      "genres": [
+        "Thriller"
+      ],
+      "director": [
+        "Zachary Wigon"
+      ],
+      "cast": [
+        "Maika Monroe"
+      ],
+      "synopsis": "En 1858, la institutriz psicópata Winifred Notty llega a la Casa Ensor para enseñar a los niños. A medida que los empleados desaparecen misteriosamente, los propietarios comienzan a sospechar de sus verdaderos motivos.​",
+      "poster": "https://www.cinemacenter.com.ar/img_movies/3616_img2.jpg",
+      "classification": "R17 - Restringida para menores de 17 años",
+      "nationality": "Reino Unido",
+      "distributor": "Diamond Films",
+      "trailer": "https://www.youtube.com/embed/DwlyKbkkuuM",
+      "source_url": "https://www.cinemacenter.com.ar/ficha/6162-LA-PSIC-PATA---2D-CAST",
+      "source": "Cinemacenter",
+      "trailer_source": "iframe",
+      "metadata_missing": [],
+      "metadata_unavailable_on_source": [
+        "original_title"
+      ],
+      "metadata_warnings": [
+        "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
+        "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+      ],
+      "metadata_status": "complete_source",
+      "cinemacenter_movie_id": 6162,
+      "cinemacenter_cinema_id": null,
+      "cinemacenter_city_id": 13,
+      "cinemacenter_ficha_source": "direct_ficha_link",
+      "release_date_source": "Cinemacenter cartelera Tucumán"
+    },
+    {
+      "title": "LA PSICÓPATA - 2D SUB",
+      "original_title": null,
+      "year": 2026,
+      "release_date": "2026-12-06",
+      "duration_minutes": 90,
+      "genres": [
+        "Thriller"
+      ],
+      "director": [
+        "Zachary Wigon"
+      ],
+      "cast": [
+        "Maika Monroe"
+      ],
+      "synopsis": "En 1858, la institutriz psicópata Winifred Notty llega a la Casa Ensor para enseñar a los niños. A medida que los empleados desaparecen misteriosamente, los propietarios comienzan a sospechar de sus verdaderos motivos.​",
+      "poster": "https://www.cinemacenter.com.ar/img_movies/3616_img2.jpg",
+      "classification": "R17 - Restringida para menores de 17 años",
+      "nationality": "Reino Unido",
+      "distributor": "Diamond Films",
+      "trailer": "https://www.youtube.com/embed/DwlyKbkkuuM",
+      "source_url": "https://www.cinemacenter.com.ar/ficha/6165-LA-PSIC-PATA---2D-SUB",
+      "source": "Cinemacenter",
+      "trailer_source": "iframe",
+      "metadata_missing": [],
+      "metadata_unavailable_on_source": [
+        "original_title"
+      ],
+      "metadata_warnings": [
+        "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
+        "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+      ],
+      "metadata_status": "complete_source",
+      "cinemacenter_movie_id": 6165,
       "cinemacenter_cinema_id": null,
       "cinemacenter_city_id": 13,
       "cinemacenter_ficha_source": "direct_ficha_link",
@@ -397,8 +462,8 @@
     }
   ],
   "summary": {
-    "total": 8,
-    "complete_source": 7,
+    "total": 10,
+    "complete_source": 9,
     "partial_source": 1,
     "without_metadata": 0,
     "upcoming_with_metadata": 0,
