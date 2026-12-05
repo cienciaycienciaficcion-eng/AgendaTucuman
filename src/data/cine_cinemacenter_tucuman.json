@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-04T17:58:48.911373-03:00",
-  "reference_date": "2026-12-04",
+  "generated_at": "2026-12-05T05:02:51.117052-03:00",
+  "reference_date": "2026-12-05",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "fe78a95efebe474f131ceae36d1586f3e9eb2ab973aa3c8ff46622e45fdd2d45"
+    "pdf_sha256": "7d78ca134b41728fb42bae9ce24ab8691851f3d0391208184f2c5d266f7a8bd3"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -34,9 +34,7 @@
         "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "16:40"
-          ],
+          "viernes": [],
           "sábado": [
             "16:40"
           ],
@@ -54,12 +52,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-04",
-            "time": "16:40",
-            "datetime": "2026-12-04T16:40:00",
-            "weekday": "viernes"
-          },
           {
             "date": "2026-12-05",
             "time": "16:40",
@@ -96,7 +88,7 @@
           "title": "EL GATO CON SOMBRERO - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-04",
+          "release_date": "2026-12-05",
           "duration_minutes": 114,
           "genres": [
             "Animación Familiar"
@@ -147,10 +139,7 @@
         "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "19:20",
-            "22:30"
-          ],
+          "viernes": [],
           "sábado": [
             "19:20",
             "22:30"
@@ -172,18 +161,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-04",
-            "time": "19:20",
-            "datetime": "2026-12-04T19:20:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "22:30",
-            "datetime": "2026-12-04T22:30:00",
-            "weekday": "viernes"
-          },
           {
             "date": "2026-12-05",
             "time": "19:20",
@@ -244,7 +221,7 @@
           "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-04",
+          "release_date": "2026-12-05",
           "duration_minutes": 158,
           "genres": [
             "Acción Ciencia Ficción"
@@ -382,9 +359,7 @@
         "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "21:30"
-          ],
+          "viernes": [],
           "sábado": [
             "21:30"
           ],
@@ -402,12 +377,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-04",
-            "time": "21:30",
-            "datetime": "2026-12-04T21:30:00",
-            "weekday": "viernes"
-          },
           {
             "date": "2026-12-05",
             "time": "21:30",
@@ -444,7 +413,7 @@
           "title": "LA NUEVA FOCKER - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-04",
+          "release_date": "2026-12-05",
           "duration_minutes": 105,
           "genres": [
             "Comedia Familiar"
@@ -501,13 +470,7 @@
         "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "17:00",
-            "18:00",
-            "19:30",
-            "20:20",
-            "21:50"
-          ],
+          "viernes": [],
           "sábado": [
             "18:00",
             "19:30",
@@ -544,36 +507,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-04",
-            "time": "17:00",
-            "datetime": "2026-12-04T17:00:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "18:00",
-            "datetime": "2026-12-04T18:00:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "19:30",
-            "datetime": "2026-12-04T19:30:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "20:20",
-            "datetime": "2026-12-04T20:20:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "21:50",
-            "datetime": "2026-12-04T21:50:00",
-            "weekday": "viernes"
-          },
           {
             "date": "2026-12-05",
             "time": "18:00",
@@ -724,7 +657,7 @@
           "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-04",
+          "release_date": "2026-12-05",
           "duration_minutes": 109,
           "genres": [
             "Animación"
@@ -852,10 +785,7 @@
         "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "17:10",
-            "22:20"
-          ],
+          "viernes": [],
           "sábado": [
             "17:10",
             "22:20"
@@ -877,18 +807,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-04",
-            "time": "17:10",
-            "datetime": "2026-12-04T17:10:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "22:20",
-            "datetime": "2026-12-04T22:20:00",
-            "weekday": "viernes"
-          },
           {
             "date": "2026-12-05",
             "time": "17:10",
@@ -949,7 +867,7 @@
           "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-04",
+          "release_date": "2026-12-05",
           "duration_minutes": 163,
           "genres": [
             "Acción Ciencia Ficción"
@@ -1001,10 +919,7 @@
         "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "17:20",
-            "20:30"
-          ],
+          "viernes": [],
           "sábado": [
             "17:20",
             "20:30"
@@ -1027,18 +942,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-04",
-            "time": "17:20",
-            "datetime": "2026-12-04T17:20:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "20:30",
-            "datetime": "2026-12-04T20:30:00",
-            "weekday": "viernes"
-          },
           {
             "date": "2026-12-05",
             "time": "17:20",
@@ -1105,7 +1008,7 @@
           "title": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-04",
+          "release_date": "2026-12-05",
           "duration_minutes": 80,
           "genres": [
             "Animación"
@@ -1158,10 +1061,7 @@
         "week_end": "2026-12-09",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "19:10",
-            "22:40"
-          ],
+          "viernes": [],
           "sábado": [
             "17:00",
             "19:10",
@@ -1184,18 +1084,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-04",
-            "time": "19:10",
-            "datetime": "2026-12-04T19:10:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "22:40",
-            "datetime": "2026-12-04T22:40:00",
-            "weekday": "viernes"
-          },
           {
             "date": "2026-12-05",
             "time": "17:00",
@@ -1262,7 +1150,7 @@
           "title": "LA PSICÓPATA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-04",
+          "release_date": "2026-12-05",
           "duration_minutes": 90,
           "genres": [
             "Thriller"
