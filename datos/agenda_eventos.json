@@ -148,258 +148,6 @@
     "summary_source_hash": "cf12b4c0e7511a389fc30d96a8c4277182b8f59233eb138f24321262d5d214ca"
   },
   {
-    "id": "47920",
-    "source": "MEC",
-    "title": "3, 4 y 5 de Diciembre | El Espacio INCAA proyecta «Perfume», el documental sobre María Gabriela Epumer",
-    "url": "https://agendatucuman.com.ar/eventos/3-4-y-5-de-diciembre-el-espacio-incaa-proyecta-perfume-el-documental-sobre-maria-gabriela-epumer/",
-    "date_start": "2026-12-03",
-    "date_end": "2026-12-05",
-    "time_start": "20:00",
-    "time_end": "",
-    "start_datetime": "2026-12-03T20:00:00-03:00",
-    "end_datetime": "",
-    "description": "El cine nacional vuelve a la pantalla grande del Espacio INCAA Tucumán con «Perfume», el documental de Lucía S. Ruiz sobre María Gabriela Epumer. Las funciones son el jueves 3, el viernes 4 y el sábado 5 de diciembre, siempre a las 20, y la del sábado contará con la presencia de la directora. Una cita imperdible para los amantes del rock nacional que buscan qué hacer en Tucumán esta semana. La historia de una guitarrista única María Gabriela Epumer fue una mujer que, con un talento innovador, creaba y tocaba rock en los ’80 y ’90. Integró Viuda e Hijas de Roque Enroll, fue guitarrista de Charly García y desarrolló una carrera como solista. Veinte años después de su prematura muerte, el documental accede a 50 horas de material filmado por ella misma: conciertos multitudinarios y momentos de profunda intimidad en estudios de grabación y en su hogar. Un viaje musical «Perfume» propone un recorrido que rescata la obra de una artista sensible y magnética, a partir de sus propias imágenes. Es una oportunidad para redescubrir a una figura clave del rock argentino y para ver en pantalla grande registros inéditos de una época dorada de la música nacional. La directora, en Tucumán La función del sábado 5 de diciembre será especial: contará con la presencia de la directora del film, Lucía S. Ruiz, para compartir la experiencia con el público tucumano. Si te gusta el cine documental y la música, agendá la fecha y no te pierdas esta proyección. Entradas La entrada general cuesta $5.000, y estudiantes y jubilados pagan $2.500. Las funciones se realizan en el Espacio INCAA Tucumán, que funciona en la Sala Hynes O’Connor, San Martín 251. Resumen Película: «Perfume», de Lucía S. Ruiz. Fechas: jueves 3, viernes 4 y sábado 5 de diciembre. Hora: 20. Lugar: Espacio INCAA Tucumán – Sala Hynes O’Connor, San Martín 251, San Miguel de Tucumán. Entradas: general $5.000; estudiantes y jubilados $2.500. Especial: el sábado, con la presencia de la directora. Fuentes: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda); Espacio INCAA Tucumán (Instagram @espacioincaatucuman); Agenda El Tucumano.",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/perfume-lucia-s-ruiz-espacio-incaa.jpg",
-    "price": 5000.0,
-    "currency": "ARS",
-    "is_free": false,
-    "location": "Espacio INCAA – Sala Hynes O'Connor",
-    "address": "San Martín 251",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Cine"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Espacio+INCAA+%E2%80%93+Sala+Hynes+O%27Connor%2C+San+Mart%C3%ADn+251%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-03",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-12-03T20:00:00-03:00",
-        "end_datetime": ""
-      },
-      {
-        "date": "2026-12-04",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-12-04T20:00:00-03:00",
-        "end_datetime": ""
-      },
-      {
-        "date": "2026-12-05",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T20:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_days",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-03",
-      "card_time": "20:00",
-      "date": "title_days",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El Espacio INCAA Tucumán proyecta el documental «Perfume», de Lucía S. Ruiz, sobre la vida y obra de la música María Gabriela Epumer. Las funciones son del 3 al 5 de diciembre a las 20 en la Sala Hynes O’Connor, ubicada en San Martín 251, y la función del sábado contará con la presencia de la directora. La entrada general cuesta 5000 pesos, mientras que estudiantes y jubilados pagan 2500 pesos.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "32634b8d5fc6b14d7ffd485fabeb157895fbc5c8769f42a4ba66aeb3c74c5a85"
-  },
-  {
-    "id": "47971",
-    "source": "MEC",
-    "title": "4 y 5 de Diciembre | La feria «Manos que Crean» de Casa Azul vuelve a la Plaza Libertad",
-    "url": "https://agendatucuman.com.ar/eventos/4-y-5-de-diciembre-la-feria-manos-que-crean-de-casa-azul-vuelve-a-la-plaza-libertad/",
-    "date_start": "2026-12-04",
-    "date_end": "2026-12-05",
-    "time_start": "18:00",
-    "time_end": "",
-    "start_datetime": "2026-12-04T18:00:00-03:00",
-    "end_datetime": "",
-    "description": "La feria emprendedora «Manos que Crean» vuelve a la Plaza Libertad el viernes 4 y el sábado 5 de diciembre, de 18 a 21.30, con entrada libre y gratuita. Una propuesta solidaria y familiar para quienes buscan qué hacer en Tucumán el fin de semana. Trabajo artesanal de familias La feria es un espacio impulsado por Casa Azul para apoyar el trabajo artesanal de familias de niñas y niños con Condición del Espectro Autista (CEA). Reúne artesanías, gastronomía y productos locales. Actividades para toda la familia La jornada se completa con clases de baile, folklore y talleres culturales para toda la familia. Entrada libre La entrada es libre y gratuita, y la feria se suspende por lluvia. Acercate a Alberdi y Las Piedras y apoyá a los emprendedores. Resumen Evento: feria «Manos que Crean», de Casa Azul. Fechas: viernes 4 y sábado 5 de diciembre. Horario: de 18 a 21.30. Lugar: Plaza Libertad, Alberdi y Las Piedras, San Miguel de Tucumán. Entrada: libre y gratuita. Se suspende por lluvia. Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar: calendario de actividades, agenda «Qué hacer en San Miguel de Tucumán» y nota de ferias municipales del 4 al 8 de diciembre).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/manos-que-crean-casa-azul.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Plaza Libertad",
-    "address": "Alberdi 250",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Libertad%2C+Alberdi+250%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-04",
-        "time_start": "18:00",
-        "time_end": "",
-        "start_datetime": "2026-12-04T18:00:00-03:00",
-        "end_datetime": ""
-      },
-      {
-        "date": "2026-12-05",
-        "time_start": "18:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T18:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_days",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-04",
-      "card_time": "18:00",
-      "date": "title_days",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "La feria emprendedora Manos que Crean regresa los días 4 y 5 de diciembre, de 18 a 21.30, en la Plaza Libertad, ubicada en Alberdi 250. Es un espacio solidario organizado por Casa Azul que reúne artesanías, gastronomía, clases de baile y talleres culturales. La entrada es libre y gratuita, y la actividad se suspende por lluvia.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "e9bb50114440c8112a59d6a64087f551cfebae9df75a130759a0c89b47e2eb4a"
-  },
-  {
-    "id": "47966",
-    "source": "MEC",
-    "title": "4 y 5 de Diciembre | El Cementerio del Oeste abre sus puertas para visitas guiadas nocturnas gratuitas",
-    "url": "https://agendatucuman.com.ar/eventos/4-y-5-de-diciembre-el-cementerio-del-oeste-abre-sus-puertas-para-visitas-guiadas-nocturnas-gratuitas/",
-    "date_start": "2026-12-04",
-    "date_end": "2026-12-05",
-    "time_start": "20:00",
-    "time_end": "",
-    "start_datetime": "2026-12-04T20:00:00-03:00",
-    "end_datetime": "",
-    "description": "Historia, arquitectura y escultura a la luz de la noche: el viernes 4 y el sábado 5 de diciembre a las 20, el Cementerio del Oeste ofrece visitas guiadas nocturnas gratuitas, sin inscripción previa y sin cupo máximo. Una experiencia distinta para quienes buscan qué hacer en Tucumán el fin de semana. Una de las necrópolis más antiguas La Dirección de Cementerios de la Municipalidad de San Miguel de Tucumán propone recorrer el Cementerio del Oeste para redescubrir la riqueza histórica, arquitectónica y escultórica de una de las necrópolis más antiguas de la ciudad. Horarios de las visitas Las visitas nocturnas se realizan los viernes y sábados a las 20. También hay recorridos diurnos de lunes a jueves a las 17. Sin inscripción Los paseos son gratuitos, no requieren inscripción previa y no tienen cupo máximo. Solo tenés que acercarte a Asunción 150 a la hora indicada. Resumen Evento: visitas guiadas nocturnas al Cementerio del Oeste. Fechas: viernes 4 y sábado 5 de diciembre. Hora: 20. Lugar: Cementerio del Oeste, Asunción 150, San Miguel de Tucumán. Entrada: gratuita, sin inscripción ni cupo. Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/cementerio-del-oeste-visita-nocturna.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Cementerio del Oeste",
-    "address": "Asunción 150, San Miguel de Tucumán, Tucumán, Argentina",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Cementerio+del+Oeste%2C+Asunci%C3%B3n+150%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n%2C+Argentina",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-04",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-12-04T20:00:00-03:00",
-        "end_datetime": ""
-      },
-      {
-        "date": "2026-12-05",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T20:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_days",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-04",
-      "card_time": "20:00",
-      "date": "title_days",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El Cementerio del Oeste, ubicado en Asunción 150 de San Miguel de Tucumán, ofrece visitas guiadas nocturnas gratuitas para descubrir su historia, arquitectura y esculturas. Los recorridos se realizarán el viernes 4 y sábado 5 de diciembre a las 20. La actividad es libre, sin inscripción previa y sin cupo máximo.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "0826034014ea693cb73bd07f079a01a7b53f91fc77613d4f7afc301a4aac1449"
-  },
-  {
     "id": "47968",
     "source": "MEC",
     "title": "5 y 6 de Diciembre | El Bus Turístico SMT recorre gratis el circuito histórico y cultural de la ciudad",
@@ -410,19 +158,22 @@
     "time_end": "",
     "start_datetime": "2026-12-05T10:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El Bus Turístico SMT vuelve a salir el sábado 5 y el domingo 6 de diciembre a las 10 con su tradicional circuito histórico y cultural, desde la Plaza Independencia. El servicio es gratuito y requiere inscripción.</strong> Un paseo ideal para vecinos y turistas que buscan qué hacer en Tucumán el fin de semana largo.</p><h2>Los edificios de la plaza</h2><p>El recorrido comienza con una explicación de los edificios que rodean a la Plaza Independencia, como el ex Banco Provincia, el Jockey Club, la Caja Popular de Ahorros, el ex Cine Plaza, la Casa de Gobierno, el Museo Casa Padilla, la Casa Nougués, el Centro Cultural Alberto Rougés y la Iglesia Catedral, entre otros.</p><h2>Museos municipales</h2><p>Luego, el circuito continúa por los museos municipales y finalmente regresa a la Plaza Independencia.</p><h2>Cómo inscribirse</h2><p>La salida es desde la parada de calle Laprida primera cuadra. Las inscripciones se hacen con los códigos QR que están en la parada de Laprida 50 o a través del sitio web del Bus Turístico de la Municipalidad (busturistico.smt.gob.ar).</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Bus Turístico SMT – Circuito Histórico Cultural.</li><li><strong>Fechas:</strong> sábado 5 y domingo 6 de diciembre.</li><li><strong>Hora:</strong> 10.</li><li><strong>Salida:</strong> Plaza Independencia, Laprida primera cuadra, San Miguel de Tucumán.</li><li><strong>Costo:</strong> gratuito, con inscripción previa (QR en la parada o busturistico.smt.gob.ar).</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
+    "description": "El Bus Turístico SMT vuelve a salir el sábado 5 y el domingo 6 de diciembre a las 10 con su tradicional circuito histórico y cultural, desde la Plaza Independencia. El servicio es gratuito y requiere inscripción. Un paseo ideal para vecinos y turistas que buscan qué hacer en Tucumán el fin de semana largo. Los edificios de la plaza El recorrido comienza con una explicación de los edificios que rodean a la Plaza Independencia, como el ex Banco Provincia, el Jockey Club, la Caja Popular de Ahorros, el ex Cine Plaza, la Casa de Gobierno, el Museo Casa Padilla, la Casa Nougués, el Centro Cultural Alberto Rougés y la Iglesia Catedral, entre otros. Museos municipales Luego, el circuito continúa por los museos municipales y finalmente regresa a la Plaza Independencia. Cómo inscribirse La salida es desde la parada de calle Laprida primera cuadra. Las inscripciones se hacen con los códigos QR que están en la parada de Laprida 50 o a través del sitio web del Bus Turístico de la Municipalidad (busturistico.smt.gob.ar). Resumen Evento: Bus Turístico SMT – Circuito Histórico Cultural. Fechas: sábado 5 y domingo 6 de diciembre. Hora: 10. Salida: Plaza Independencia, Laprida primera cuadra, San Miguel de Tucumán. Costo: gratuito, con inscripción previa (QR en la parada o busturistico.smt.gob.ar). Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/bus-turistico-circuito-historico.jpg",
     "price": null,
     "currency": "",
-    "is_free": false,
+    "is_free": true,
     "location": "Parada del Bus Turístico SMT - Plaza Independencia",
     "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
@@ -459,11 +210,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-05",
       "card_time": "10:00",
       "date": "title_days",
@@ -473,1022 +224,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El Bus Turístico SMT realizará un recorrido gratuito por el circuito histórico y cultural de la ciudad el sábado 5 y domingo 6 de diciembre a las 10. La salida será desde la parada ubicada en Laprida 50, frente a la Plaza Independencia, en San Miguel de Tucumán. El paseo es gratuito pero requiere inscripción previa mediante códigos QR en la parada o en la web oficial.",
+    "summary": "El Bus Turístico SMT realizará un recorrido gratuito por el circuito histórico y cultural de la ciudad el sábado 5 y domingo 6 de diciembre a las 10. La salida será desde la Plaza Independencia, ubicada en Laprida 50, San Miguel de Tucumán. El paseo requiere inscripción previa mediante códigos QR en la parada o en la web municipal.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "450f2508d341076ef887af67637a74709d24fe2ac0a5f7ec1203436737e95fdc"
-  },
-  {
-    "id": "47878",
-    "source": "MEC",
-    "title": "5 de Diciembre | Los Pequeños Baikers de Tapia cierran el año con su cuarto encuentro y la gran final",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-los-pequenos-baikers-de-tapia-cierran-el-ano-con-su-cuarto-encuentro-y-la-gran-final/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "16:30",
-    "time_end": "",
-    "start_datetime": "2026-12-05T16:30:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>Las bicis más chicas también tienen su fiesta. El sábado 5 de diciembre de 2026, a las 16.30, Tapia vive el 4° Encuentro de los Pequeños Baikers, una jornada en la que los niños son los protagonistas absolutos y que marca el cierre del ciclo con la gran final.</strong> La actividad integra la agenda deportiva que difunde Tucumán Turismo y se suma a la Vuelta a Tapia de mountain bike, en una doble jornada pensada para que chicos y grandes compartan la pasión por la bici. Un plan ideal para quienes buscan qué hacer en Tucumán con los más pequeños.</p><h2>Los chicos, protagonistas sobre ruedas gordas</h2><p>El encuentro está dedicado a los pequeños ciclistas, que podrán vivir un día espectacular sobre las ruedas gordas, en contacto con la naturaleza y en uno de los mejores circuitos de la zona. La propuesta busca acercar a los niños al MTB de una manera divertida y segura.</p><h2>El cierre del cuarto y último encuentro</h2><p>Esta edición tiene un condimento especial: es el cierre del cuarto y último encuentro del ciclo e incluye la gran final de los Pequeños Baikers. Será el momento de celebrar todo lo recorrido durante el año.</p><h2>Doble jornada: una para los pequeños y otra para los papás</h2><p>La propuesta se plantea como una doble jornada: una para los chicos y otra para los adultos, que ese mismo día, desde las 14, tienen su lugar en la Vuelta a Tapia MTB. Así, toda la familia puede pasar la tarde pedaleando. Prepará la bici, el casco y las ganas: el sábado 5 los Pequeños Baikers te esperan en Tapia para cerrar el año a puro pedal.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> 4° Encuentro de los Pequeños Baikers de Tapia – Gran final.</li><li><strong>Fecha:</strong> sábado 5 de diciembre de 2026.</li><li><strong>Horario:</strong> 16.30.</li><li><strong>Lugar:</strong> Tapia, Tucumán.</li><li><strong>Para quién:</strong> niños ciclistas, con propuesta para toda la familia.</li><li><strong>Además:</strong> desde las 14, Vuelta a Tapia MTB para adultos.</li></ul><p>Fuente: Tucumán Turismo.</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/pequenos-baikers-tapia-2026.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Tapia",
-    "address": "Tapia, Tucumán",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Tapia%2C+Tapia%2C+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "16:30",
-        "time_end": "",
-        "start_datetime": "2026-12-05T16:30:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "16:30",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El sábado 5 de diciembre de 2026 a las 16.30 se realizará el 4° Encuentro de los Pequeños Baikers en Tapia, Tucumán, marcando la gran final y cierre de año para los niños ciclistas. La jornada en contacto con la naturaleza se complementa con la Vuelta a Tapia MTB para adultos desde las 14.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "a20f9755480aae45766d5335387e390b7abf90b008ed78ef3b71f889d6156c85"
-  },
-  {
-    "id": "47970",
-    "source": "MEC",
-    "title": "5 de Diciembre | El Campus Ambiental Yolanda Ortiz invita a talleres gratuitos de adornos navideños con materiales reciclados",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-el-campus-ambiental-yolanda-ortiz-invita-a-talleres-gratuitos-de-adornos-navidenos-con-materiales-reciclados/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "18:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T18:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>Las fiestas se viven también de forma sustentable: el sábado 5 de diciembre a las 18, el Campus Educativo Ambiental «Doctora Yolanda Ortiz» dicta talleres gratuitos de adornos navideños con materiales reciclados.</strong> Una propuesta ideal para hacer en familia si buscás qué hacer en Tucumán el sábado.</p><h2>Qué se aprende</h2><p>Los asistentes aprenderán a elaborar arbolitos de macramé, servilleteros navideños, pesebres de cerámica, adornos para el árbol de Navidad y renos decorativos, todo con materiales reciclados.</p><h2>Último Bingo de Plantas del año</h2><p>Además, durante la jornada se realizará el último Bingo de Plantas del año.</p><h2>Sin inscripción</h2><p>Desde la Secretaría de Ambiente y Desarrollo Sustentable informaron que los talleres son gratuitos y no requieren inscripción previa. Los cupos son limitados y se asignan por orden de llegada, así que conviene ir temprano a Lamadrid al 3700.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> talleres navideños con materiales reciclados y Bingo de Plantas.</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Hora:</strong> 18.</li><li><strong>Lugar:</strong> Campus Educativo Ambiental «Doctora Yolanda Ortiz», Lamadrid 3700, San Miguel de Tucumán.</li><li><strong>Costo:</strong> gratuito, sin inscripción. Cupos limitados por orden de llegada.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/talleres-navidenos-campus-ambiental.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Campus Educativo Ambiental «Doctora Yolanda Ortiz»",
-    "address": "Lamadrid 3700, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Campus+Educativo+Ambiental+%C2%ABDoctora+Yolanda+Ortiz%C2%BB%2C+Lamadrid+3700%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "18:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T18:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "18:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El sábado 5 de diciembre a las 18, el Campus Educativo Ambiental Doctora Yolanda Ortiz, ubicado en Lamadrid 3700 en San Miguel de Tucumán, ofrece talleres gratuitos de adornos navideños con materiales reciclados y el último Bingo de Plantas del año. La actividad es abierta y sin inscripción previa. Los cupos son limitados por orden de llegada.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "499b5b5a1cf45609d90f82b9c0dcf778ab56dd0b893192e46e8ac1c7e62cc735"
-  },
-  {
-    "id": "47934",
-    "source": "MEC",
-    "title": "5 de Diciembre | El Primer Festival de Murgas llena de canto y alegría la Casa de la Cultura del Parque 9 de Julio",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-el-primer-festival-de-murgas-llena-de-canto-y-alegria-la-casa-de-la-cultura-del-parque-9-de-julio/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "18:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T18:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El canto colectivo y la alegría del carnaval tienen su fiesta: el sábado 5 de diciembre, de 18 a 22, la Casa de la Cultura del Parque 9 de Julio recibe el Primer Festival de Murgas, una propuesta abierta a toda la comunidad con entrada libre y gratuita.</strong> Un plan perfecto para quienes buscan qué hacer en Tucumán el sábado con amigos o en familia.</p><h2>Seis agrupaciones locales</h2><p>A lo largo de la tarde y la noche, el escenario recibirá a distintas agrupaciones tucumanas: Pa’ Ladrar Fino, Fuleros del Bajo, Doña Dominga, el Taller de murga uruguaya de la Municipalidad, Murga La Mágica y Malandras de Momo.</p><h2>Una celebración del género</h2><p>El festival celebra el canto colectivo y la alegría característica de la murga, un género que en Tucumán tiene cada vez más seguidores y agrupaciones. La actividad forma parte de la agenda cultural de la Municipalidad de San Miguel de Tucumán para este fin de semana.</p><h2>Entrada libre</h2><p>La entrada es libre y gratuita. Tené en cuenta que el festival se suspende en caso de lluvia. Llevá tu reposera, sumate a la ronda y disfrutá de una tarde a puro bombo y platillo.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Primer Festival de Murgas.</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Horario:</strong> de 18 a 22.</li><li><strong>Lugar:</strong> Casa de la Cultura, Parque 9 de Julio, San Miguel de Tucumán.</li><li><strong>Agrupaciones:</strong> Pa’ Ladrar Fino, Fuleros del Bajo, Doña Dominga, Taller de murga uruguaya de la Municipalidad, Murga La Mágica y Malandras de Momo.</li><li><strong>Entrada:</strong> libre y gratuita. Se suspende por lluvia.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/primer-festival-de-murgas.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Casa de la Cultura Municipal – Parque 9 de Julio",
-    "address": "Av. Gobernador del Campo y Capitán Cáceres, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+de+la+Cultura+Municipal+%E2%80%93+Parque+9+de+Julio%2C+Av.+Gobernador+del+Campo+y+Capit%C3%A1n+C%C3%A1ceres%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "18:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T18:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "18:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El sábado 5 de diciembre, de 18 a 22, se realiza el Primer Festival de Murgas en la Casa de la Cultura del Parque 9 de Julio. El evento cuenta con la participación de seis agrupaciones locales y entrada libre y gratuita. Se sugiere llevar reposera y se suspende en caso de lluvia.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "a587087c3a480af3826da943cd5d962e54bbbec47f9b60aa41ef5db30391c18b"
-  },
-  {
-    "id": "47926",
-    "source": "MEC",
-    "title": "5 de Diciembre | Milagro’s Academia de Canto presenta su Muestra 2026 en la Casa de la Cultura de Yerba Buena",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-milagros-academia-de-canto-presenta-su-muestra-2026-en-la-casa-de-la-cultura-de-yerba-buena/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "18:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T18:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>Las alumnas y los alumnos de Milagro’s Academia de Canto suben al escenario de la Casa de la Cultura de Yerba Buena para mostrar todo lo trabajado durante el año. La Muestra de Canto 2026 tendrá dos funciones el sábado 5 de diciembre, a las 18 y a las 20.30.</strong> Si buscás qué hacer en Tucumán el sábado y querés disfrutar del talento local, esta es una gran opción.</p><h2>Dos funciones llenas de voces</h2><p>La academia de la profesora Milagros Medina presenta dos funciones llenas de voces, emoción y talento de la ciudad. Es el cierre de un año de formación en el que cada alumna y alumno tendrá su momento sobre el escenario.</p><h2>Entradas con sorteo</h2><p>La entrada cuesta $15.000 y, con tu número, participás de un sorteo: no te olvides de dejar tus datos al ingresar. La propuesta forma parte de la programación de la Dirección de Cultura de Yerba Buena en la Casa de la Cultura.</p><h2>Una noche a pura música</h2><p>Elegí la función que más te convenga y acompañá a las nuevas voces de Yerba Buena en esta celebración de fin de año.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Muestra de Canto 2026 de Milagro’s Academia de Canto (Prof. Milagros Medina).</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Horarios:</strong> 18 y 20.30.</li><li><strong>Lugar:</strong> Casa de la Cultura de Yerba Buena, Higueritas 1850.</li><li><strong>Entrada:</strong> $15.000, con participación en un sorteo.</li></ul><p>Fuente: Cultura Yerba Buena (Instagram @ybcultura).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/muestra-de-canto-milagros-yerba-buena.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Casa de la Cultura de Yerba Buena",
-    "address": "Las Higueritas 1850, Yerba Buena",
-    "city": "Yerba Buena",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+de+la+Cultura+de+Yerba+Buena%2C+Las+Higueritas+1850%2C+Yerba+Buena%2C+Tucum%C3%A1n%2C+Argentina",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "18:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T18:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "18:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "Milagro’s Academia de Canto presenta su muestra anual de fin de año con el talento de sus alumnos en el escenario. El evento se realizará el sábado 5 de diciembre en la Casa de la Cultura de Yerba Buena, ubicada en Las Higueritas 1850, con funciones a las 18 y a las 20:30. Las entradas tienen un valor de $15.000 e incluyen la participación en un sorteo al ingresar los datos.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "5529aeb9296c3d120357ec8312a00128b00865ca2525ef10bd205ed06277bd7f"
-  },
-  {
-    "id": "47885",
-    "source": "MEC",
-    "title": "5 de Diciembre | “El mundo es decirlo”, el ciclo de poesía y música del MUNT, cierra el año en el Centro Cultural Virla",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-el-mundo-es-decirlo-el-ciclo-de-poesia-y-musica-del-munt-cierra-el-ano-en-el-centro-cultural-virla/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "18:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T18:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La palabra y la música vuelven a encontrarse para despedir el año. El sábado 5 de diciembre de 2026, a las 18, el subsuelo del Centro Cultural Virla recibe la cuarta edición de “El mundo es decirlo”, el ciclo de poesía y música del Museo de la Universidad Nacional de Tucumán (MUNT), con entrada libre y gratuita.</strong> Pensado como un espacio abierto de encuentro, reflexión e intercambio entre escritores, artistas y público, el ciclo es una propuesta ideal para quienes buscan qué hacer en Tucumán en una tarde de sábado distinta.</p><h2>Una tarde de lecturas compartidas</h2><p>En esta edición participan Inés Aráoz, Belén Cianferoni, Lucía Aragón, Roberto Reynoso, Agustina Lazarte, Nacho Jurao, Eliana Costilla, Gabriel Gómez Saavedra y Manuel Martínez Novillo, quienes compartirán sus textos con el público.</p><h2>Música en vivo</h2><p>La música estará a cargo de Leopoldo Deza, que acompañará la jornada y le dará un clima especial a las lecturas.</p><h2>Un ciclo de la UNT para toda la comunidad</h2><p>“El mundo es decirlo” es organizado por el MUNT junto a la Secretaría de Extensión Universitaria de la UNT y el Centro Cultural Virla. El encuentro se realiza en el subsuelo de la sala, en 25 de Mayo 265. Si te gusta la poesía o simplemente querés descubrir nuevas voces tucumanas, acercate el sábado y sumate a esta ronda de palabras y música.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> “El mundo es decirlo”, ciclo de poesía y música del MUNT – 4.ª edición.</li><li><strong>Fecha:</strong> sábado 5 de diciembre de 2026.</li><li><strong>Hora:</strong> 18.</li><li><strong>Lugar:</strong> Subsuelo del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán.</li><li><strong>Participan:</strong> Inés Aráoz, Belén Cianferoni, Lucía Aragón, Roberto Reynoso, Agustina Lazarte, Nacho Jurao, Eliana Costilla, Gabriel Gómez Saavedra y Manuel Martínez Novillo.</li><li><strong>Música:</strong> Leopoldo Deza.</li><li><strong>Entrada:</strong> libre y gratuita.</li></ul><p>Fuente: Centro Cultural Virla y Secretaría de Extensión Universitaria UNT (Instagram).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/el-mundo-es-decirlo-munt-virla.webp",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Centro Cultural Virla",
-    "address": "25 de Mayo 265 - San Miguel De Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "el MUNT junto a la Secretaría de Extensión Universitaria de la UNT y el Centro Cultural Virla",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "18:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T18:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "18:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El sábado 5 de diciembre de 2026 a las 18 se realizará la cuarta edición del ciclo de poesía y música \"El mundo es decirlo\" en el subsuelo del Centro Cultural Virla, ubicado en 25 de Mayo 265, San Miguel de Tucumán. El evento de cierre de año contará con lecturas de destacados artistas locales y música en vivo a cargo de Leopoldo Deza. La entrada es libre y gratuita.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "e2596644a3ed5410d81d3a76fce52b375349b83409b52120dc2a591ba18880b2"
-  },
-  {
-    "id": "47935",
-    "source": "MEC",
-    "title": "5 de Diciembre | «Guitarras Vivas» invita a descubrir el oficio del luthier en la Casa Museo de la Ciudad",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-guitarras-vivas-invita-a-descubrir-el-oficio-del-luthier-en-la-casa-museo-de-la-ciudad/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "18:30",
-    "time_end": "",
-    "start_datetime": "2026-12-05T18:30:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La guitarra es la protagonista del encuentro «Guitarras Vivas», que se realiza el sábado 5 de diciembre a las 18.30 en la Casa Museo de la Ciudad, con entrada libre y gratuita.</strong> Una propuesta para los amantes de la música que buscan qué hacer en Tucumán el sábado por la tarde.</p><h2>El oficio detrás del instrumento</h2><p>La propuesta invita a descubrir el oficio artesanal que hay detrás de la guitarra: cómo se construye, qué maderas y técnicas se usan y el trabajo minucioso de quienes la fabrican.</p><h2>Música acústica toda la jornada</h2><p>Además, durante toda la jornada habrá presentaciones acústicas para disfrutar del sonido del instrumento en vivo, en el marco de una de las casonas históricas del centro tucumano.</p><h2>Entrada libre</h2><p>La entrada es libre y gratuita, y la actividad no se suspende en caso de lluvia. Acercate a Salta 532 y viví una tarde dedicada a las cuerdas.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> encuentro «Guitarras Vivas».</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Hora:</strong> 18.30.</li><li><strong>Lugar:</strong> Casa Museo de la Ciudad, Salta 532, San Miguel de Tucumán.</li><li><strong>Entrada:</strong> libre y gratuita. No se suspende por lluvia.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/guitarras-vivas-casa-museo.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Casa Museo de la Ciudad",
-    "address": "Salta 532",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+Museo+de+la+Ciudad%2C+Salta+532%2C+Tucum%C3%A1n%2C+Argentina",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "18:30",
-        "time_end": "",
-        "start_datetime": "2026-12-05T18:30:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "18:30",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El encuentro Guitarras Vivas invita a descubrir el oficio artesanal de los luthiers y disfrutar de música acústica en vivo. Se realiza el sábado 5 de diciembre a las 18.30 en la Casa Museo de la Ciudad, ubicada en Salta 532. La entrada es libre y gratuita y la actividad no se suspende por lluvia.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "5cb9d411d5075abeb2cbfe957599ed090c965b52890babca61db68ffd2f794bc"
-  },
-  {
-    "id": "47972",
-    "source": "MEC",
-    "title": "5 de Diciembre | Papá Noel recorre la Plaza Independencia para saludar a los más chicos",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-papa-noel-recorre-la-plaza-independencia-para-saludar-a-los-mas-chicos/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "19:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T19:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La magia de la Navidad llega a la Plaza Independencia: el sábado 5 de diciembre, de 19 a 21, Papá Noel recorrerá la plaza para saludar a los más chicos y compartir una tarde llena de ilusión.</strong> Un plan imperdible para las familias que buscan qué hacer en Tucumán el sábado.</p><h2>Una tarde para los chicos</h2><p>La propuesta invita a que niñas y niños se encuentren con Papá Noel en pleno centro de la ciudad, en la previa de las fiestas.</p><h2>Organiza la Municipalidad</h2><p>La actividad está organizada por la Dirección de Promoción de Eventos de la Municipalidad de San Miguel de Tucumán, y se suspende en caso de lluvia.</p><h2>Llevá la cámara</h2><p>Acercate a 25 de Mayo y San Martín con los chicos y aprovechá para llevarte la foto con Papá Noel.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Papá Noel en Plaza Independencia.</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Horario:</strong> de 19 a 21.</li><li><strong>Lugar:</strong> Plaza Independencia, 25 de Mayo y San Martín, San Miguel de Tucumán.</li><li><strong>Entrada:</strong> libre. Se suspende por lluvia.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/papa-noel-plaza-independencia.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Plaza Independencia",
-    "address": "Laprida 50",
-    "city": "",
-    "organizer": "la Municipalidad",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Independencia%2C+Laprida+50%2C+Tucum%C3%A1n%2C+Argentina",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "19:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T19:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "19:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "Papá Noel recorrerá la Plaza Independencia para saludar a los más chicos y compartir una tarde en familia. La cita es el sábado 5 de diciembre, de 19 a 21, en Laprida 50, San Miguel de Tucumán. La actividad es libre y se suspende en caso de lluvia.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "e5071180427f74b36f6ac67600891819b2d204300444049a015a8bbfa1eda56f"
-  },
-  {
-    "id": "47973",
-    "source": "MEC",
-    "title": "5 de Diciembre | «Las luces de mi ciudad», el recorrido nocturno gratuito del Bus Turístico SMT",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-las-luces-de-mi-ciudad-el-recorrido-nocturno-gratuito-del-bus-turistico-smt/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "20:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T20:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>San Miguel de Tucumán de noche y desde otra perspectiva: el sábado 5 de diciembre a las 20, el Bus Turístico SMT ofrece otra vez «Las luces de mi ciudad», su recorrido nocturno gratuito, con salida desde la Plaza Independencia.</strong> Un paseo distinto para quienes buscan qué hacer en Tucumán el sábado a la noche.</p><h2>Selfies e iluminación</h2><p>Durante el trayecto se hacen paradas «selfie» en lugares icónicos, se recorren los principales polos de esparcimiento de la ciudad y se destaca la iluminación arquitectónica de los teatros Mercedes Sosa, San Martín y Alberdi.</p><h2>Con intervenciones artísticas</h2><p>El paseo incluye además intervenciones artísticas y culturales a lo largo del recorrido.</p><h2>Cómo inscribirse</h2><p>La salida es desde Laprida primera cuadra. La inscripción se hace a través del sitio del Bus Turístico de la Municipalidad (busturistico.smt.gob.ar). La actividad es gratuita y se suspende en caso de lluvias fuertes.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> «Las luces de mi ciudad», Bus Turístico nocturno.</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Hora:</strong> 20.</li><li><strong>Salida:</strong> Plaza Independencia, Laprida primera cuadra, San Miguel de Tucumán.</li><li><strong>Costo:</strong> gratuito, con inscripción previa. Se suspende por lluvias fuertes.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/las-luces-de-mi-ciudad-bus-nocturno.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Parada del Bus Turístico SMT - Plaza Independencia",
-    "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T20:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "20:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El sábado 5 de diciembre a las 20 se realizará «Las luces de mi ciudad», un recorrido nocturno gratuito en el Bus Turístico SMT. La salida será desde la Plaza Independencia, en Laprida 50, San Miguel de Tucumán. El paseo incluye paradas en puntos icónicos e intervenciones artísticas, requiriendo inscripción previa en busturistico.smt.gob.ar y suspendiéndose por lluvias fuertes.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "900bbb3826789088b77f2ebf67bdcf15105a83da65443dc2c3a92ea7017a9597"
-  },
-  {
-    "id": "47930",
-    "source": "MEC",
-    "title": "5 de Diciembre | 180 Grados rinde tributo a Luis Alberto Spinetta en la Casa de la Cultura de Tafí Viejo",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-180-grados-rinde-tributo-a-luis-alberto-spinetta-en-la-casa-de-la-cultura-de-tafi-viejo/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La banda 180 Grados presenta un homenaje a Luis Alberto Spinetta, uno de los grandes referentes de la música argentina. El show será el sábado 5 de diciembre a las 21, en la Casa de la Cultura Catalina Albarracín de Suárez, de Tafí Viejo.</strong> Para los fans del rock nacional que buscan qué hacer en Tucumán el sábado a la noche, una cita para no perderse.</p><h2>El universo del Flaco</h2><p>El tributo propone una noche para volver a encontrarse con las canciones, la poesía y ese universo musical de Spinetta que sigue acompañando a distintas generaciones. Un repaso por el legado de un artista imprescindible, interpretado en vivo por una banda tucumana.</p><h2>La agenda cultural de Tafí Viejo</h2><p>El recital forma parte de la programación de fin de semana largo de la Secretaría de Gestión Cultural y Gestión Educativa de la Municipalidad de Tafí Viejo, que se suma a las propuestas para recibir diciembre y las fiestas en la Ciudad del Limón.</p><h2>Entradas</h2><p>La entrada cuesta $10.000. Acercate a la Casa de la Cultura, en avenida Alem 753, y compartí una noche de música para celebrar al Flaco.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> «Tributo a Luis Alberto Spinetta», por 180 Grados.</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Hora:</strong> 21.</li><li><strong>Lugar:</strong> Casa de la Cultura Catalina Albarracín de Suárez, avenida Alem 753, Tafí Viejo.</li><li><strong>Entrada:</strong> $10.000.</li></ul><p>Fuentes: Culturas Tafí Viejo (Instagram @culturas_tafiviejo); Municipalidad de Tafí Viejo (Instagram @municipalidad_de_tafiviejo).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/180-grados-tributo-spinetta-tafi-viejo.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Casa de la Cultura Catalina Albarracín de Suárez",
-    "address": "Avenida Alem 753, Tafí Viejo, Tucumán",
-    "city": "Tafí Viejo",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+de+la+Cultura+Catalina+Albarrac%C3%ADn+de+Su%C3%A1rez%2C+Avenida+Alem+753%2C+Taf%C3%AD+Viejo%2C+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "La banda 180 Grados presenta un tributo en vivo a Luis Alberto Spinetta con un recorrido por sus grandes canciones y poesía. El show se realizará el sábado 5 de diciembre a las 21 en la Casa de la Cultura Catalina Albarracín de Suárez, ubicada en Avenida Alem 753, Tafí Viejo. Las entradas tienen un valor de $10.000 y se adquieren en el lugar.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "84ca585a916a5b825778063810438efb4557280db0100b4b1ac82d6305608ebe"
-  },
-  {
-    "id": "46856",
-    "source": "MEC",
-    "title": "5 de Diciembre | Abril Olivera llega a Tucumán para presentar “Río de la Plata”, su nuevo álbum, en La Gesta Cultural",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-abril-olivera-llega-a-tucuman-para-presentar-rio-de-la-plata-su-nuevo-album-en-la-gesta-cultural/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>¡Una de las voces destacadas de la nueva generación del R&amp;B argentino llega a Tucumán! El sábado 5 de diciembre de 2026, Abril Olivera se presentará en La Gesta Cultural con un espectáculo en el que dará a conocer en vivo “Río de la Plata”, su segundo álbum de estudio.</strong></p><p>Reconocida también por ser una de las voces de <strong>NAFTA</strong>, la artista propone una experiencia musical que combina R&amp;B, soul, jazz, bossa nova, funk y hip-hop, con una identidad sonora propia que la posiciona entre las nuevas referentes de la música argentina.</p><p>El concierto tendrá lugar en <strong>La Gesta Cultural, ubicada en avenida Alem 747 de San Miguel de Tucumán</strong>, y las entradas anticipadas ya están disponibles a través de NorteTicket, con una primera tanda limitada desde <strong>$15.000</strong>.</p><h2>Abril Olivera presenta “Río de la Plata” en Tucumán</h2><p>La llegada de Abril Olivera a Tucumán forma parte de la presentación de <strong>“Río de la Plata”</strong>, su segundo trabajo discográfico, una nueva etapa en su recorrido como solista.</p><p>Con una propuesta que cruza diferentes géneros de la música contemporánea, la cantante construye un universo artístico donde conviven las influencias del soul y del R&amp;B con ritmos y sonoridades vinculados a la música latinoamericana.</p><p>Su estilo se caracteriza por una interpretación vocal expresiva y una búsqueda musical que no se limita a un único género.</p><p>En esta nueva presentación, el público tucumano tendrá la oportunidad de acercarse a su repertorio y descubrir en vivo las canciones de un álbum que representa otro capítulo de su desarrollo artístico.</p><h2>Una de las voces de NAFTA y una referente del nuevo R&amp;B argentino</h2><p><strong>Abril Olivera es conocida por su participación en NAFTA</strong>, una de las agrupaciones que contribuyeron a renovar la escena del soul y el R&amp;B en Argentina.</p><p>Con una propuesta que combina influencias de la música afroamericana y sonidos contemporáneos, NAFTA logró construir una identidad musical reconocible, acercando estos géneros a nuevas generaciones de oyentes.</p><p>En paralelo, Olivera desarrolla su carrera como solista, explorando diferentes texturas musicales y ampliando sus posibilidades interpretativas.</p><p>Su música reúne elementos del <strong>jazz, la bossa nova, el soul, el funk y el hip-hop</strong>, en una combinación que refleja la diversidad de influencias que atraviesan su propuesta.</p><p>Esta versatilidad le permite moverse entre melodías delicadas, ritmos envolventes y composiciones de sensibilidad contemporánea.</p><h2>“Río de la Plata”: una nueva etapa en su carrera solista</h2><p>Con su segundo álbum de estudio, Abril Olivera continúa consolidando un camino musical propio, independiente de su participación en proyectos colectivos.</p><p><strong>“Río de la Plata”</strong> representa el trabajo que la cantante traerá al escenario tucumano, ofreciendo al público la posibilidad de conocer su nueva propuesta artística en el formato de un concierto en vivo.</p><p>La combinación de géneros y la personalidad de su interpretación vocal serán parte de los principales atractivos de una presentación destinada a quienes disfrutan de las nuevas expresiones de la música argentina.</p><p>Para los seguidores de NAFTA, el espectáculo también será una oportunidad de descubrir otra faceta artística de una de sus voces.</p><h2>¿Dónde comprar las entradas para Abril Olivera en Tucumán?</h2><p>El concierto se realizará el <strong>sábado 5 de diciembre de 2026 en La Gesta Cultural</strong>, ubicada en avenida Alem 747.</p><p>La plataforma NorteTicket anuncia la apertura de puertas a las <strong>21 h</strong> y el espectáculo a las <strong>22 h</strong>.</p><p>Las entradas se comercializan mediante la ticketera oficial, con los siguientes detalles:</p><ul><li><strong>Early Tickets:</strong> $15.000.</li><li><strong>Disponibilidad:</strong> Primera tanda limitada.</li><li><strong>Venta online:</strong> NorteTicket.</li><li><strong>Importante:</strong> Los precios pueden variar a medida que se agoten las etapas de venta y pueden aplicarse cargos de servicio.</li></ul><p>La organización recomienda aprovechar la venta anticipada, ya que se trata de una tanda promocional con disponibilidad limitada.</p><p>La ticketera también informa que los menores de 18 años deberán ingresar acompañados por un adulto y que los niños a partir de los 3 años abonan entrada.</p><h2>Una noche de R&amp;B, soul y nuevas sonoridades para disfrutar en Tucumán</h2><p>Para quienes buscan <strong>qué hacer en Tucumán el sábado 5 de diciembre</strong>, la presentación de Abril Olivera representa una oportunidad para disfrutar de una de las propuestas de la nueva escena musical argentina.</p><p>Su combinación de influencias, su identidad vocal y el repertorio de su nuevo álbum prometen una velada especialmente atractiva para los seguidores del R&amp;B, el jazz, el soul y la música contemporánea.</p><p>La Gesta Cultural será el escenario elegido para recibir a una artista que continúa desarrollando su carrera y ampliando su universo musical.</p><p><strong>¡No te pierdas a Abril Olivera en vivo!</strong> Aprovechá las entradas promocionales, invitá a tus amigos y preparate para disfrutar de una noche de buena música con una de las voces destacadas del nuevo R&amp;B argentino.</p><h2>🎶 Todo lo que tenés que saber</h2><ul><li><strong>Evento:</strong> Abril Olivera en Tucumán.</li><li><strong>Presentación:</strong> Río de la Plata, su segundo álbum de estudio.</li><li><strong>Artista:</strong> Abril Olivera.</li><li><strong>Fecha:</strong> Sábado 5 de diciembre de 2026.</li><li><strong>Apertura de puertas:</strong> 21 h.</li><li><strong>Horario del espectáculo:</strong> 22 h, según NorteTicket.</li><li><strong>Lugar:</strong> La Gesta Cultural.</li><li><strong>Dirección:</strong> Avenida Alem 747, San Miguel de Tucumán.</li><li><strong>Géneros:</strong> R&amp;B, soul, jazz, bossa nova, funk y hip-hop.</li><li><strong>Entradas Early Tickets:</strong> $15.000, tanda limitada.</li><li><strong>Venta de entradas:</strong> NorteTicket.</li><li><strong>Ingreso de menores:</strong> Menores de 18 años acompañados por un adulto. Desde los 3 años abonan entrada.</li></ul></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/10/abril.png",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "",
-        "score": 0
-      },
-      "overall": 0.73
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "Abril Olivera se presentará el sábado 5 de diciembre de 2026 en La Gesta Cultural, ubicada en avenida Alem 747, San Miguel de Tucumán, para presentar su nuevo álbum Río de la Plata. Las puertas abrirán a las 21 h y el show comenzará a las 22 h. Las entradas anticipadas se consiguen en NorteTicket desde $15.000, siendo obligatorio que los menores de 18 años ingresen con un adulto y abonen desde los 3 años.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "f9eb0b7e7e57b85cd687b244259954a775f6c8a950d366cbd7dc4baae2e118be"
-  },
-  {
-    "id": "47933",
-    "source": "MEC",
-    "title": "5 de Diciembre | El Festival Transterritorial de Cine Underground llega a La Taberna de Saturno con entrada libre",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-el-festival-transterritorial-de-cine-underground-llega-a-la-taberna-de-saturno-con-entrada-libre/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El cine independiente y experimental tiene su cita en Yerba Buena: el sábado 5 de diciembre a las 21, La Taberna de Saturno recibe la XXII edición del Festival Transterritorial de Cine Underground 2026, con entrada libre y gratuita.</strong> Una opción distinta para quienes buscan qué hacer en Tucumán el sábado a la noche.</p><h2>Cine en las grietas</h2><p>Se trata de un festival anual producido en red en varias ciudades del continente, que permite mostrar producciones audiovisuales inéditas, experimentales o hechas fuera del sistema industrial. Nacido en 2005, hoy abarca ciudades de Argentina, Colombia, Uruguay y Alemania. Su lema lo resume: cine en las grietas, autogestivo, descentralizado y de libre circulación.</p><h2>Las proyecciones</h2><p>La programación incluye «Darkroom», de Marcelo Cugliari (Argentina, 2026); «59 degrés», de Matias de Sa Moreira y Cyril Piñero (Francia, 2024); «Rattling», de Nguyen Thao Nguyen (Vietnam, 2026); «Chaika», de Ingrid Paola Bonilla Rodríguez (Colombia, 2025); «Quisiera volverme río» (Argentina, 2024) y «Efectos secundarios» (Argentina, 2025), ambos de Susana Parejas; «Und Ich behaupte», de Patrick Müller (Alemania, 2026), y «Mamie», de Pedro Tamames (España, 2024).</p><h2>Entrada libre</h2><p>La entrada es libre y gratuita. Acercate a La Taberna de Saturno, en Pringles y Chacho Peñaloza, y descubrí producciones que difícilmente se ven en las salas comerciales.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> XXII Festival Transterritorial de Cine Underground 2026.</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Hora:</strong> 21.</li><li><strong>Lugar:</strong> La Taberna de Saturno, Pringles y Chacho Peñaloza, Yerba Buena.</li><li><strong>Entrada:</strong> libre y gratuita.</li></ul><p>Fuente: La Taberna de Saturno (Instagram @latabernadesaturno).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/festival-cine-underground-taberna-de-saturno.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "La Taberna de Saturno",
-    "address": "Chacho Peñaloza y Pringles, Yerba Buena",
-    "city": "Yerba Buena",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Taberna+de+Saturno%2C+Chacho+Pe%C3%B1aloza+y+Pringles%2C+Yerba+Buena%2C+Tucum%C3%A1n%2C+Argentina",
-    "registration_urls": [
-      "mailto:?subject=5%20de%20Diciembre%20%7C%20El%20Festival%20Transterritorial%20de%20Cine%20Underground%20llega%20a%20La%20Taberna%20de%20Saturno%20con%20entrada%20libre&body=https%3A%2F%2Fagendatucuman.com.ar%2Feventos%2F5-de-diciembre-el-festival-transterritorial-de-cine-underground-llega-a-la-taberna-de-saturno-con-entrada-libre%2F"
-    ],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El sábado 5 de diciembre a las 21 se realizará la XXII edición del Festival Transterritorial de Cine Underground 2026 en La Taberna de Saturno, ubicada en Chacho Peñaloza y Pringles, Yerba Buena. El evento ofrece la proyección de producciones audiovisuales independientes, experimentales e inéditas de distintos países. La entrada es libre y gratuita.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "2a27f9bfe7436254ec1c7be49b8195ec1fb7ca7c19e117c2971330b189d28ea2"
-  },
-  {
-    "id": "47937",
-    "source": "MEC",
-    "title": "5 de Diciembre | The Tramps & JazzPer proponen «Un viaje en clave de jazz» en el Teatro Rosita Ávila",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-the-tramps-jazzper-proponen-un-viaje-en-clave-de-jazz-en-el-teatro-rosita-avila/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>De Nueva York a Nueva Orleans, sin moverse de Tucumán: el sábado 5 de diciembre a las 21, The Tramps &amp; JazzPer presentan «Un viaje en clave de jazz. De New York a New Orleans» en el Teatro Municipal Rosita Ávila.</strong> Si buscás qué hacer en Tucumán el sábado a la noche y te gusta la música en vivo, esta es una propuesta para agendar.</p><h2>Las ciudades que marcaron al jazz</h2><p>El espectáculo propone un recorrido por las ciudades que marcaron la historia del género. A través de un repertorio especialmente seleccionado, la propuesta transita diferentes sonidos, estilos y atmósferas que forman parte de la identidad del jazz.</p><h2>Dirección y producción</h2><p>La dirección y producción general están a cargo de Martín Alves y Sol García Martínez.</p><h2>Entradas</h2><p>Las entradas se consiguen en la ticketera digital de la Municipalidad (entradas.smt.gob.ar) o en la boletería del Rosita Ávila, en Las Piedras 1550, que abre de lunes a viernes de 9 a 18 y los días de función desde las 17.</p><h2>Resumen</h2><ul><li><strong>Espectáculo:</strong> «Un viaje en clave de jazz. De New York a New Orleans», de The Tramps &amp; JazzPer.</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Hora:</strong> 21.</li><li><strong>Lugar:</strong> Teatro Municipal Rosita Ávila, Las Piedras 1550, San Miguel de Tucumán.</li><li><strong>Entradas:</strong> en entradas.smt.gob.ar o en la boletería del teatro.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/the-tramps-jazzper-rosita-avila.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Teatro Municipal Rosita Ávila",
-    "address": "Las Piedras 1500, San Miguel de Tucumán, Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Municipal+Rosita+%C3%81vila%2C+Las+Piedras+1500%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "The Tramps y JazzPer presentan Un viaje en clave de jazz, un espectáculo musical que recorre la historia del género. La función será el sábado 5 de diciembre a las 21 en el Teatro Municipal Rosita Ávila, ubicado en Las Piedras 1550, San Miguel de Tucumán. Las entradas se adquieren en la boletería del teatro o en la web oficial de la Municipalidad.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "aa65b4b31e371cc9adef7b2babffac43d4326a916ad655dee56c1bad461ea5c0"
-  },
-  {
-    "id": "47923",
-    "source": "MEC",
-    "title": "5 de Diciembre | «Niño Bululú», el nuevo espectáculo de Dany Aráoz Tapia, tiene su preestreno en La Veleta",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-nino-bululu-el-nuevo-espectaculo-de-dany-araoz-tapia-tiene-su-preestreno-en-la-veleta/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>«Un comediante muy pobre con las historias más ricas». Así se presenta «Niño Bululú», el espectáculo de Dany Aráoz Tapia que tendrá su preestreno en única función el sábado 5 de diciembre a las 21, en La Veleta Cultural.</strong> Si buscás qué hacer en Tucumán el sábado a la noche y te gusta el teatro de cercanía, anotá esta cita.</p><h2>Un pequeño prodigio</h2><p>La propuesta toma la figura del bululú, el comediante ambulante que interpreta solo todos los personajes de una historia. Con el subtítulo «Un pequeño prodigio», el espectáculo recupera el espíritu de aquel teatro popular, hecho de relatos, ingenio y mentiras simpáticas que todos saben que son mentiras, como lo resume la cita de J. M. Vilches que acompaña la presentación.</p><h2>Única función en una sala íntima</h2><p>La Veleta Cultural, en Crisóstomo Álvarez 124, recibe este preestreno en su sala climatizada, que tiene pocos lugares. Por eso, conviene reservar con anticipación.</p><h2>Entradas y reservas</h2><p>La entrada cuesta $30.000. Las reservas se hacen al 3816259136 (Yudith), y las anticipadas se pueden pagar por transferencia al alias Laveletacultural. No te quedes afuera de esta única función.</p><h2>Resumen</h2><ul><li><strong>Espectáculo:</strong> «Niño Bululú», de Dany Aráoz Tapia (preestreno).</li><li><strong>Fecha:</strong> sábado 5 de diciembre (única función).</li><li><strong>Hora:</strong> 21.</li><li><strong>Lugar:</strong> La Veleta Cultural, Crisóstomo Álvarez 124, San Miguel de Tucumán.</li><li><strong>Entrada:</strong> $30.000. Reservas al 3816259136 (Yudith); alias Laveletacultural.</li></ul><p>Fuentes: La Veleta Cultural (Instagram @la_veleta_); Dany Aráoz Tapia (Instagram @araoztapiadany).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/nino-bululu-la-veleta.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "La Veleta Espacio Cultural",
-    "address": "Crisóstomo Álvarez 124, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [
-      "3816259136"
-    ],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Veleta+Espacio+Cultural%2C+Cris%C3%B3stomo+%C3%81lvarez+124%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El sábado 5 de diciembre a las 21, La Veleta Cultural (Crisóstomo Álvarez 124, San Miguel de Tucumán) recibirá el preestreno de «Niño Bululú», el nuevo espectáculo unipersonal de Dany Aráoz Tapia. Se trata de una única función de teatro popular con capacidad limitada. Las entradas cuestan $30.000 y se pueden reservar al 3816259136 o abonar por transferencia al alias Laveletacultural.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "f99c525fff1aa046f61d71d019124d688c791bce08e3227acc9026e8597c87c2"
-  },
-  {
-    "id": "47886",
-    "source": "MEC",
-    "title": "5 de Diciembre | “Flamenco y algo más” presenta su muestra coreográfica anual en el Centro Cultural Virla",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-flamenco-y-algo-mas-presenta-su-muestra-coreografica-anual-en-el-centro-cultural-virla/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "21:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T21:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El taconeo, los volantes y la pasión del flamenco toman el escenario del Virla. El sábado 5 de diciembre de 2026, a las 21, el auditorio del Centro Cultural Virla recibe “Flamenco y algo más”, la muestra coreográfica anual dirigida por Ana Laura Delgado.</strong> La función forma parte de la cartelera semanal de la sala universitaria y es una de las propuestas de danza del fin de semana para quienes buscan qué hacer en Tucumán el sábado a la noche.</p><h2>Una muestra para cerrar el año</h2><p>Como cada temporada, la muestra anual es el momento en que las bailarinas y bailarines comparten sobre el escenario el trabajo realizado durante el año. El título lo anticipa: flamenco como eje, pero con lugar para otras sorpresas coreográficas.</p><h2>Dirección de Ana Laura Delgado</h2><p>La dirección general está a cargo de Ana Laura Delgado, responsable de la propuesta artística de esta muestra que reúne a un amplio grupo de intérpretes.</p><h2>Dónde y cuándo</h2><p>La cita es el sábado 5 de diciembre a las 21 en el auditorio del Centro Cultural Virla, en 25 de Mayo 265, San Miguel de Tucumán. Si te apasiona la danza, este sábado tenés una excelente excusa para dejarte llevar por la energía del flamenco. Acompañá a sus protagonistas en su gran noche.</p><h2>Resumen</h2><ul><li><strong>Espectáculo:</strong> “Flamenco y algo más”, muestra coreográfica anual.</li><li><strong>Fecha:</strong> sábado 5 de diciembre de 2026.</li><li><strong>Hora:</strong> 21.</li><li><strong>Lugar:</strong> Auditorio del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán.</li><li><strong>Dirección general:</strong> Ana Laura Delgado.</li></ul><p>Fuente: Centro Cultural Virla (Instagram @centroculturalvirla).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/flamenco-y-algo-mas-virla.webp",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Centro Cultural Virla",
-    "address": "25 de Mayo 265 - San Miguel De Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "21:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T21:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "21:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "Flamenco y algo más presenta su muestra coreográfica anual dirigida por Ana Laura Delgado. El espectáculo de danza se realizará el sábado 5 de diciembre de 2026 a las 21 en el auditorio del Centro Cultural Virla, ubicado en 25 de Mayo 265, San Miguel de Tucumán.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "8bcf225e2825b19b0e87c855ccb6c8bb9153ecbf9507ab6b5382eba53a1c3762"
   },
   {
     "id": "47919",
@@ -1501,11 +240,11 @@
     "time_end": "",
     "start_datetime": "2026-12-05T21:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La Navidad llega con uno de los grandes clásicos del ballet universal. El sábado 5 de diciembre a las 21 y el domingo 6 a las 20, el Ballet y la Orquesta Estables de la Provincia suben al escenario del Teatro San Martín con «El Cascanueces», con la música de Tchaikovski interpretada en vivo.</strong> Si estás buscando qué hacer en Tucumán este fin de semana con toda la familia, esta es una de las propuestas más lindas de la temporada.</p><h2>Una gran producción tucumana</h2><p>El Ente Cultural de Tucumán reúne para esta puesta al Ballet Estable, la Orquesta Estable de la Provincia, el Coro de Niños del Ente Cultural y la Escuela Taller de Arte y Danza (ETAD). La dirección y coreografía están a cargo del maestro Ángel Gómez, director del Ballet Estable, mientras que la Orquesta Estable tocará la partitura en vivo bajo la batuta del maestro Diego Guzmán Villalobos. El Coro de Niños está dirigido por Andrea Cardozo y la ETAD, por José Pintos.</p><p>El vestuario es una producción propia del Teatro San Martín, con curaduría de Pablo Cabrera, fruto del trabajo de los equipos especializados de la sala.</p><h2>Un invitado formado en el Bolshoi</h2><p>La puesta cuenta con la participación especial de Luiz Eduardo Franke, bailarín formado en la Escuela del Teatro Bolshoi de Brasil, con trayectoria en compañías de Bielorrusia y Rusia, que actuará en las dos primeras funciones.</p><p>Habrá dos elencos que se alternarán. En el primero, Belén Serrano será Clara; Luiz Eduardo Franke y Maximiliano Díaz se alternarán en el rol del Cascanueces; Gastón Gutiérrez será Drosselmeyer y Franco Ríos, el Rey de los ratones. El segundo elenco suma a Sabrina Fresco como Clara, Emiliano Núñez Campero como el Cascanueces y Gonzalo Velardez como Drosselmeyer.</p><h2>La historia de Clara</h2><p>La obra sigue a Clara, una niña que en la víspera de Navidad recibe un cascanueces de madera. A medianoche, la magia irrumpe: juguetes que cobran vida, un ejército de ratones comandado por el Rey Ratón, la transformación del cascanueces en príncipe y un viaje por bosques nevados hasta el Reino de los Dulces. Basado en el cuento de E. T. A. Hoffmann, el ballet de Tchaikovski, Petipa e Ivanov se estrenó en 1892 y es, quizás, el más representado en época navideña.</p><h2>Entradas y más funciones</h2><p>La entrada general cuesta $10.000 y hay promoción 2×1. Se consiguen en la boletería del teatro y en la ticketera online de Cultura de Tucumán (EntradaNet). Además de este fin de semana, habrá funciones el sábado 12 a las 21 y el domingo 13 de diciembre a las 20. Organizá la salida en familia y dejate llevar por la magia navideña en una de las salas más lindas de la provincia.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> «El Cascanueces», Ballet y Orquesta Estables de la Provincia.</li><li><strong>Fechas:</strong> sábado 5 de diciembre a las 21 y domingo 6 de diciembre a las 20 (también sábado 12 a las 21 y domingo 13 a las 20).</li><li><strong>Lugar:</strong> Teatro San Martín, avenida Sarmiento 601, San Miguel de Tucumán.</li><li><strong>Dirección y coreografía:</strong> Ángel Gómez. Dirección musical: Diego Guzmán Villalobos.</li><li><strong>Entradas:</strong> $10.000 general, con promoción 2×1, en boletería y EntradaNet.</li></ul><p>Fuentes: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda e Instagram @culturadetucuman); Agenda El Tucumano.</p></div>",
+    "description": "La Navidad llega con uno de los grandes clásicos del ballet universal. El sábado 5 de diciembre a las 21 y el domingo 6 a las 20, el Ballet y la Orquesta Estables de la Provincia suben al escenario del Teatro San Martín con «El Cascanueces», con la música de Tchaikovski interpretada en vivo. Si estás buscando qué hacer en Tucumán este fin de semana con toda la familia, esta es una de las propuestas más lindas de la temporada. Una gran producción tucumana El Ente Cultural de Tucumán reúne para esta puesta al Ballet Estable, la Orquesta Estable de la Provincia, el Coro de Niños del Ente Cultural y la Escuela Taller de Arte y Danza (ETAD). La dirección y coreografía están a cargo del maestro Ángel Gómez, director del Ballet Estable, mientras que la Orquesta Estable tocará la partitura en vivo bajo la batuta del maestro Diego Guzmán Villalobos. El Coro de Niños está dirigido por Andrea Cardozo y la ETAD, por José Pintos. El vestuario es una producción propia del Teatro San Martín, con curaduría de Pablo Cabrera, fruto del trabajo de los equipos especializados de la sala. Un invitado formado en el Bolshoi La puesta cuenta con la participación especial de Luiz Eduardo Franke, bailarín formado en la Escuela del Teatro Bolshoi de Brasil, con trayectoria en compañías de Bielorrusia y Rusia, que actuará en las dos primeras funciones. Habrá dos elencos que se alternarán. En el primero, Belén Serrano será Clara; Luiz Eduardo Franke y Maximiliano Díaz se alternarán en el rol del Cascanueces; Gastón Gutiérrez será Drosselmeyer y Franco Ríos, el Rey de los ratones. El segundo elenco suma a Sabrina Fresco como Clara, Emiliano Núñez Campero como el Cascanueces y Gonzalo Velardez como Drosselmeyer. La historia de Clara La obra sigue a Clara, una niña que en la víspera de Navidad recibe un cascanueces de madera. A medianoche, la magia irrumpe: juguetes que cobran vida, un ejército de ratones comandado por el Rey Ratón, la transformación del cascanueces en príncipe y un viaje por bosques nevados hasta el Reino de los Dulces. Basado en el cuento de E. T. A. Hoffmann, el ballet de Tchaikovski, Petipa e Ivanov se estrenó en 1892 y es, quizás, el más representado en época navideña. Entradas y más funciones La entrada general cuesta $10.000 y hay promoción 2×1. Se consiguen en la boletería del teatro y en la ticketera online de Cultura de Tucumán (EntradaNet). Además de este fin de semana, habrá funciones el sábado 12 a las 21 y el domingo 13 de diciembre a las 20. Organizá la salida en familia y dejate llevar por la magia navideña en una de las salas más lindas de la provincia. Resumen Evento: «El Cascanueces», Ballet y Orquesta Estables de la Provincia. Fechas: sábado 5 de diciembre a las 21 y domingo 6 de diciembre a las 20 (también sábado 12 a las 21 y domingo 13 a las 20). Lugar: Teatro San Martín, avenida Sarmiento 601, San Miguel de Tucumán. Dirección y coreografía: Ángel Gómez. Dirección musical: Diego Guzmán Villalobos. Entradas: $10.000 general, con promoción 2×1, en boletería y EntradaNet. Fuentes: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda e Instagram @culturadetucuman); Agenda El Tucumano.",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/el-cascanueces-ballet-estable-teatro-san-martin.jpg",
-    "price": null,
-    "currency": "",
+    "price": 10000.0,
+    "currency": "ARS",
     "is_free": false,
     "location": "Teatro San Martín",
     "address": "Avenida Sarmiento 601 - San Miguel De Tucumán",
@@ -1513,7 +252,9 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Teatro"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+San+Mart%C3%ADn%2C+Avenida+Sarmiento+601+-+San+Miguel+De+Tucum%C3%A1n",
@@ -1550,11 +291,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-05",
       "card_time": "21:00",
       "date": "title_days",
@@ -1564,158 +305,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El Ballet y la Orquesta Estables de la Provincia presentan el clásico navideño «El Cascanueces» en el Teatro San Martín, ubicado en avenida Sarmiento 601. Las funciones serán el sábado 5 y domingo 6 de diciembre (asimismo el 12 y 13), con música en vivo de Tchaikovski. La entrada general cuesta $10.000, con promoción 2×1 disponible en la boletería y en EntradaNet.",
+    "summary": "El Ballet y la Orquesta Estables presentan el clásico navideño «El Cascanueces» con música en vivo en el Teatro San Martín, ubicado en Avenida Sarmiento 601. Las funciones son los sábados 5 y 12 de diciembre a las 21, y los domingos 6 y 13 de diciembre a las 20. La entrada general cuesta $10.000 con promoción 2x1 y se adquiere en la boletería o en EntradaNet.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "9c5486780c29cdbf84f01bd4ef1b2486c2914f6692aa6645185afc1c32e50ca4"
-  },
-  {
-    "id": "47888",
-    "source": "MEC",
-    "title": "5 de Diciembre | La Peña La9 festeja sus 10 años con Néstor Garnica y artistas invitados",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-la-pena-la9-festeja-sus-10-anos-con-nestor-garnica-y-artistas-invitados/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>Una década de guitarreadas, encuentros y noches inolvidables se celebra a lo grande. El sábado 5 de diciembre de 2026, a las 22, la Peña La9 festeja sus 10 años con una noche especial encabezada por el violinista santiagueño Néstor Garnica y artistas invitados.</strong> Para los amantes del folclore, es una de las fechas más esperadas del fin de semana y una gran respuesta para quienes buscan qué hacer en Tucumán el sábado a la noche.</p><h2>Diez años de historia peñera</h2><p>La9 celebra 10 años de música, encuentros, guitarreadas y amigos. Desde la peña agradecen a cada artista, amigo y peñero que fue parte del camino, a los que estuvieron desde el primer día y a quienes se fueron sumando, porque hicieron de este lugar mucho más que una peña: una gran familia.</p><h2>Néstor Garnica, amigo de la casa</h2><p>Para la ocasión, el escenario recibirá a amigos de la casa como Néstor Garnica, un gran artista santiagueño que lleva el folclore a lo más alto, junto a grandes artistas tucumanos que acompañaron a la peña a lo largo de estos años y que una vez más se suman para celebrar.</p><h2>Entradas anticipadas</h2><p>Ya está disponible la primera tanda de anticipadas: solo 30 entradas a $18.000 cada una. Se pueden reservar comunicándose al 3815477656 o acercándose directamente a La9 para conseguir la pulsera de ingreso. No te quedes afuera de esta noche de festejo: reservá tu anticipada y prepará las palmas para celebrar una década de folclore en pleno centro tucumano.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> 10 años de la Peña La9.</li><li><strong>Fecha:</strong> sábado 5 de diciembre de 2026.</li><li><strong>Hora:</strong> 22.</li><li><strong>Lugar:</strong> La9 – Peña &amp; Resto Bar, 9 de Julio 345, San Miguel de Tucumán.</li><li><strong>Artistas:</strong> Néstor Garnica y artistas tucumanos invitados.</li><li><strong>Anticipadas:</strong> primera tanda de 30 entradas a $18.000.</li><li><strong>Reservas:</strong> al 3815477656 o en La9.</li></ul><p>Fuente: Peña La9 (Instagram @la9tucuman).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/la9-10-anos-pena.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Peña La9",
-    "address": "9 de Julio 345, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [
-      "3815477656"
-    ],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+La9%2C+9+de+Julio+345%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "La Peña La9 celebra su décimo aniversario el sábado 5 de diciembre de 2026 a las 22 h con un show de Néstor Garnica y artistas invitados. El evento se realizará en Peña La9, ubicada en 9 de Julio 345, San Miguel de Tucumán. La primera tanda de entradas anticipadas cuesta $18.000 y se pueden reservar al 3815477656 o en el lugar.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "dc115c628e05f0e2d7c5ce9d3d59babfe9ef411a1295b007cdb8da54d76a0c2c"
-  },
-  {
-    "id": "47985",
-    "source": "MEC",
-    "title": "5 de Diciembre | Los del Tucumán y MP3 Folklore llenan de peña la noche del sábado en La Casa de Yamil",
-    "url": "https://agendatucuman.com.ar/eventos/5-de-diciembre-los-del-tucuman-y-mp3-folklore-llenan-de-pena-la-noche-del-sabado-en-la-casa-de-yamil/",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-05",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-12-05T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La Casa de Yamil prepara una noche de peña a puro folklore: el sábado 5 de diciembre desde las 22, suben al escenario Los del Tucumán y MP3 Folklore.</strong> Un clásico para quienes buscan qué hacer en Tucumán el sábado a la noche con buena música y comida en pleno centro.</p><h2>Dos propuestas folklóricas</h2><p>La cartelera de la noche reúne a Los del Tucumán y a MP3 Folklore, dos grupos que traen el cancionero popular a la peña para cantar, bailar y compartir la mesa.</p><h2>Una peña en el centro</h2><p>La Casa de Yamil está en España 153, en San Miguel de Tucumán, y propone noches de peña cada fin de semana con artistas del folklore local.</p><h2>Reservas</h2><p>Las reservas de mesa se hacen por WhatsApp al 3814169815. Asegurá tu lugar con tiempo y prepará el pañuelo.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> noche de peña con Los del Tucumán y MP3 Folklore.</li><li><strong>Fecha:</strong> sábado 5 de diciembre.</li><li><strong>Hora:</strong> desde las 22.</li><li><strong>Lugar:</strong> Peña La Casa de Yamil, España 153, San Miguel de Tucumán.</li><li><strong>Reservas:</strong> WhatsApp 3814169815.</li></ul><p>Fuente: Peña La Casa de Yamil (Facebook @lacasadeyamiltuc).</p></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/los-del-tucuman-mp3-folklore-la-casa-de-yamil.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Peña La Casa de Yamil",
-    "address": "España 153, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [
-      "3814169815"
-    ],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+La+Casa+de+Yamil%2C+Espa%C3%B1a+153%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-05",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-12-05T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-05",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "La Peña La Casa de Yamil, ubicada en España 153 en San Miguel de Tucumán, ofrece una noche de folklore el sábado 5 de diciembre desde las 22 con la presentación de Los del Tucumán y MP3 Folklore. Las reservas de mesa se realizan comunicándose por WhatsApp al 3814169815.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "4c5ec52a2487b4cad6b2d9978f805977287f4766da5ab5f887348802429edc61"
   },
   {
     "id": "47982",
@@ -1728,11 +321,11 @@
     "time_end": "",
     "start_datetime": "2026-12-06T08:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El domingo 6 de diciembre, el Ente de Turismo de Tafí Viejo organiza una excursión al Monasterio Cristo Rey, de los Monjes Benedictinos de El Siambón, y al dique El Cadillal, con salidas por la mañana y regreso a media tarde.</strong> Un paseo distinto para quienes buscan qué hacer en Tucumán el domingo del fin de semana largo.</p><h2>El Monasterio Cristo Rey</h2><p>La propuesta contempla una visita al Monasterio Cristo Rey, en El Siambón, para conocer el templo, sus jardines y los productos regionales elaborados por los monjes.</p><h2>Rumbo a El Cadillal</h2><p>Luego, el recorrido continúa hacia el dique El Cadillal. El regreso está previsto para las 15.30.</p><h2>Salidas y precios</h2><p>Hay dos salidas: a las 8 desde el Mercado Municipal, por $18.000, y a las 8.30 desde el Ente de Turismo, por $25.000. Las inscripciones se reciben al 381 612 0106.</p><h2>Resumen</h2><ul><li><strong>Actividad:</strong> excursión a los Monjes Benedictinos (Monasterio Cristo Rey, El Siambón) y El Cadillal.</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Salidas:</strong> 8, desde el Mercado Municipal ($18.000); 8.30, desde el Ente de Turismo ($25.000).</li><li><strong>Regreso:</strong> 15.30.</li><li><strong>Inscripciones:</strong> 381 612 0106.</li></ul><p>Fuentes: Municipalidad de Tafí Viejo (tafiviejo.gob.ar, «Diciembre se vive con caminatas, excursiones y experiencias para descubrir», e Instagram @municipalidad_de_tafiviejo).</p></div>",
+    "description": "El domingo 6 de diciembre, el Ente de Turismo de Tafí Viejo organiza una excursión al Monasterio Cristo Rey, de los Monjes Benedictinos de El Siambón, y al dique El Cadillal, con salidas por la mañana y regreso a media tarde. Un paseo distinto para quienes buscan qué hacer en Tucumán el domingo del fin de semana largo. El Monasterio Cristo Rey La propuesta contempla una visita al Monasterio Cristo Rey, en El Siambón, para conocer el templo, sus jardines y los productos regionales elaborados por los monjes. Rumbo a El Cadillal Luego, el recorrido continúa hacia el dique El Cadillal. El regreso está previsto para las 15.30. Salidas y precios Hay dos salidas: a las 8 desde el Mercado Municipal, por $18.000, y a las 8.30 desde el Ente de Turismo, por $25.000. Las inscripciones se reciben al 381 612 0106. Resumen Actividad: excursión a los Monjes Benedictinos (Monasterio Cristo Rey, El Siambón) y El Cadillal. Fecha: domingo 6 de diciembre. Salidas: 8, desde el Mercado Municipal ($18.000); 8.30, desde el Ente de Turismo ($25.000). Regreso: 15.30. Inscripciones: 381 612 0106. Fuentes: Municipalidad de Tafí Viejo (tafiviejo.gob.ar, «Diciembre se vive con caminatas, excursiones y experiencias para descubrir», e Instagram @municipalidad_de_tafiviejo).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2023/02/raco.jpeg",
-    "price": null,
-    "currency": "",
+    "price": 18000.0,
+    "currency": "ARS",
     "is_free": false,
     "location": "Mercado Municipal de Tafí Viejo",
     "address": "San Martín 100, Tafí Viejo, Tucumán",
@@ -1740,7 +333,9 @@
     "organizer": "una excursión al Monasterio Cristo Rey, de los Monjes Benedictinos de",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Mercado+Municipal+de+Taf%C3%AD+Viejo%2C+San+Mart%C3%ADn+100%2C+Taf%C3%AD+Viejo%2C+Tucum%C3%A1n",
@@ -1770,11 +365,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "08:00",
       "date": "title_day",
@@ -1800,7 +395,7 @@
     "time_end": "",
     "start_datetime": "2026-12-06T12:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El domingo también se vive a puro folklore: el domingo 6 de diciembre desde las 12, La Casa de Yamil propone un mediodía de peña con Gabriel Sánchez.</strong> Un buen plan para el almuerzo del fin de semana largo si buscás qué hacer en Tucumán el domingo.</p><h2>Un almuerzo con folklore</h2><p>Gabriel Sánchez será el encargado de ponerle música al mediodía, con el cancionero folklórico argentino como protagonista, para disfrutar en familia o con amigos.</p><h2>Dónde queda</h2><p>La Casa de Yamil está en España 153, en pleno centro de San Miguel de Tucumán.</p><h2>Reservas</h2><p>Las reservas de mesa se hacen por WhatsApp al 3814169815. Reservá con anticipación y sumate a este domingo de peña.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> mediodía de peña con Gabriel Sánchez.</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Hora:</strong> desde las 12.</li><li><strong>Lugar:</strong> Peña La Casa de Yamil, España 153, San Miguel de Tucumán.</li><li><strong>Reservas:</strong> WhatsApp 3814169815.</li></ul><p>Fuente: Peña La Casa de Yamil (Facebook @lacasadeyamiltuc).</p></div>",
+    "description": "El domingo también se vive a puro folklore: el domingo 6 de diciembre desde las 12, La Casa de Yamil propone un mediodía de peña con Gabriel Sánchez. Un buen plan para el almuerzo del fin de semana largo si buscás qué hacer en Tucumán el domingo. Un almuerzo con folklore Gabriel Sánchez será el encargado de ponerle música al mediodía, con el cancionero folklórico argentino como protagonista, para disfrutar en familia o con amigos. Dónde queda La Casa de Yamil está en España 153, en pleno centro de San Miguel de Tucumán. Reservas Las reservas de mesa se hacen por WhatsApp al 3814169815. Reservá con anticipación y sumate a este domingo de peña. Resumen Evento: mediodía de peña con Gabriel Sánchez. Fecha: domingo 6 de diciembre. Hora: desde las 12. Lugar: Peña La Casa de Yamil, España 153, San Miguel de Tucumán. Reservas: WhatsApp 3814169815. Fuente: Peña La Casa de Yamil (Facebook @lacasadeyamiltuc).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/gabriel-sanchez-la-casa-de-yamil.jpg",
     "price": null,
@@ -1814,7 +409,9 @@
     "contact_phone": [
       "3814169815"
     ],
-    "categories": [],
+    "categories": [
+      "Musica"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+La+Casa+de+Yamil%2C+Espa%C3%B1a+153%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -1844,11 +441,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "12:00",
       "date": "title_day",
@@ -1858,7 +455,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "Disfrutá de un mediodía de peña con música folklórica en vivo a cargo de Gabriel Sánchez. La cita es el domingo 6 de diciembre, desde las 12, en la Peña La Casa de Yamil, ubicada en España 153, San Miguel de Tucumán. Las reservas de mesa se realizan por WhatsApp al 3814169815.",
+    "summary": "El domingo 6 de diciembre desde las 12, la Peña La Casa de Yamil, ubicada en España 153 de San Miguel de Tucumán, ofrece un mediodía de peña con música folklórica a cargo de Gabriel Sánchez. Es una propuesta ideal para almorzar en familia o con amigos durante el fin de semana. Las reservas de mesa se realizan por WhatsApp al 3814169815.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "4dcdc85f555a5472a8e3d941ef144daa47737d7118a60372275e1db7ce1aa893"
@@ -1874,7 +471,7 @@
     "time_end": "",
     "start_datetime": "2026-12-06T15:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La Plaza Independencia se viste de fiesta el domingo 6 de diciembre, de 15 a 00, con ferias de artesanos y propuestas gourmet, y desde las 19 con los conciertos navideños de la Banda de Música Municipal «Maestro Luzbel Giacobbe» y la caminata de Papá Noel.</strong> Un plan completo para toda la familia si buscás qué hacer en Tucumán el domingo.</p><h2>Ferias de Gestión Municipal</h2><p>Desde las 15 y hasta la medianoche se podrán recorrer las Ferias de Gestión Municipal, con el talento de los artesanos locales y deliciosas propuestas gourmet.</p><h2>Música navideña y Papá Noel</h2><p>A partir de las 19, la música toma el centro de la escena con los conciertos navideños de la Banda de Música Municipal «Maestro Luzbel Giacobbe». La tarde se completa con la esperada caminata de Papá Noel, que recibirá las cartas de los chicos de la ciudad.</p><h2>Organizan</h2><p>La propuesta está organizada por las direcciones de Promoción de Eventos y de Relaciones Institucionales de la Municipalidad. Se suspende en caso de lluvia. No te olvides de que los chicos lleven su carta.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Navidad en Plaza Independencia.</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Horario:</strong> ferias de 15 a 00; conciertos y caminata de Papá Noel desde las 19.</li><li><strong>Lugar:</strong> Plaza Independencia, 25 de Mayo y San Martín, San Miguel de Tucumán.</li><li><strong>Música:</strong> Banda de Música Municipal «Maestro Luzbel Giacobbe».</li><li><strong>Entrada:</strong> libre. Se suspende por lluvia.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
+    "description": "La Plaza Independencia se viste de fiesta el domingo 6 de diciembre, de 15 a 00, con ferias de artesanos y propuestas gourmet, y desde las 19 con los conciertos navideños de la Banda de Música Municipal «Maestro Luzbel Giacobbe» y la caminata de Papá Noel. Un plan completo para toda la familia si buscás qué hacer en Tucumán el domingo. Ferias de Gestión Municipal Desde las 15 y hasta la medianoche se podrán recorrer las Ferias de Gestión Municipal, con el talento de los artesanos locales y deliciosas propuestas gourmet. Música navideña y Papá Noel A partir de las 19, la música toma el centro de la escena con los conciertos navideños de la Banda de Música Municipal «Maestro Luzbel Giacobbe». La tarde se completa con la esperada caminata de Papá Noel, que recibirá las cartas de los chicos de la ciudad. Organizan La propuesta está organizada por las direcciones de Promoción de Eventos y de Relaciones Institucionales de la Municipalidad. Se suspende en caso de lluvia. No te olvides de que los chicos lleven su carta. Resumen Evento: Navidad en Plaza Independencia. Fecha: domingo 6 de diciembre. Horario: ferias de 15 a 00; conciertos y caminata de Papá Noel desde las 19. Lugar: Plaza Independencia, 25 de Mayo y San Martín, San Miguel de Tucumán. Música: Banda de Música Municipal «Maestro Luzbel Giacobbe». Entrada: libre. Se suspende por lluvia. Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/navidad-en-plaza-independencia.jpg",
     "price": null,
@@ -1882,14 +479,18 @@
     "is_free": false,
     "location": "Plaza Independencia",
     "address": "Laprida 50",
-    "city": "",
+    "city": "San Miguel de Tucumán",
     "organizer": "las direcciones de Promoción de Eventos y de Relaciones Institucionales de la Municipalidad",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Musica",
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Independencia%2C+Laprida+50%2C+Tucum%C3%A1n%2C+Argentina",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -1916,11 +517,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "15:00",
       "date": "title_day",
@@ -1930,7 +531,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre, la Plaza Independencia celebrará la Navidad con ferias de artesanos y propuestas gourmet de 15 a 00. Desde las 19 habrá conciertos de la Banda Municipal y la caminata de Papá Noel para recibir cartas. La entrada es libre y la actividad se suspende en caso de lluvia.",
+    "summary": "El domingo 6 de diciembre, de 15 a 00, la Plaza Independencia se vestirá de fiesta con ferias de artesanos y propuestas gourmet. Desde las 19, habrá conciertos de la Banda Municipal Maestro Luzbel Giacobbe y la caminata de Papá Noel para recibir cartas. La entrada es libre y se suspende por lluvia.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "8cf715bc9ec3cff9e2adc419a1115e7141011824a5e15a88abaa76e380b7991c"
@@ -1946,19 +547,22 @@
     "time_end": "",
     "start_datetime": "2026-12-06T16:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>Los fierros, la música y el espíritu familiar se juntan en una misma tarde. El domingo 6 de diciembre de 2026, de 16 a 22, el Salón Hills del predio del Aeroclub Yerba Buena recibe la Expo Tucumán Motores 2026, una jornada pensada para coleccionistas, fanáticos de los motores y público en general.</strong> La propuesta combina exhibición de vehículos, recitales, tatuajes en vivo, emprendedores y gastronomía. Es una de las opciones más completas del fin de semana para quienes buscan qué hacer en Tucumán con amigos o en familia, y un dato clave: el evento no se suspende por lluvia.</p><h2>Autos antiguos y motos clásicas en exhibición</h2><p>El Club de Autos Antiguos CAAYET llevará autos antiguos y de colección, y sus integrantes compartirán con el público las historias y anécdotas de cada vehículo. A su lado, la agrupación AMAET presentará una exposición de motos clásicas y especiales, y habrá además una carpa exclusiva de Harley Tucumán.</p><h2>JAF y bandas tucumanas sobre el escenario</h2><p>La música tiene un lugar central en la programación. El artista nacional JAF (Juan Antonio Ferreyra), una de las voces emblemáticas del rock argentino, encabeza la grilla junto a las bandas tucumanas Grizzly, Burro de Arranque y Riffzual, que presentará un tributo a Riff.</p><h2>Tatuajes, emprendedores y sorteos</h2><p>La tarde se completa con tatuajes en vivo a cargo del estudio “De eso se Trata”, stands de emprendedores, propuestas de comidas y bebidas, y sorteos para quienes se acerquen al predio.</p><h2>Entradas</h2><p>Las entradas anticipadas cuestan $25.000 y se consiguen en La Rockería y en Óptica Focal Yerba Buena. En puerta tendrán un valor de $30.000. Los menores de 12 años ingresan gratis. Si te gustan los autos de colección, las motos y el rock, anotá la fecha: el domingo te espera una tarde a puro motor en Yerba Buena. Conseguí tu anticipada y sumate con tu familia o tu grupo de amigos.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Expo Tucumán Motores 2026.</li><li><strong>Fecha:</strong> domingo 6 de diciembre de 2026.</li><li><strong>Horario:</strong> de 16 a 22.</li><li><strong>Lugar:</strong> Salón Hills, predio del Aeroclub Yerba Buena.</li><li><strong>Música:</strong> JAF, Grizzly, Burro de Arranque y Riffzual (tributo a Riff).</li><li><strong>Exhibición:</strong> autos antiguos (CAAYET), motos clásicas (AMAET) y carpa de Harley Tucumán.</li><li><strong>Entradas anticipadas:</strong> $25.000 en La Rockería y Óptica Focal Yerba Buena.</li><li><strong>En puerta:</strong> $30.000. Menores de 12 años, gratis.</li><li><strong>Lluvia:</strong> no se suspende.</li></ul><p>Fuente: Agenda El Tucumano.</p></div>",
+    "description": "Los fierros, la música y el espíritu familiar se juntan en una misma tarde. El domingo 6 de diciembre de 2026, de 16 a 22, el Salón Hills del predio del Aeroclub Yerba Buena recibe la Expo Tucumán Motores 2026, una jornada pensada para coleccionistas, fanáticos de los motores y público en general. La propuesta combina exhibición de vehículos, recitales, tatuajes en vivo, emprendedores y gastronomía. Es una de las opciones más completas del fin de semana para quienes buscan qué hacer en Tucumán con amigos o en familia, y un dato clave: el evento no se suspende por lluvia. Autos antiguos y motos clásicas en exhibición El Club de Autos Antiguos CAAYET llevará autos antiguos y de colección, y sus integrantes compartirán con el público las historias y anécdotas de cada vehículo. A su lado, la agrupación AMAET presentará una exposición de motos clásicas y especiales, y habrá además una carpa exclusiva de Harley Tucumán. JAF y bandas tucumanas sobre el escenario La música tiene un lugar central en la programación. El artista nacional JAF (Juan Antonio Ferreyra), una de las voces emblemáticas del rock argentino, encabeza la grilla junto a las bandas tucumanas Grizzly, Burro de Arranque y Riffzual, que presentará un tributo a Riff. Tatuajes, emprendedores y sorteos La tarde se completa con tatuajes en vivo a cargo del estudio “De eso se Trata”, stands de emprendedores, propuestas de comidas y bebidas, y sorteos para quienes se acerquen al predio. Entradas Las entradas anticipadas cuestan $25.000 y se consiguen en La Rockería y en Óptica Focal Yerba Buena. En puerta tendrán un valor de $30.000. Los menores de 12 años ingresan gratis. Si te gustan los autos de colección, las motos y el rock, anotá la fecha: el domingo te espera una tarde a puro motor en Yerba Buena. Conseguí tu anticipada y sumate con tu familia o tu grupo de amigos. Resumen Evento: Expo Tucumán Motores 2026. Fecha: domingo 6 de diciembre de 2026. Horario: de 16 a 22. Lugar: Salón Hills, predio del Aeroclub Yerba Buena. Música: JAF, Grizzly, Burro de Arranque y Riffzual (tributo a Riff). Exhibición: autos antiguos (CAAYET), motos clásicas (AMAET) y carpa de Harley Tucumán. Entradas anticipadas: $25.000 en La Rockería y Óptica Focal Yerba Buena. En puerta: $30.000. Menores de 12 años, gratis. Lluvia: no se suspende. Fuente: Agenda El Tucumano.",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/expo-tucuman-motores-2026.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
+    "price": 25000.0,
+    "currency": "ARS",
+    "is_free": true,
     "location": "Salón Hills – Aeroclub Yerba Buena",
     "address": "Predio del Aeroclub Yerba Buena, Yerba Buena, Tucumán",
     "city": "Yerba Buena",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Musica",
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Hills+%E2%80%93+Aeroclub+Yerba+Buena%2C+Predio+del+Aeroclub+Yerba+Buena%2C+Yerba+Buena%2C+Tucum%C3%A1n",
@@ -1988,11 +592,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "16:00",
       "date": "title_day",
@@ -2002,7 +606,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre de 2026, de 16 a 22, se realiza la Expo Tucumán Motores en el Salón Hills del Aeroclub Yerba Buena. La jornada incluye exhibición de autos antiguos y motos clásicas, recitales de JAF y bandas locales, gastronomía y tatuajes en vivo. Las entradas anticipadas cuestan $25.000 y en puerta $30.000, con ingreso gratuito para menores de 12 años.",
+    "summary": "El domingo 6 de diciembre de 2026, de 16 a 22, se realiza la Expo Tucumán Motores 2026 en el Salón Hills del Aeroclub Yerba Buena. La jornada incluye exhibición de autos antiguos y motos clásicas, shows en vivo de JAF y bandas locales, gastronomía y tatuajes. Las entradas anticipadas cuestan $25.000 y en puerta $30.000, con ingreso gratuito para menores de 12 años.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "10523121bc4a69e5200d1719e43fc1210246990242a437de5644a262fb5a8ec5"
@@ -2018,19 +622,22 @@
     "time_end": "",
     "start_datetime": "2026-12-06T18:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El domingo 6 de diciembre a las 18, el Bus Turístico SMT hace su City Tour por los lugares notables de San Miguel de Tucumán, con una visita incluida al Cementerio del Oeste. El servicio es gratuito.</strong> Un paseo ideal para quienes buscan qué hacer en Tucumán el domingo por la tarde.</p><h2>Dos horas por la ciudad</h2><p>Se trata de un recorrido guiado de dos horas por los puntos más emblemáticos de la capital. El itinerario empieza y termina en la Plaza Independencia, y abarca su entorno histórico, institucional y religioso.</p><h2>Parada en el Cementerio del Oeste</h2><p>El paseo incluye una visita al Cementerio del Oeste, una de las necrópolis más antiguas de la ciudad, con gran riqueza histórica y arquitectónica.</p><h2>Cómo inscribirse</h2><p>La salida es desde Laprida primera cuadra. Las inscripciones se hacen con los códigos QR que están en la parada de Laprida 50 o mediante el formulario digital del Bus Turístico (busturistico.smt.gob.ar).</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> City Tour con Cementerio del Oeste, Bus Turístico SMT.</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Hora:</strong> 18, según el calendario municipal (la agenda semanal del municipio lo anuncia a las 16; conviene confirmar al inscribirse). Duración: dos horas.</li><li><strong>Salida:</strong> Plaza Independencia, Laprida primera cuadra, San Miguel de Tucumán.</li><li><strong>Costo:</strong> gratuito, con inscripción previa.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
+    "description": "El domingo 6 de diciembre a las 18, el Bus Turístico SMT hace su City Tour por los lugares notables de San Miguel de Tucumán, con una visita incluida al Cementerio del Oeste. El servicio es gratuito. Un paseo ideal para quienes buscan qué hacer en Tucumán el domingo por la tarde. Dos horas por la ciudad Se trata de un recorrido guiado de dos horas por los puntos más emblemáticos de la capital. El itinerario empieza y termina en la Plaza Independencia, y abarca su entorno histórico, institucional y religioso. Parada en el Cementerio del Oeste El paseo incluye una visita al Cementerio del Oeste, una de las necrópolis más antiguas de la ciudad, con gran riqueza histórica y arquitectónica. Cómo inscribirse La salida es desde Laprida primera cuadra. Las inscripciones se hacen con los códigos QR que están en la parada de Laprida 50 o mediante el formulario digital del Bus Turístico (busturistico.smt.gob.ar). Resumen Evento: City Tour con Cementerio del Oeste, Bus Turístico SMT. Fecha: domingo 6 de diciembre. Hora: 18, según el calendario municipal (la agenda semanal del municipio lo anuncia a las 16; conviene confirmar al inscribirse). Duración: dos horas. Salida: Plaza Independencia, Laprida primera cuadra, San Miguel de Tucumán. Costo: gratuito, con inscripción previa. Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, calendario de actividades y «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/city-tour-cementerio-del-oeste.jpg",
     "price": null,
     "currency": "",
-    "is_free": false,
+    "is_free": true,
     "location": "Parada del Bus Turístico SMT - Plaza Independencia",
     "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
@@ -2060,11 +667,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "18:00",
       "date": "title_day",
@@ -2074,7 +681,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre a las 18 se realizará un City Tour gratuito en el Bus Turístico SMT para recorrer los lugares emblemáticos de San Miguel de Tucumán e incluir una visita al Cementerio del Oeste. El paseo guiado dura dos horas, con salida desde la parada de Laprida 50 en la Plaza Independencia. La inscripción previa se realiza mediante el código QR de la parada o el formulario digital del Bus Turístico.",
+    "summary": "El domingo 6 de diciembre a las 18 se realizará un city tour gratuito de dos horas en el Bus Turístico SMT por los lugares emblemáticos de San Miguel de Tucumán, incluyendo una visita al Cementerio del Oeste. La salida será desde la Plaza Independencia, en Laprida 50. La inscripción previa se realiza mediante el formulario digital oficial o los códigos QR de la parada.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "1456d9d152769b8ccee6568617e91266035ec6e00b28a6897a4d084b83aa8c9c"
@@ -2090,22 +697,25 @@
     "time_end": "",
     "start_datetime": "2026-12-06T18:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La escena independiente tucumana tiene su fecha: el domingo 6 de diciembre, de 18 a 22.30, la Casa Museo de la Ciudad recibe «Puna Sónica», un festival de bandas indie con entrada libre y gratuita.</strong> Una gran opción para quienes buscan qué hacer en Tucumán el domingo y quieren descubrir música nueva.</p><h2>Las bandas</h2><p>A lo largo de la jornada se presentarán sobre el escenario Mientras el Lobo, Utópico Amanecer, Invierno y Calle Cortada, cuatro proyectos de la escena local.</p><h2>Un patio histórico con sonido indie</h2><p>El festival forma parte de la agenda cultural de la Municipalidad de San Miguel de Tucumán y tiene como escenario la Casa Museo de la Ciudad, en pleno centro.</p><h2>Entrada libre</h2><p>La entrada es libre y gratuita. Tené en cuenta que el festival se suspende en caso de lluvia. Acercate a Salta 532 y bancá a las bandas locales.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> festival de bandas indie «Puna Sónica».</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Horario:</strong> de 18 a 22.30.</li><li><strong>Lugar:</strong> Casa Museo de la Ciudad, Salta 532, San Miguel de Tucumán.</li><li><strong>Bandas:</strong> Mientras el Lobo, Utópico Amanecer, Invierno y Calle Cortada.</li><li><strong>Entrada:</strong> libre y gratuita. Se suspende por lluvia.</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).</p></div>",
+    "description": "La escena independiente tucumana tiene su fecha: el domingo 6 de diciembre, de 18 a 22.30, la Casa Museo de la Ciudad recibe «Puna Sónica», un festival de bandas indie con entrada libre y gratuita. Una gran opción para quienes buscan qué hacer en Tucumán el domingo y quieren descubrir música nueva. Las bandas A lo largo de la jornada se presentarán sobre el escenario Mientras el Lobo, Utópico Amanecer, Invierno y Calle Cortada, cuatro proyectos de la escena local. Un patio histórico con sonido indie El festival forma parte de la agenda cultural de la Municipalidad de San Miguel de Tucumán y tiene como escenario la Casa Museo de la Ciudad, en pleno centro. Entrada libre La entrada es libre y gratuita. Tené en cuenta que el festival se suspende en caso de lluvia. Acercate a Salta 532 y bancá a las bandas locales. Resumen Evento: festival de bandas indie «Puna Sónica». Fecha: domingo 6 de diciembre. Horario: de 18 a 22.30. Lugar: Casa Museo de la Ciudad, Salta 532, San Miguel de Tucumán. Bandas: Mientras el Lobo, Utópico Amanecer, Invierno y Calle Cortada. Entrada: libre y gratuita. Se suspende por lluvia. Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar, «Qué hacer en San Miguel de Tucumán, del viernes 4 al martes 8 de diciembre»).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/puna-sonica-casa-museo.jpg",
     "price": null,
     "currency": "",
-    "is_free": false,
+    "is_free": true,
     "location": "Casa Museo de la Ciudad",
     "address": "Salta 532",
-    "city": "",
+    "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+Museo+de+la+Ciudad%2C+Salta+532%2C+Tucum%C3%A1n%2C+Argentina",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+Museo+de+la+Ciudad%2C+Salta+532%2C+San+Miguel+de+Tucum%C3%A1n",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -2132,11 +742,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "18:00",
       "date": "title_day",
@@ -2146,7 +756,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre, de 18 a 22.30, se realizará el festival indie Puna Sónica en la Casa Museo de la Ciudad, ubicada en Salta 532. El evento contará con la participación de las bandas locales Mientras el Lobo, Utópico Amanecer, Invierno y Calle Cortada. La entrada es libre y gratuita, pero la actividad se suspende en caso de lluvia.",
+    "summary": "El festival indie Puna Sónica se realizará el domingo 6 de diciembre, de 18 a 22.30, en la Casa Museo de la Ciudad (Salta 532). Participarán las bandas locales Mientras el Lobo, Utópico Amanecer, Invierno y Calle Cortada. La entrada es libre y gratuita, y el evento se suspende en caso de lluvia.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "471683af3b20b756965132b7b774d7246e73475b9330419c8dd309514197b465"
@@ -2162,7 +772,7 @@
     "time_end": "",
     "start_datetime": "2026-12-06T18:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El folclore se viste de fiesta para cerrar el fin de semana. El domingo 6 de diciembre de 2026, a las 18, el auditorio del Centro Cultural Virla recibe la Muestra de Danzas Folclóricas de la profesora Cristina Toledo, con la participación de tres agrupaciones de baile.</strong> La función integra la cartelera semanal de la sala universitaria y es un plan ideal para el domingo en familia, sobre todo para quienes buscan qué hacer en Tucumán con una propuesta ligada a nuestras tradiciones.</p><h2>Tres grupos sobre el escenario</h2><p>La muestra reúne al Ballet Lucero del Alba, al Ballet Virgen de la Merced y al Taller de Folclore Los Villagra, que compartirán coreografías del repertorio tradicional argentino con vestuarios típicos y mucho color.</p><h2>Una celebración de la danza tradicional</h2><p>La propuesta pone en escena el trabajo de los bailarines y alumnos que acompañan a la profesora Cristina Toledo, en una tarde pensada para disfrutar y celebrar la danza folclórica junto al público.</p><h2>Dónde y cuándo</h2><p>La cita es el domingo 6 de diciembre a las 18 en el Centro Cultural Virla, en 25 de Mayo 265, San Miguel de Tucumán. Los organizadores ya hicieron la invitación: estás invitado. Acercate al Virla y acompañá a los bailarines en su gran muestra de fin de año.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Muestra de Danzas Folclóricas de la profesora Cristina Toledo.</li><li><strong>Fecha:</strong> domingo 6 de diciembre de 2026.</li><li><strong>Hora:</strong> 18.</li><li><strong>Lugar:</strong> Auditorio del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán.</li><li><strong>Participan:</strong> Ballet Lucero del Alba, Ballet Virgen de la Merced y Taller de Folclore Los Villagra.</li></ul><p>Fuente: Centro Cultural Virla (Instagram @centroculturalvirla).</p></div>",
+    "description": "El folclore se viste de fiesta para cerrar el fin de semana. El domingo 6 de diciembre de 2026, a las 18, el auditorio del Centro Cultural Virla recibe la Muestra de Danzas Folclóricas de la profesora Cristina Toledo, con la participación de tres agrupaciones de baile. La función integra la cartelera semanal de la sala universitaria y es un plan ideal para el domingo en familia, sobre todo para quienes buscan qué hacer en Tucumán con una propuesta ligada a nuestras tradiciones. Tres grupos sobre el escenario La muestra reúne al Ballet Lucero del Alba, al Ballet Virgen de la Merced y al Taller de Folclore Los Villagra, que compartirán coreografías del repertorio tradicional argentino con vestuarios típicos y mucho color. Una celebración de la danza tradicional La propuesta pone en escena el trabajo de los bailarines y alumnos que acompañan a la profesora Cristina Toledo, en una tarde pensada para disfrutar y celebrar la danza folclórica junto al público. Dónde y cuándo La cita es el domingo 6 de diciembre a las 18 en el Centro Cultural Virla, en 25 de Mayo 265, San Miguel de Tucumán. Los organizadores ya hicieron la invitación: estás invitado. Acercate al Virla y acompañá a los bailarines en su gran muestra de fin de año. Resumen Evento: Muestra de Danzas Folclóricas de la profesora Cristina Toledo. Fecha: domingo 6 de diciembre de 2026. Hora: 18. Lugar: Auditorio del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán. Participan: Ballet Lucero del Alba, Ballet Virgen de la Merced y Taller de Folclore Los Villagra. Fuente: Centro Cultural Virla (Instagram @centroculturalvirla).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/muestra-danzas-folkloricas-cristina-toledo-virla.webp",
     "price": null,
@@ -2174,7 +784,9 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
@@ -2204,11 +816,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "18:00",
       "date": "title_day",
@@ -2218,7 +830,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre de 2026 a las 18, el Centro Cultural Virla, ubicado en 25 de Mayo 265 en San Miguel de Tucumán, será sede de la Muestra de Danzas Folclóricas de la profesora Cristina Toledo. El evento contará con la participación del Ballet Lucero del Alba, el Ballet Virgen de la Merced y el Taller de Folclore Los Villagra.",
+    "summary": "La profesora Cristina Toledo presenta su Muestra de Danzas Folclóricas con la participación de tres agrupaciones de baile. La cita es el domingo 6 de diciembre de 2026, a las 18, en el auditorio del Centro Cultural Virla, ubicado en 25 de Mayo 265, San Miguel de Tucumán.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "b4d7e6fddd6809959dd46e19ee34cc86e25817d42816f20b00a4b8ae7d783c73"
@@ -2234,11 +846,11 @@
     "time_end": "",
     "start_datetime": "2026-12-06T18:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>Una historia llena de sueños, esperanza y amistad sube al escenario del Teatro Puerto Libertad: el domingo 6 de diciembre a las 18 se presenta, en única función, «Annie y las huerfanitas», una versión adaptada para la muestra de alumnos de Tras Bambalinas Estudio Artístico.</strong> Una propuesta pensada para toda la familia si buscás qué hacer en Tucumán el domingo.</p><h2>Música, danza y teatro</h2><p>La obra recupera la clásica historia de Annie en una puesta donde la música, la danza y el teatro recuerdan que, incluso en los momentos más difíciles, siempre hay motivos para volver a sonreír. Es la muestra de fin de año de las alumnas y los alumnos del estudio, que suben al escenario para compartir lo trabajado durante el año.</p><h2>Tras Bambalinas Estudio Artístico</h2><p>La propuesta está coordinada por Cecilia Toledo y Lourdes Salas, al frente de Tras Bambalinas Estudio Artístico, y se presenta en el Teatro Puerto Libertad, en Las Piedras 1850.</p><h2>Entradas</h2><p>La entrada general cuesta $18.000 y se consigue comunicándose al 3816390829 o a través del perfil de Instagram del estudio (@trasbambalinasestudio). Reservá tu lugar y vení a compartir una tarde llena de magia y emoción.</p><h2>Resumen</h2><ul><li><strong>Obra:</strong> «Annie y las huerfanitas», muestra de alumnos de Tras Bambalinas Estudio Artístico.</li><li><strong>Fecha:</strong> domingo 6 de diciembre (única función).</li><li><strong>Hora:</strong> 18.</li><li><strong>Lugar:</strong> Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán.</li><li><strong>Entrada:</strong> general $18.000, al 3816390829 o por Instagram del estudio.</li></ul><p>Fuente: Teatro Puerto Libertad (Instagram @teatropuertolibertad).</p></div>",
+    "description": "Una historia llena de sueños, esperanza y amistad sube al escenario del Teatro Puerto Libertad: el domingo 6 de diciembre a las 18 se presenta, en única función, «Annie y las huerfanitas», una versión adaptada para la muestra de alumnos de Tras Bambalinas Estudio Artístico. Una propuesta pensada para toda la familia si buscás qué hacer en Tucumán el domingo. Música, danza y teatro La obra recupera la clásica historia de Annie en una puesta donde la música, la danza y el teatro recuerdan que, incluso en los momentos más difíciles, siempre hay motivos para volver a sonreír. Es la muestra de fin de año de las alumnas y los alumnos del estudio, que suben al escenario para compartir lo trabajado durante el año. Tras Bambalinas Estudio Artístico La propuesta está coordinada por Cecilia Toledo y Lourdes Salas, al frente de Tras Bambalinas Estudio Artístico, y se presenta en el Teatro Puerto Libertad, en Las Piedras 1850. Entradas La entrada general cuesta $18.000 y se consigue comunicándose al 3816390829 o a través del perfil de Instagram del estudio (@trasbambalinasestudio). Reservá tu lugar y vení a compartir una tarde llena de magia y emoción. Resumen Obra: «Annie y las huerfanitas», muestra de alumnos de Tras Bambalinas Estudio Artístico. Fecha: domingo 6 de diciembre (única función). Hora: 18. Lugar: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán. Entrada: general $18.000, al 3816390829 o por Instagram del estudio. Fuente: Teatro Puerto Libertad (Instagram @teatropuertolibertad).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/annie-y-las-huerfanitas-puerto-libertad.jpg",
-    "price": null,
-    "currency": "",
+    "price": 18000.0,
+    "currency": "ARS",
     "is_free": false,
     "location": "Teatro Puerto Libertad",
     "address": "Las Piedras 1850, San Miguel de Tucumán",
@@ -2248,7 +860,9 @@
     "contact_phone": [
       "3816390829"
     ],
-    "categories": [],
+    "categories": [
+      "Teatro"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Puerto+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -2278,11 +892,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "18:00",
       "date": "title_day",
@@ -2292,7 +906,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre a las 18 se presenta «Annie y las huerfanitas», la muestra anual de alumnos de Tras Bambalinas Estudio Artístico. La única función tendrá lugar en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. La entrada general cuesta $18.000 y se adquiere al 3816390829 o por Instagram en @trasbambalinasestudio.",
+    "summary": "El domingo 6 de diciembre a las 18 se presenta la obra «Annie y las huerfanitas» como muestra de fin de año de los alumnos de Tras Bambalinas Estudio Artístico. La función única será en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. La entrada general cuesta $18.000 y se puede adquirir al 3816390829 o mediante el Instagram del estudio.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "e394cf421629c2b4c519eb8bbb7cf9d9f4afab6173e7309ddfef3e1e54ec7868"
@@ -2308,7 +922,7 @@
     "time_end": "",
     "start_datetime": "2026-12-06T18:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La Colorida Teatro cierra su temporada 2026 con «Los Sonámbulos», una aventura teatral que propone viajar desde el origen del universo hasta nuestros días. La última función del año será el domingo 6 de diciembre a las 18, con entrada a la gorra.</strong> Un plan ideal para compartir en familia si estás pensando qué hacer en Tucumán el domingo por la tarde.</p><h2>Ciencia, historia, humor e imaginación</h2><p>«Los Sonámbulos» combina ciencia, historia, humor e imaginación para descubrir cómo el conocimiento fue transformando nuestra manera de ver el mundo. La obra se presenta como «una historia de la ciencia contada en dos patadas», y quienes ya la vieron la recomiendan porque se ríe, se sorprende y también se aprende.</p><h2>El equipo</h2><p>Actúan Lucas Acevedo, Ángeles Cosiansi, Máximo Gómez, Lourdes Grisuca y Lucas Ferrán Gomez, con dirección de Máximo Gómez. El texto es de Cristian Palacios; la asistencia técnica, de Nerina Dip; el vestuario, de Patricia Mariscal, y el diseño de difusión, de Vico Llanos.</p><h2>Un domingo a puro teatro</h2><p>La función forma parte del cierre de temporada de La Colorida, que ese mismo domingo, a las 20, presenta también «Las olorosas aventuras de William Calderón». Las reservas se hacen por mensaje directo a la cuenta de Instagram de la sala. Acercate a Mendoza 2955 y sumate a esta despedida del año a puro teatro independiente.</p><h2>Resumen</h2><ul><li><strong>Obra:</strong> «Los Sonámbulos».</li><li><strong>Fecha:</strong> domingo 6 de diciembre (última función del año).</li><li><strong>Hora:</strong> 18.</li><li><strong>Lugar:</strong> La Colorida Teatro, Mendoza 2955, San Miguel de Tucumán.</li><li><strong>Entrada:</strong> a la gorra. Reservas por mensaje directo a @lacoloridateatro.</li><li><strong>Dirección:</strong> Máximo Gómez. Texto: Cristian Palacios.</li></ul><p>Fuente: La Colorida Teatro (Instagram @lacoloridateatro).</p></div>",
+    "description": "La Colorida Teatro cierra su temporada 2026 con «Los Sonámbulos», una aventura teatral que propone viajar desde el origen del universo hasta nuestros días. La última función del año será el domingo 6 de diciembre a las 18, con entrada a la gorra. Un plan ideal para compartir en familia si estás pensando qué hacer en Tucumán el domingo por la tarde. Ciencia, historia, humor e imaginación «Los Sonámbulos» combina ciencia, historia, humor e imaginación para descubrir cómo el conocimiento fue transformando nuestra manera de ver el mundo. La obra se presenta como «una historia de la ciencia contada en dos patadas», y quienes ya la vieron la recomiendan porque se ríe, se sorprende y también se aprende. El equipo Actúan Lucas Acevedo, Ángeles Cosiansi, Máximo Gómez, Lourdes Grisuca y Lucas Ferrán Gomez, con dirección de Máximo Gómez. El texto es de Cristian Palacios; la asistencia técnica, de Nerina Dip; el vestuario, de Patricia Mariscal, y el diseño de difusión, de Vico Llanos. Un domingo a puro teatro La función forma parte del cierre de temporada de La Colorida, que ese mismo domingo, a las 20, presenta también «Las olorosas aventuras de William Calderón». Las reservas se hacen por mensaje directo a la cuenta de Instagram de la sala. Acercate a Mendoza 2955 y sumate a esta despedida del año a puro teatro independiente. Resumen Obra: «Los Sonámbulos». Fecha: domingo 6 de diciembre (última función del año). Hora: 18. Lugar: La Colorida Teatro, Mendoza 2955, San Miguel de Tucumán. Entrada: a la gorra. Reservas por mensaje directo a @lacoloridateatro. Dirección: Máximo Gómez. Texto: Cristian Palacios. Fuente: La Colorida Teatro (Instagram @lacoloridateatro).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/los-sonambulos-la-colorida.jpg",
     "price": null,
@@ -2320,7 +934,9 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Teatro"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Colorida+Teatro%2C+Mendoza+2955%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -2350,11 +966,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "18:00",
       "date": "title_day",
@@ -2364,7 +980,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre a las 18 se presenta «Los Sonámbulos» en La Colorida Teatro, ubicado en Mendoza 2955, San Miguel de Tucumán. Es una aventura teatral que combina ciencia, humor e historia para cerrar la temporada con entrada a la gorra. Las reservas se realizan por mensaje directo en Instagram.",
+    "summary": "La obra teatral Los Sonámbulos despide el año con una aventura que combina ciencia, historia y humor para toda la familia. La función será el domingo 6 de diciembre a las 18 en La Colorida Teatro, ubicado en Mendoza 2955, San Miguel de Tucumán. La entrada es a la gorra y se realizan reservas por mensaje directo a su cuenta de Instagram.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "b5b3da20da129ad9649025e2ed9b103a06c185812bce262b669a6807b786cdc9"
@@ -2380,7 +996,7 @@
     "time_end": "",
     "start_datetime": "2026-12-06T19:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>Tafí Viejo se prepara para una nueva fiesta del running: el domingo 6 de diciembre, desde las 19, se corre la Media Maratón «Ciudad del Limón», con largada en el predio de Lomas Fútbol y circuitos de 5, 10 y 21 kilómetros.</strong> Una cita para corredores de todos los niveles y para quienes buscan qué hacer en Tucumán el domingo del fin de semana largo.</p><h2>Tres circuitos</h2><p>La competencia ofrece recorridos de 5, 10 y 21 kilómetros, pensados para corredores de distintos niveles, desde quienes se inician hasta los más experimentados.</p><h2>Premios y sorteo</h2><p>Habrá premios en efectivo para los ganadores y el sorteo de una moto 0 kilómetro entre todos los corredores inscriptos. Además, la jornada estará acompañada por una feria de emprendedores con producción local.</p><h2>Inscripción y kits</h2><p>Las inscripciones están en su última etapa y se hacen de manera online a través de la plataforma Cronobot Timing. La entrega de kits y acreditaciones será el sábado 5 de diciembre por la tarde, hasta las 21, en el Mercado Municipal de Tafí Viejo. La organización informó que el horario exacto de largada se confirmará próximamente por su canal oficial de WhatsApp.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Media Maratón «Ciudad del Limón».</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Hora:</strong> desde las 19 (horario exacto de largada a confirmar).</li><li><strong>Lugar:</strong> predio de Lomas Fútbol (Lo+), Tafí Viejo.</li><li><strong>Distancias:</strong> 5, 10 y 21 kilómetros.</li><li><strong>Kits:</strong> sábado 5 de diciembre, por la tarde y hasta las 21, en el Mercado Municipal.</li><li><strong>Premios:</strong> en efectivo para ganadores y sorteo de una moto 0 km entre inscriptos.</li></ul><p>Fuentes: Municipalidad de Tafí Viejo (tafiviejo.gob.ar, «Últimos días para inscribirse en la Media Maratón Ciudad del Limón», e Instagram @municipalidad_de_tafiviejo).</p></div>",
+    "description": "Tafí Viejo se prepara para una nueva fiesta del running: el domingo 6 de diciembre, desde las 19, se corre la Media Maratón «Ciudad del Limón», con largada en el predio de Lomas Fútbol y circuitos de 5, 10 y 21 kilómetros. Una cita para corredores de todos los niveles y para quienes buscan qué hacer en Tucumán el domingo del fin de semana largo. Tres circuitos La competencia ofrece recorridos de 5, 10 y 21 kilómetros, pensados para corredores de distintos niveles, desde quienes se inician hasta los más experimentados. Premios y sorteo Habrá premios en efectivo para los ganadores y el sorteo de una moto 0 kilómetro entre todos los corredores inscriptos. Además, la jornada estará acompañada por una feria de emprendedores con producción local. Inscripción y kits Las inscripciones están en su última etapa y se hacen de manera online a través de la plataforma Cronobot Timing. La entrega de kits y acreditaciones será el sábado 5 de diciembre por la tarde, hasta las 21, en el Mercado Municipal de Tafí Viejo. La organización informó que el horario exacto de largada se confirmará próximamente por su canal oficial de WhatsApp. Resumen Evento: Media Maratón «Ciudad del Limón». Fecha: domingo 6 de diciembre. Hora: desde las 19 (horario exacto de largada a confirmar). Lugar: predio de Lomas Fútbol (Lo+), Tafí Viejo. Distancias: 5, 10 y 21 kilómetros. Kits: sábado 5 de diciembre, por la tarde y hasta las 21, en el Mercado Municipal. Premios: en efectivo para ganadores y sorteo de una moto 0 km entre inscriptos. Fuentes: Municipalidad de Tafí Viejo (tafiviejo.gob.ar, «Últimos días para inscribirse en la Media Maratón Ciudad del Limón», e Instagram @municipalidad_de_tafiviejo).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/media-maraton-ciudad-del-limon-tafi-viejo.jpg",
     "price": null,
@@ -2388,14 +1004,16 @@
     "is_free": false,
     "location": "Predio LO+",
     "address": "Av. Juan Manuel Raya esquina Camino del Perú",
-    "city": "",
+    "city": "Tafí Viejo",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Deportes"
+    ],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Predio+LO%2B%2C+Av.+Juan+Manuel+Raya+esquina+Camino+del+Per%C3%BA%2C+Tucum%C3%A1n%2C+Argentina",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Predio+LO%2B%2C+Av.+Juan+Manuel+Raya+esquina+Camino+del+Per%C3%BA%2C+Taf%C3%AD+Viejo%2C+Tucum%C3%A1n%2C+Argentina",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -2422,11 +1040,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "19:00",
       "date": "title_day",
@@ -2436,7 +1054,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre a partir de las 19 se corre la Media Maratón «Ciudad del Limón» en Tafí Viejo, con largada en el predio LO+ y circuitos de 5, 10 y 21 kilómetros. Habrá premios en efectivo y el sorteo de una moto 0 km entre los inscriptos. La entrega de kits será el sábado 5 de diciembre hasta las 21 en el Mercado Municipal.",
+    "summary": "El domingo 6 de diciembre desde las 19 se realizará la Media Maratón Ciudad del Limón en el predio LO+, ubicado en Av. Juan Manuel Raya y Camino del Perú en Tafí Viejo, con circuitos de 5, 10 y 21 kilómetros. La competencia incluye premios en efectivo, sorteo de una moto y feria de emprendedores. Los kits se retiran el sábado 5 de diciembre hasta las 21 en el Mercado Municipal.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "1ce3ae62ecb08ea952d497c05e030e2d55666a45946a8f40fd823c50978a9c10"
@@ -2452,19 +1070,22 @@
     "time_end": "",
     "start_datetime": "2026-12-06T20:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El Taller de Teatro para Adultos de Yerba Buena vuelve a subir al escenario con la segunda parte de «Amores: encuentros, desencuentros y otras hierbas». La función será el domingo 6 de diciembre a las 20, en la Casa de la Cultura, con entrada libre y colaboración voluntaria.</strong> Un buen plan para cerrar el fin de semana si estás pensando qué hacer en Tucumán el domingo a la noche.</p><h2>Encuentros y desencuentros</h2><p>La propuesta teatral recorre historias de amor, con sus encuentros, sus desencuentros y todo lo que hay en el medio. Esta segunda parte continúa el trabajo que el taller viene desarrollando durante el año.</p><h2>Muestras Anuales de Talleres de Cultura</h2><p>La función se enmarca en las Muestras Anuales de Talleres de Cultura que organiza la Dirección de Cultura de Yerba Buena, un espacio para que los talleristas compartan con la comunidad el fruto de su trabajo.</p><h2>Otra noche de teatro</h2><p>La entrada es libre, con colaboración voluntaria. Acercate a la Casa de la Cultura y acompañá a este elenco de vecinas y vecinos que se animan a las tablas.</p><h2>Resumen</h2><ul><li><strong>Obra:</strong> «Amores: encuentros, desencuentros y otras hierbas» (segunda parte), Taller de Teatro para Adultos.</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Hora:</strong> 20.</li><li><strong>Lugar:</strong> Casa de la Cultura de Yerba Buena, Higueritas 1850.</li><li><strong>Entrada:</strong> libre, con colaboración voluntaria.</li></ul><p>Fuente: Cultura Yerba Buena (Instagram @ybcultura).</p></div>",
+    "description": "El Taller de Teatro para Adultos de Yerba Buena vuelve a subir al escenario con la segunda parte de «Amores: encuentros, desencuentros y otras hierbas». La función será el domingo 6 de diciembre a las 20, en la Casa de la Cultura, con entrada libre y colaboración voluntaria. Un buen plan para cerrar el fin de semana si estás pensando qué hacer en Tucumán el domingo a la noche. Encuentros y desencuentros La propuesta teatral recorre historias de amor, con sus encuentros, sus desencuentros y todo lo que hay en el medio. Esta segunda parte continúa el trabajo que el taller viene desarrollando durante el año. Muestras Anuales de Talleres de Cultura La función se enmarca en las Muestras Anuales de Talleres de Cultura que organiza la Dirección de Cultura de Yerba Buena, un espacio para que los talleristas compartan con la comunidad el fruto de su trabajo. Otra noche de teatro La entrada es libre, con colaboración voluntaria. Acercate a la Casa de la Cultura y acompañá a este elenco de vecinas y vecinos que se animan a las tablas. Resumen Obra: «Amores: encuentros, desencuentros y otras hierbas» (segunda parte), Taller de Teatro para Adultos. Fecha: domingo 6 de diciembre. Hora: 20. Lugar: Casa de la Cultura de Yerba Buena, Higueritas 1850. Entrada: libre, con colaboración voluntaria. Fuente: Cultura Yerba Buena (Instagram @ybcultura).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/amores-taller-teatro-adultos-yerba-buena.jpg",
     "price": null,
     "currency": "",
-    "is_free": false,
+    "is_free": true,
     "location": "Casa de la Cultura de Yerba Buena",
     "address": "Las Higueritas 1850, Yerba Buena",
     "city": "Yerba Buena",
     "organizer": "la Dirección de Cultura de Yerba Buena, un espacio para que los talleristas compartan con la comunidad el fruto de su trabajo",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Teatro"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+de+la+Cultura+de+Yerba+Buena%2C+Las+Higueritas+1850%2C+Yerba+Buena%2C+Tucum%C3%A1n%2C+Argentina",
@@ -2494,11 +1115,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "20:00",
       "date": "title_day",
@@ -2524,11 +1145,11 @@
     "time_end": "",
     "start_datetime": "2026-12-06T20:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>El Espacio INCAA Tucumán estrena «Hermanados», la película dirigida por Sebastián Suárez y Diego Morel, con funciones el domingo 6 y el lunes 7 de diciembre a las 20, y el martes 8 a las 16, en el Teatro Orestes Caviglia.</strong> Una historia de ternura y solidaridad que es un gran plan para quienes buscan qué hacer en Tucumán el fin de semana largo.</p><h2>De qué se trata</h2><p>Antonio es un joven con síndrome de Down que vive en una habitación del club de su barrio, donde también atiende el buffet, siempre con una sonrisa. Pero en cuestión de días su rutina da un giro drástico: recibe una herencia millonaria, su madre muere repentinamente y conoce a un abogado que pretende aprovecharse de la situación.</p><h2>Una apuesta por la ternura</h2><p>La película recupera una idea de la ternura vinculada a la solidaridad y la empatía en circunstancias extremas, en una época en la que parece que ese registro ya no tiene lugar en el cine. Una historia de barrio, de vínculos y de lealtades, con el sello del cine argentino.</p><h2>Funciones y entradas</h2><p>Hay tres funciones: domingo 6 de diciembre a las 20, lunes 7 a las 20 y martes 8 a las 16. La entrada general cuesta $5.000; estudiantes y jubilados pagan $2.500. Aprovechá el feriado largo para ver cine nacional en pantalla grande.</p><h2>Resumen</h2><ul><li><strong>Película:</strong> «Hermanados», de Sebastián Suárez y Diego Morel.</li><li><strong>Fechas:</strong> domingo 6 y lunes 7 de diciembre a las 20; martes 8 de diciembre a las 16.</li><li><strong>Lugar:</strong> Teatro Orestes Caviglia (Espacio INCAA Tucumán), San Miguel de Tucumán.</li><li><strong>Entradas:</strong> general $5.000; estudiantes y jubilados $2.500.</li></ul><p>Fuentes: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda); Agenda El Tucumano.</p></div>",
+    "description": "El Espacio INCAA Tucumán estrena «Hermanados», la película dirigida por Sebastián Suárez y Diego Morel, con funciones el domingo 6 y el lunes 7 de diciembre a las 20, y el martes 8 a las 16, en el Teatro Orestes Caviglia. Una historia de ternura y solidaridad que es un gran plan para quienes buscan qué hacer en Tucumán el fin de semana largo. De qué se trata Antonio es un joven con síndrome de Down que vive en una habitación del club de su barrio, donde también atiende el buffet, siempre con una sonrisa. Pero en cuestión de días su rutina da un giro drástico: recibe una herencia millonaria, su madre muere repentinamente y conoce a un abogado que pretende aprovecharse de la situación. Una apuesta por la ternura La película recupera una idea de la ternura vinculada a la solidaridad y la empatía en circunstancias extremas, en una época en la que parece que ese registro ya no tiene lugar en el cine. Una historia de barrio, de vínculos y de lealtades, con el sello del cine argentino. Funciones y entradas Hay tres funciones: domingo 6 de diciembre a las 20, lunes 7 a las 20 y martes 8 a las 16. La entrada general cuesta $5.000; estudiantes y jubilados pagan $2.500. Aprovechá el feriado largo para ver cine nacional en pantalla grande. Resumen Película: «Hermanados», de Sebastián Suárez y Diego Morel. Fechas: domingo 6 y lunes 7 de diciembre a las 20; martes 8 de diciembre a las 16. Lugar: Teatro Orestes Caviglia (Espacio INCAA Tucumán), San Miguel de Tucumán. Entradas: general $5.000; estudiantes y jubilados $2.500. Fuentes: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda); Agenda El Tucumano.",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/hermanados-espacio-incaa-orestes-caviglia.jpg",
-    "price": null,
-    "currency": "",
+    "price": 5000.0,
+    "currency": "ARS",
     "is_free": false,
     "location": "Teatro Orestes Caviglia",
     "address": "San Martín 251 - San Miguel De Tucumán",
@@ -2536,7 +1157,9 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Cine"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Orestes+Caviglia%2C+San+Mart%C3%ADn+251+-+San+Miguel+De+Tucum%C3%A1n",
@@ -2566,11 +1189,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "20:00",
       "date": "title_day",
@@ -2580,7 +1203,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El Espacio INCAA Tucumán proyecta la película «Hermanados», dirigida por Sebastián Suárez y Diego Morel, en el Teatro Orestes Caviglia. Las funciones son el domingo 6 y lunes 7 de diciembre a las 20, y el martes 8 de diciembre a las 16. La entrada general cuesta $5.000, mientras que estudiantes y jubilados pagan $2.500.",
+    "summary": "El Espacio INCAA Tucumán, ubicado en el Teatro Orestes Caviglia, estrena la película Hermanados. Las funciones serán el domingo 6 y lunes 7 de diciembre a las 20, y el martes 8 a las 16. La entrada general cuesta $5.000, mientras que estudiantes y jubilados pagan $2.500.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "7445b20e862a5d71c7ac0e789a1e8335fd5a9b03c0cfb3ec0bcaf4b308e05656"
@@ -2596,7 +1219,7 @@
     "time_end": "",
     "start_datetime": "2026-12-06T20:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La Colorida Teatro despide su temporada 2026 con un domingo a puro teatro: el domingo 6 de diciembre a las 20 presenta «Las olorosas aventuras de William Calderón», un espectáculo para toda la familia con entrada a la gorra.</strong> Un plan ideal para quienes buscan qué hacer en Tucumán el domingo a la noche.</p><h2>Un espectáculo para toda la familia</h2><p>La obra se presenta como una propuesta pensada para chicas, chicos y grandes, que ya pasó por la programación de la Ranchada Cultural y vuelve ahora para el cierre de año de la sala.</p><h2>Doble función de cierre</h2><p>Ese mismo domingo, a las 18, La Colorida presenta también «Los Sonámbulos», por lo que se puede armar una tarde completa de teatro independiente en la sala de Mendoza 2955.</p><h2>Entrada a la gorra</h2><p>La entrada es a la gorra y las reservas se hacen por mensaje directo a las redes de la sala. Acercate a despedir el año con el teatro tucumano.</p><h2>Resumen</h2><ul><li><strong>Obra:</strong> «Las olorosas aventuras de William Calderón».</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Hora:</strong> 20.</li><li><strong>Lugar:</strong> La Colorida Teatro, Mendoza 2955, San Miguel de Tucumán.</li><li><strong>Entrada:</strong> a la gorra. Reservas por mensaje directo a @lacoloridateatro.</li></ul><p>Fuentes: La Colorida Teatro (Instagram @lacoloridateatro y Facebook @lacoloridateatro).</p></div>",
+    "description": "La Colorida Teatro despide su temporada 2026 con un domingo a puro teatro: el domingo 6 de diciembre a las 20 presenta «Las olorosas aventuras de William Calderón», un espectáculo para toda la familia con entrada a la gorra. Un plan ideal para quienes buscan qué hacer en Tucumán el domingo a la noche. Un espectáculo para toda la familia La obra se presenta como una propuesta pensada para chicas, chicos y grandes, que ya pasó por la programación de la Ranchada Cultural y vuelve ahora para el cierre de año de la sala. Doble función de cierre Ese mismo domingo, a las 18, La Colorida presenta también «Los Sonámbulos», por lo que se puede armar una tarde completa de teatro independiente en la sala de Mendoza 2955. Entrada a la gorra La entrada es a la gorra y las reservas se hacen por mensaje directo a las redes de la sala. Acercate a despedir el año con el teatro tucumano. Resumen Obra: «Las olorosas aventuras de William Calderón». Fecha: domingo 6 de diciembre. Hora: 20. Lugar: La Colorida Teatro, Mendoza 2955, San Miguel de Tucumán. Entrada: a la gorra. Reservas por mensaje directo a @lacoloridateatro. Fuentes: La Colorida Teatro (Instagram @lacoloridateatro y Facebook @lacoloridateatro).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/las-olorosas-aventuras-de-william-calderon-la-colorida.jpg",
     "price": null,
@@ -2608,7 +1231,9 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Teatro"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Colorida+Teatro%2C+Mendoza+2955%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -2638,11 +1263,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "20:00",
       "date": "title_day",
@@ -2652,7 +1277,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre a las 20 se presenta la obra familiar Las olorosas aventuras de William Calderón para cerrar la temporada de La Colorida Teatro, ubicada en Mendoza 2955, San Miguel de Tucumán. La función es a la gorra y las reservas se realizan por mensaje directo a las redes sociales de la sala. Además, ese mismo día a las 18 habrá una función de Los Sonámbulos.",
+    "summary": "El domingo 6 de diciembre a las 20 se presenta «Las olorosas aventuras de William Calderón» para cerrar la temporada en La Colorida Teatro, ubicado en Mendoza 2955, San Miguel de Tucumán. Es un espectáculo familiar y la entrada es a la gorra, con reservas por mensaje directo a las redes de la sala.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "e5381c0e3a83c16e03f8e948e0b62a8e42516cf2caa0c80c31c59fb3b1ac1b67"
@@ -2668,7 +1293,7 @@
     "time_end": "",
     "start_datetime": "2026-12-06T21:30:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p><strong>La Ciudad del Limón se prepara para las fiestas: el domingo 6 de diciembre a las 21.30, la plaza Bartolomé Mitre de Tafí Viejo será escenario de «Encendemos la Navidad», un concierto navideño con el Coro Vocálica y la Banda de Música Municipal.</strong> Un plan para toda la familia si buscás qué hacer en Tucumán el domingo del fin de semana largo.</p><h2>Música para recibir diciembre</h2><p>La propuesta reúne al Coro Vocálica y a la Banda de Música Municipal en un concierto con espíritu navideño, al aire libre y en pleno centro taficeño.</p><h2>Llevá tu vela</h2><p>La organización invita a cada vecino a llevar una vela para encender juntos la Navidad, en un momento simbólico que marca el inicio de las celebraciones de fin de año en la ciudad.</p><h2>Agenda de fin de semana largo</h2><p>La actividad forma parte de la agenda cultural que la Municipalidad de Tafí Viejo preparó para el fin de semana largo, con propuestas en la Casa de la Cultura, ferias de artesanos y emprendedores y actividades turísticas.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> «Encendemos la Navidad», concierto navideño con el Coro Vocálica y la Banda de Música Municipal.</li><li><strong>Fecha:</strong> domingo 6 de diciembre.</li><li><strong>Hora:</strong> 21.30.</li><li><strong>Lugar:</strong> plaza Bartolomé Mitre, Bartolomé Mitre 200, Tafí Viejo.</li><li><strong>Para llevar:</strong> una vela para encender la Navidad.</li></ul><p>Fuentes: Municipalidad de Tafí Viejo (tafiviejo.gob.ar, «Darán la bienvenida a la Navidad con un concierto y encendido de luces», e Instagram @municipalidad_de_tafiviejo).</p></div>",
+    "description": "La Ciudad del Limón se prepara para las fiestas: el domingo 6 de diciembre a las 21.30, la plaza Bartolomé Mitre de Tafí Viejo será escenario de «Encendemos la Navidad», un concierto navideño con el Coro Vocálica y la Banda de Música Municipal. Un plan para toda la familia si buscás qué hacer en Tucumán el domingo del fin de semana largo. Música para recibir diciembre La propuesta reúne al Coro Vocálica y a la Banda de Música Municipal en un concierto con espíritu navideño, al aire libre y en pleno centro taficeño. Llevá tu vela La organización invita a cada vecino a llevar una vela para encender juntos la Navidad, en un momento simbólico que marca el inicio de las celebraciones de fin de año en la ciudad. Agenda de fin de semana largo La actividad forma parte de la agenda cultural que la Municipalidad de Tafí Viejo preparó para el fin de semana largo, con propuestas en la Casa de la Cultura, ferias de artesanos y emprendedores y actividades turísticas. Resumen Evento: «Encendemos la Navidad», concierto navideño con el Coro Vocálica y la Banda de Música Municipal. Fecha: domingo 6 de diciembre. Hora: 21.30. Lugar: plaza Bartolomé Mitre, Bartolomé Mitre 200, Tafí Viejo. Para llevar: una vela para encender la Navidad. Fuentes: Municipalidad de Tafí Viejo (tafiviejo.gob.ar, «Darán la bienvenida a la Navidad con un concierto y encendido de luces», e Instagram @municipalidad_de_tafiviejo).",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/encendemos-la-navidad-tafi-viejo.jpg",
     "price": null,
@@ -2680,7 +1305,10 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Bartolom%C3%A9+Mitre+%28Taf%C3%AD+Viejo%29%2C+Bartolom%C3%A9+Mitre+200%2C+Taf%C3%AD+Viejo%2C+Tucum%C3%A1n",
@@ -2710,11 +1338,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "21:30",
       "date": "title_day",
@@ -2724,7 +1352,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 6 de diciembre a las 21.30 se realizará el concierto Encendemos la Navidad en la plaza Bartolomé Mitre, ubicada en Bartolomé Mitre 200, Tafí Viejo. El evento estará a cargo del Coro Vocálica y la Banda de Música Municipal al aire libre. Se invita a los asistentes a llevar una vela para participar del encendido simbólico.",
+    "summary": "El domingo 6 de diciembre a las 21:30 se realizará el concierto Encendemos la Navidad en la plaza Bartolomé Mitre, ubicada en Bartolomé Mitre 200, Tafí Viejo. La actividad contará con la presentación del Coro Vocálica y la Banda de Música Municipal al aire libre. Se solicita a los asistentes llevar una vela para participar del encendido simbólico.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "b34a67b5c60f38eb892a5fe7f661a878457e9abf5c7c9dcb325442bd3aebcc4c"
@@ -2740,19 +1368,23 @@
     "time_end": "",
     "start_datetime": "2026-12-06T00:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>Anotá en el calendario: Tafí Viejo se prepara para recibir a corredores de toda la provincia y del país en una nueva edición de la Media Maratón del Limón, una de las propuestas deportivas más esperadas del año.</p><h2>Tres distancias para todos los niveles</h2><p>La competencia tendrá recorridos de 5, 10 y 21 kilómetros, para participantes de diferentes niveles y categorías. La largada será desde el predio de Lomas Fútbol.</p><h2>Medalla, remera y premios</h2><p>Cada corredor recibirá su medalla finisher, seguro, remera oficial y dorsal. Las categorías competitivas tendrán premiación en efectivo y habrá sorteo de una moto 0 kilómetro, además de un cierre musical para compartir entre corredores.</p><h2>Categorías por edad</h2><p>La clasificación estará organizada por edades, con divisiones cada cinco años y categorías especiales para mayores de 65, para que todos compitan en condiciones acordes a su franja etaria. Si buscás qué hacer en Tucumán en diciembre con un plan deportivo, ¡ya podés ir preparándote!</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> Media Maratón del Limón (5K, 10K y 21K)</li><li><strong>Cuándo:</strong> domingo 6 de diciembre</li><li><strong>Dónde:</strong> largada en el predio de Lomas Fútbol, Tafí Viejo</li><li><strong>Incluye:</strong> medalla finisher, seguro, remera oficial, dorsal y sorteo de una moto 0 km</li></ul></div>",
-    "highlighted_metadata": {},
+    "description": "Anotá en el calendario: Tafí Viejo se prepara para recibir a corredores de toda la provincia y del país en una nueva edición de la Media Maratón del Limón, una de las propuestas deportivas más esperadas del año. Tres distancias para todos los niveles La competencia tendrá recorridos de 5, 10 y 21 kilómetros, para participantes de diferentes niveles y categorías. La largada será desde el predio de Lomas Fútbol. Medalla, remera y premios Cada corredor recibirá su medalla finisher, seguro, remera oficial y dorsal. Las categorías competitivas tendrán premiación en efectivo y habrá sorteo de una moto 0 kilómetro, además de un cierre musical para compartir entre corredores. Categorías por edad La clasificación estará organizada por edades, con divisiones cada cinco años y categorías especiales para mayores de 65, para que todos compitan en condiciones acordes a su franja etaria. Si buscás qué hacer en Tucumán en diciembre con un plan deportivo, ¡ya podés ir preparándote!\n\nQué: Media Maratón del Limón (5K, 10K y 21K) Cuándo: domingo 6 de diciembre Dónde: largada en el predio de Lomas Fútbol, Tafí Viejo Incluye: medalla finisher, seguro, remera oficial, dorsal y sorteo de una moto 0 km",
+    "highlighted_metadata": {
+      "qué": "Media Maratón del Limón (5K, 10K y 21K) Cuándo: domingo 6 de diciembre Dónde: largada en el predio de Lomas Fútbol, Tafí Viejo Incluye: medalla finisher, seguro, remera oficial, dorsal y sorteo de una moto 0 km"
+    },
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/11/mcp-claude-in-chrome-blob-1793823230557-ex0wk4.png",
     "price": null,
     "currency": "",
     "is_free": false,
     "location": "",
     "address": "",
-    "city": "",
+    "city": "Tafí Viejo",
     "organizer": "edades, con divisiones cada cinco años y categorías especiales para mayores de 65, para que todos compitan en condiciones acordes a su franja etaria",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Deportes"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "",
@@ -2782,11 +1414,11 @@
         "source": "",
         "score": 0
       },
-      "overall": 0.43
+      "overall": 0.48
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-06",
       "card_time": "",
       "date": "title_day",
@@ -2796,10 +1428,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "La Media Maratón del Limón se realizará el 6 de diciembre de 2026 en Tafí Viejo, con recorridos de 5, 10 y 21 kilómetros. La largada será en el predio de Lomas Fútbol e incluirá medalla finisher, remera, premios en efectivo y el sorteo de una moto cero kilómetro.",
+    "summary": "El 6 de diciembre de 2026 se realizará la Media Maratón del Limón en Tafí Viejo, con recorridos de 5, 10 y 21 kilómetros. La largada será en el predio de Lomas Fútbol e incluye medalla finisher, remera, seguro, dorsal y el sorteo de una moto 0 km.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "4f2b96ec4ea5ad23401e0a8a84bb28dbb5d1e4a5e21d941a015b42468fa439bd"
+    "summary_source_hash": "dce11c4efd7bab4099befa22014e9b93cc0cd4d3b1d9991e89eae69f1beeef6a"
   },
   {
     "id": "47963",
