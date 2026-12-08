@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-06T17:40:30.507224-03:00",
-  "reference_date": "2026-12-06",
+  "generated_at": "2026-12-07T23:14:13.637452-03:00",
+  "reference_date": "2026-12-07",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "e4fee451ab43cb209705ad92058bd3742c41be331ef742103c5dd8a88c6b3332"
+    "pdf_sha256": "eea233fa31ba100e86f125dde8d5f6ed70e688344a17fbb9d9ef2b8ffd64c95d"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -36,12 +36,8 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "16:40"
-          ],
-          "lunes": [
-            "16:40"
-          ],
+          "domingo": [],
+          "lunes": [],
           "martes": [
             "16:40"
           ],
@@ -50,18 +46,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "16:40",
-            "datetime": "2026-12-06T16:40:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-07",
-            "time": "16:40",
-            "datetime": "2026-12-07T16:40:00",
-            "weekday": "lunes"
-          },
           {
             "date": "2026-12-08",
             "time": "16:40",
@@ -80,7 +64,7 @@
           "title": "EL GATO CON SOMBRERO - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-06",
+          "release_date": "2026-12-08",
           "duration_minutes": 114,
           "genres": [
             "Animación Familiar"
@@ -133,11 +117,8 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "19:20"
-          ],
+          "domingo": [],
           "lunes": [
-            "19:20",
             "22:30"
           ],
           "martes": [
@@ -150,18 +131,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "19:20",
-            "datetime": "2026-12-06T19:20:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-07",
-            "time": "19:20",
-            "datetime": "2026-12-07T19:20:00",
-            "weekday": "lunes"
-          },
           {
             "date": "2026-12-07",
             "time": "22:30",
@@ -198,7 +167,7 @@
           "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-06",
+          "release_date": "2026-12-07",
           "duration_minutes": 158,
           "genres": [
             "Acción Ciencia Ficción"
@@ -243,86 +212,6 @@
         }
       },
       {
-        "id": "cinemacenter-tucuman-los-juegos-del-hambre-amanecer-en-la-cosecha-2d-sub",
-        "source": "cinemacenter",
-        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
-        "cinema": "Cinemacenter Tucumán",
-        "city": "San Miguel de Tucumán",
-        "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-        "status": "cartelera_vigente",
-        "format": "2D",
-        "language": "SUB",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
-        "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [
-            "22:30"
-          ],
-          "lunes": [],
-          "martes": [],
-          "miércoles": []
-        },
-        "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "22:30",
-            "datetime": "2026-12-06T22:30:00",
-            "weekday": "domingo"
-          }
-        ],
-        "cinemacenter_movie_id": 6091,
-        "metadata": {
-          "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D SUB",
-          "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-06",
-          "duration_minutes": 158,
-          "genres": [
-            "Acción Ciencia Ficción"
-          ],
-          "director": [
-            "Francis Lawrence"
-          ],
-          "cast": [
-            "Joseph Zada como Haymitch Abernathy",
-            "Kieran Culkin como Caesar Flickerman (versión joven del icónico presentador)",
-            "Elle Fanning como Effie Trinket joven",
-            "Ralph Fiennes como Presidente Coriolanus Snow",
-            "Jesse Plemons como Plutarch Heavensbee",
-            "Maya Hawke como Wiress",
-            "Ben Wang como Wyatt Callow",
-            "Glenn Close como Drusilla Sickle",
-            "Mckenna Grace como Maysilee Donner."
-          ],
-          "synopsis": "Mucho antes de que Katniss Everdeen se ofreciera como tributo, existió otro sobreviviente. La historia nos lleva 24 años antes de los eventos de la saga original, al amanecer del día de la cosecha de los 50° Juegos del Hambre, conocidos como el Second Quarter Quell. En esta edición especial, el Capitolio impone una regla brutal: cada distrito deberá enviar el doble de tributos, convirtiendo la arena en el espectáculo más cruel jamás visto. Entre los elegidos está Haymitch Abernathy, un joven del Distrito 12 que deberá usar su inteligencia y astucia para sobrevivir en un juego diseñado para destruirlos a todos. Pero incluso si logra ganar descubrirá que en los Juegos del Hambre la victoria también tiene un precio.",
-          "poster": "https://www.cinemacenter.com.ar/img_movies/3408_img2.jpg",
-          "classification": "R13 - Restringida para menores de 13 años",
-          "nationality": "Estados Unidos",
-          "distributor": "BF + Paris Films",
-          "trailer": "https://www.youtube.com/embed/bHBmT6yWWvc",
-          "source_url": "https://www.cinemacenter.com.ar/ficha/6091-LOS-JUEGOS-DEL-HAMBRE-AMANECER-EN-LA-COSECHA---2D-SUB",
-          "source": "Cinemacenter",
-          "trailer_source": "iframe",
-          "metadata_missing": [],
-          "metadata_unavailable_on_source": [
-            "original_title"
-          ],
-          "metadata_warnings": [
-            "Fecha de estreno de Cinemacenter no válida: Jueves 19 de Noviembre de 2026",
-            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
-          ],
-          "metadata_status": "complete_source",
-          "cinemacenter_movie_id": 6091,
-          "cinemacenter_cinema_id": null,
-          "cinemacenter_city_id": 13,
-          "cinemacenter_ficha_source": "direct_ficha_link",
-          "release_date_source": "Cinemacenter cartelera Tucumán"
-        }
-      },
-      {
         "id": "cinemacenter-tucuman-la-nueva-focker-2d-cast",
         "source": "cinemacenter",
         "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
@@ -338,9 +227,7 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "21:30"
-          ],
+          "domingo": [],
           "lunes": [
             "21:30"
           ],
@@ -352,12 +239,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "21:30",
-            "datetime": "2026-12-06T21:30:00",
-            "weekday": "domingo"
-          },
           {
             "date": "2026-12-07",
             "time": "21:30",
@@ -382,7 +263,7 @@
           "title": "LA NUEVA FOCKER - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-06",
+          "release_date": "2026-12-07",
           "duration_minutes": 105,
           "genres": [
             "Comedia Familiar"
@@ -441,17 +322,8 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "17:00",
-            "18:00",
-            "19:30",
-            "20:20",
-            "21:50"
-          ],
+          "domingo": [],
           "lunes": [
-            "17:00",
-            "18:00",
-            "19:30",
             "20:20",
             "21:50"
           ],
@@ -471,54 +343,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "17:00",
-            "datetime": "2026-12-06T17:00:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-06",
-            "time": "18:00",
-            "datetime": "2026-12-06T18:00:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-06",
-            "time": "19:30",
-            "datetime": "2026-12-06T19:30:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-06",
-            "time": "20:20",
-            "datetime": "2026-12-06T20:20:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-06",
-            "time": "21:50",
-            "datetime": "2026-12-06T21:50:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-07",
-            "time": "17:00",
-            "datetime": "2026-12-07T17:00:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-07",
-            "time": "18:00",
-            "datetime": "2026-12-07T18:00:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-07",
-            "time": "19:30",
-            "datetime": "2026-12-07T19:30:00",
-            "weekday": "lunes"
-          },
           {
             "date": "2026-12-07",
             "time": "20:20",
@@ -597,7 +421,7 @@
           "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-06",
+          "release_date": "2026-12-07",
           "duration_minutes": 109,
           "genres": [
             "Animación"
@@ -638,80 +462,6 @@
         }
       },
       {
-        "id": "cinemacenter-tucuman-spider-man-un-nuevo-nuevo-dia-2d-sub",
-        "source": "cinemacenter",
-        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
-        "cinema": "Cinemacenter Tucumán",
-        "city": "San Miguel de Tucumán",
-        "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA",
-        "status": "cartelera_vigente",
-        "format": "2D",
-        "language": "SUB",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
-        "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [
-            "22:20"
-          ],
-          "lunes": [],
-          "martes": [],
-          "miércoles": []
-        },
-        "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "22:20",
-            "datetime": "2026-12-06T22:20:00",
-            "weekday": "domingo"
-          }
-        ],
-        "cinemacenter_movie_id": 6140,
-        "metadata": {
-          "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA - 2D SUB",
-          "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-06",
-          "duration_minutes": 163,
-          "genres": [
-            "Acción Ciencia Ficción"
-          ],
-          "director": [
-            "Destin Daniel Cretton"
-          ],
-          "cast": [
-            "Tom Holland",
-            "Zendaya",
-            "Jon Bernthal"
-          ],
-          "synopsis": "Tras el éxito mundial sin precedentes de Spider-Man: Lejos de casa, Spider-Man: Un Nuevo Día, marca un capítulo totalmente nuevo para Peter Parker y el Hombre Araña. Han pasado cuatro años desde los eventos de Lejos de casa, y Peter es ahora un adulto que vive completamente solo, tras haber decidido voluntariamente borrarse de las vidas y los recuerdos de aquellos a quienes ama. Mientras lucha contra el crimen en una Nueva York que ya no conoce su nombre, se ha entregado por completo a proteger su ciudad siendo Spider-Man a tiempo completo. Sin embargo, a medida que las exigencias sobre él se intensifican, la presión desencadena una sorprendente evolución física que pone en riesgo su existencia, al mismo tiempo que un extraño y nuevo patrón de crímenes da lugar a una de las amenazas más poderosas que jamás haya enfrentado.",
-          "poster": "https://www.cinemacenter.com.ar/img_movies/3696_img2.jpg",
-          "classification": "SP - Supervisión Parental sugerida",
-          "nationality": "Estados Unidos",
-          "distributor": "UIP",
-          "trailer": null,
-          "source_url": "https://www.cinemacenter.com.ar/ficha/6140-SPIDER-MAN-UN-NUEVO-NUEVO-D-A---2D-SUB",
-          "source": "Cinemacenter",
-          "trailer_source": null,
-          "metadata_missing": [],
-          "metadata_unavailable_on_source": [
-            "original_title"
-          ],
-          "metadata_warnings": [
-            "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
-            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
-          ],
-          "metadata_status": "complete_source",
-          "cinemacenter_movie_id": 6140,
-          "cinemacenter_cinema_id": null,
-          "cinemacenter_city_id": 13,
-          "cinemacenter_ficha_source": "direct_ficha_link",
-          "release_date_source": "Cinemacenter cartelera Tucumán"
-        }
-      },
-      {
         "id": "cinemacenter-tucuman-spider-man-un-nuevo-nuevo-dia-2d-cast",
         "source": "cinemacenter",
         "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
@@ -727,11 +477,8 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "17:10"
-          ],
+          "domingo": [],
           "lunes": [
-            "17:10",
             "22:20"
           ],
           "martes": [
@@ -744,18 +491,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "17:10",
-            "datetime": "2026-12-06T17:10:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-07",
-            "time": "17:10",
-            "datetime": "2026-12-07T17:10:00",
-            "weekday": "lunes"
-          },
           {
             "date": "2026-12-07",
             "time": "22:20",
@@ -792,7 +527,7 @@
           "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-06",
+          "release_date": "2026-12-07",
           "duration_minutes": 163,
           "genres": [
             "Acción Ciencia Ficción"
@@ -846,12 +581,8 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "17:20",
-            "20:30"
-          ],
+          "domingo": [],
           "lunes": [
-            "17:20",
             "20:30"
           ],
           "martes": [
@@ -864,24 +595,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "17:20",
-            "datetime": "2026-12-06T17:20:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-06",
-            "time": "20:30",
-            "datetime": "2026-12-06T20:30:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-07",
-            "time": "17:20",
-            "datetime": "2026-12-07T17:20:00",
-            "weekday": "lunes"
-          },
           {
             "date": "2026-12-07",
             "time": "20:30",
@@ -918,7 +631,7 @@
           "title": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-06",
+          "release_date": "2026-12-07",
           "duration_minutes": 80,
           "genres": [
             "Animación"
@@ -973,11 +686,8 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "19:10"
-          ],
+          "domingo": [],
           "lunes": [
-            "19:10",
             "22:40"
           ],
           "martes": [
@@ -990,18 +700,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "19:10",
-            "datetime": "2026-12-06T19:10:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-07",
-            "time": "19:10",
-            "datetime": "2026-12-07T19:10:00",
-            "weekday": "lunes"
-          },
           {
             "date": "2026-12-07",
             "time": "22:40",
@@ -1038,7 +736,7 @@
           "title": "LA PSICÓPATA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-06",
+          "release_date": "2026-12-07",
           "duration_minutes": 90,
           "genres": [
             "Thriller"
@@ -1068,78 +766,6 @@
           ],
           "metadata_status": "complete_source",
           "cinemacenter_movie_id": 6162,
-          "cinemacenter_cinema_id": null,
-          "cinemacenter_city_id": 13,
-          "cinemacenter_ficha_source": "direct_ficha_link",
-          "release_date_source": "Cinemacenter cartelera Tucumán"
-        }
-      },
-      {
-        "id": "cinemacenter-tucuman-la-psicopata-2d-sub",
-        "source": "cinemacenter",
-        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
-        "cinema": "Cinemacenter Tucumán",
-        "city": "San Miguel de Tucumán",
-        "title": "LA PSICÓPATA",
-        "status": "cartelera_vigente",
-        "format": "2D",
-        "language": "SUB",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
-        "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [
-            "22:40"
-          ],
-          "lunes": [],
-          "martes": [],
-          "miércoles": []
-        },
-        "occurrences": [
-          {
-            "date": "2026-12-06",
-            "time": "22:40",
-            "datetime": "2026-12-06T22:40:00",
-            "weekday": "domingo"
-          }
-        ],
-        "cinemacenter_movie_id": 6165,
-        "metadata": {
-          "title": "LA PSICÓPATA - 2D SUB",
-          "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-06",
-          "duration_minutes": 90,
-          "genres": [
-            "Thriller"
-          ],
-          "director": [
-            "Zachary Wigon"
-          ],
-          "cast": [
-            "Maika Monroe"
-          ],
-          "synopsis": "En 1858, la institutriz psicópata Winifred Notty llega a la Casa Ensor para enseñar a los niños. A medida que los empleados desaparecen misteriosamente, los propietarios comienzan a sospechar de sus verdaderos motivos.​",
-          "poster": "https://www.cinemacenter.com.ar/img_movies/3616_img2.jpg",
-          "classification": "R17 - Restringida para menores de 17 años",
-          "nationality": "Reino Unido",
-          "distributor": "Diamond Films",
-          "trailer": "https://www.youtube.com/embed/DwlyKbkkuuM",
-          "source_url": "https://www.cinemacenter.com.ar/ficha/6165-LA-PSIC-PATA---2D-SUB",
-          "source": "Cinemacenter",
-          "trailer_source": "iframe",
-          "metadata_missing": [],
-          "metadata_unavailable_on_source": [
-            "original_title"
-          ],
-          "metadata_warnings": [
-            "Fecha de estreno de Cinemacenter no válida: Jueves 3 de Diciembre de 2026",
-            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
-          ],
-          "metadata_status": "complete_source",
-          "cinemacenter_movie_id": 6165,
           "cinemacenter_cinema_id": null,
           "cinemacenter_city_id": 13,
           "cinemacenter_ficha_source": "direct_ficha_link",
@@ -1192,9 +818,9 @@
   ],
   "mi_boleteria_url": "https://www.miboleteria.com.ar",
   "summary": {
-    "cartelera_total": 10,
-    "metadata_con_movie_id": 10,
-    "metadata_ok": 10,
+    "cartelera_total": 7,
+    "metadata_con_movie_id": 7,
+    "metadata_ok": 7,
     "metadata_failures": 0,
     "metadata_source": "Cinemacenter-only",
     "failures": []
