@@ -72,5 +72,2054 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "42581cf01e0a89bd0a1de9c3793b55023773036b077c53b2eabdcb1be7a6f604"
+  },
+  {
+    "id": "48036",
+    "source": "MEC",
+    "title": "10 de Diciembre | El taller de música de Gonzalo Córdoba presenta su «Concierto de Alumnos» en Yerba Buena",
+    "url": "https://agendatucuman.com.ar/eventos/10-de-diciembre-el-taller-de-musica-de-gonzalo-cordoba-presenta-su-concierto-de-alumnos-en-yerba-buena/",
+    "date_start": "2026-12-10",
+    "date_end": "2026-12-10",
+    "time_start": "19:00",
+    "time_end": "",
+    "start_datetime": "2026-12-10T19:00:00-03:00",
+    "end_datetime": "",
+    "description": "Guitarras, piano, percusión y muchas ganas de mostrar lo aprendido. El jueves 10 de diciembre a las 19 , las alumnas y los alumnos del taller de música del profesor Gonzalo Córdoba presentan su «Concierto de Alumnos» en la Casa de la Cultura de Yerba Buena (Higueritas 1850). El cierre de un año de aprendizaje La presentación forma parte de las Muestras Anuales de Talleres de Cultura del municipio y reunirá a los estudiantes en el escenario para compartir con el público el trabajo realizado durante el año. Gratis y para toda la familia La entrada es sin costo . Acompañá a estos músicos en su gran noche: el jueves, la Casa de la Cultura se llena de música hecha en Yerba Buena.\n\nQué: «Concierto de Alumnos» del taller de música de Gonzalo Córdoba Cuándo: jueves 10 de diciembre, 19 h Dónde: Casa de la Cultura de Yerba Buena (Higueritas 1850) Entrada: sin costo Fuente: Instagram de Cultura Yerba Buena (@ybcultura)",
+    "highlighted_metadata": {
+      "qué": "«Concierto de Alumnos» del taller de música de Gonzalo Córdoba Cuándo: jueves 10 de diciembre, 19 h Dónde: Casa de la Cultura de Yerba Buena (Higueritas 1850) Entrada: sin costo Fuente: Instagram de Cultura Yerba Buena (@ybcultura)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/yb-concierto-alumnos.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Casa de la Cultura de Yerba Buena",
+    "address": "Las Higueritas 1850, Yerba Buena",
+    "city": "Yerba Buena",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+de+la+Cultura+de+Yerba+Buena%2C+Las+Higueritas+1850%2C+Yerba+Buena%2C+Tucum%C3%A1n%2C+Argentina",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-10",
+        "time_start": "19:00",
+        "time_end": "",
+        "start_datetime": "2026-12-10T19:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-10",
+      "card_time": "19:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El taller de música de Gonzalo Córdoba presenta su Concierto de Alumnos con guitarras, piano y percusión. La cita es el jueves 10 de diciembre a las 19 h en la Casa de la Cultura de Yerba Buena, ubicada en Las Higueritas 1850. La entrada es libre y gratuita para toda la familia.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "c23dda3504dcf988b12e8f90fc60681ec3723b49904be686ea01d562ba4041b3"
+  },
+  {
+    "id": "48029",
+    "source": "MEC",
+    "title": "10 de Diciembre | «Fidelitas Aeternum», la muestra que homenajea a los animales de compañía, se inaugura en Tafí Viejo",
+    "url": "https://agendatucuman.com.ar/eventos/10-de-diciembre-fidelitas-aeternum-la-muestra-que-homenajea-a-los-animales-de-compania-se-inaugura-en-tafi-viejo/",
+    "date_start": "2026-12-10",
+    "date_end": "2026-12-10",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2026-12-10T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "El arte también puede ser una forma de recordar a quienes nos acompañaron incondicionalmente. El jueves 10 de diciembre a las 20 se inaugura «Fidelitas Aeternum» , la muestra de artes visuales de Mathiu Palomeque Rodríguez , en la Sala de Artes Visuales Ernestina Salazar del Mercado Municipal de Tafí Viejo . Memoria, ausencia y permanencia La exposición explora el vínculo afectivo entre las personas y sus animales de compañía. A través de seis cuadros tridimensionales , donde la escultura y la pintura se entrelazan, el artista reconstruye la presencia de cada animal mediante formas, texturas y recuerdos. Cada obra es un homenaje a esos compañeros que dejan una huella imborrable. La muestra se enmarca en la presentación de la muestra final del taller «A» Linares. Horarios de visita Después de la inauguración, la muestra podrá visitarse de lunes a viernes de 9 a 13 y sábados y domingos de 18 a 22 . La entrada es libre y gratuita . Una propuesta sensible y distinta para recorrer en familia: acercate a la inauguración y dejate conmover por esta reflexión sobre la fidelidad y el amor que perdura.\n\nQué: Inauguración de la muestra «Fidelitas Aeternum», de Mathiu Palomeque Rodríguez Cuándo: jueves 10 de diciembre, 20 h Dónde: Sala de Artes Visuales Ernestina Salazar, Mercado Municipal de Tafí Viejo Visitas: lunes a viernes de 9 a 13; sábados y domingos de 18 a 22 Entrada: libre y gratuita Fuente: Instagram de la Secretaría de Gestión Cultural de Tafí Viejo (@culturas_tafiviejo)",
+    "highlighted_metadata": {
+      "qué": "Inauguración de la muestra «Fidelitas Aeternum», de Mathiu Palomeque Rodríguez Cuándo: jueves 10 de diciembre, 20 h Dónde: Sala de Artes Visuales Ernestina Salazar, Mercado Municipal de Tafí Viejo Visitas: lunes a viernes de 9 a 13; sábados y domingos de 18 a 22 Entrada: libre y gratuita Fuente: Instagram de la Secretaría de Gestión Cultural de Tafí Viejo (@culturas_tafiviejo)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/tv-fidelitas-aeternum.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Mercado Municipal de Tafí Viejo",
+    "address": "San Martín 100, Tafí Viejo, Tucumán",
+    "city": "Tafí Viejo",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Mercado+Municipal+de+Taf%C3%AD+Viejo%2C+San+Mart%C3%ADn+100%2C+Taf%C3%AD+Viejo%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-10",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-10T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-10",
+      "card_time": "20:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El jueves 10 de diciembre a las 20 se inaugura en la Sala de Artes Visuales Ernestina Salazar del Mercado Municipal de Tafí Viejo la muestra Fidelitas Aeternum, de Mathiu Palomeque Rodríguez. La exposición homenajea a los animales de compañía mediante seis cuadros tridimensionales que combinan escultura y pintura.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "e861c2b901ad3b9039c7211c3678446ddffef6c0f2708325fc3a6b1609c4f7cd"
+  },
+  {
+    "id": "48056",
+    "source": "MEC",
+    "title": "10 y 11 de Diciembre | «Recen por mí: la historia de Francisco» llega a la pantalla del Espacio INCAA Tucumán",
+    "url": "https://agendatucuman.com.ar/eventos/10-y-11-de-diciembre-recen-por-mi-la-historia-de-francisco-llega-a-la-pantalla-del-espacio-incaa-tucuman/",
+    "date_start": "2026-12-10",
+    "date_end": "2026-12-11",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2026-12-10T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "La vida del papa Francisco llega a la pantalla grande tucumana. El Espacio INCAA Tucumán proyecta «Recen por mí: la historia de Francisco» , de Facundo Bartucci , con funciones el jueves 10 y el viernes 11 de diciembre a las 20 en la Sala Hynes O’Connor (San Martín 251). De la Argentina al Vaticano La película narra el recorrido de Jorge Bergoglio desde la Argentina hasta el Vaticano y pone el foco en su dedicación de toda la vida para enfrentar la injusticia y abordar las crisis humanitarias. Una historia ideal para conocer más de cerca la figura del primer papa argentino. Entradas a precio accesible La entrada general cuesta $5.000 , mientras que estudiantes y jubilados pagan $2.500 . Como en cada propuesta del Espacio INCAA, es una oportunidad para disfrutar del cine en sala a un valor muy accesible. Un plan de cine para la semana Si estás buscando una salida tranquila entre semana, esta proyección es una gran opción. Hay dos funciones para elegir, así que agendalo, sumá a alguien que quieras y acercate a la sala del Ente Cultural para ver esta historia en pantalla grande.\n\nQué: proyección de «Recen por mí: la historia de Francisco», de Facundo Bartucci Cuándo: jueves 10 y viernes 11 de diciembre, 20 h Dónde: Sala Hynes O’Connor, Espacio INCAA Tucumán, San Martín 251, San Miguel de Tucumán Entradas: general $5.000; estudiantes y jubilados $2.500 Fuente: Agenda del Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda)",
+    "highlighted_metadata": {
+      "qué": "proyección de «Recen por mí: la historia de Francisco», de Facundo Bartucci Cuándo: jueves 10 y viernes 11 de diciembre, 20 h Dónde: Sala Hynes O’Connor, Espacio INCAA Tucumán, San Martín 251, San Miguel de Tucumán Entradas: general $5.000; estudiantes y jubilados $2.500 Fuente: Agenda del Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/recen-por-mi-espacio-incaa.jpg",
+    "price": 5000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Sala Hynes O’Connor",
+    "address": "San Martín 251, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Cine"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Sala+Hynes+O%E2%80%99Connor%2C+San+Mart%C3%ADn+251%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-10",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-10T20:00:00-03:00",
+        "end_datetime": ""
+      },
+      {
+        "date": "2026-12-11",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_days",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-10",
+      "card_time": "20:00",
+      "date": "title_days",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El Espacio INCAA Tucumán proyecta la película «Recen por mí: la historia de Francisco», que narra el recorrido de Jorge Bergoglio hasta el Vaticano. Las funciones serán el jueves 10 y viernes 11 de diciembre a las 20 en la Sala Hynes O’Connor, ubicada en San Martín 251. La entrada general cuesta $5.000 y $2.500 para estudiantes y jubilados.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "32167c6bd0e7c1faf52cd8fb45062208bc1922eb9f8eec768229ebe8e0ad7cff"
+  },
+  {
+    "id": "48037",
+    "source": "MEC",
+    "title": "10 de Diciembre | La Orquesta Escuela Municipal de Yerba Buena ofrece un concierto gratuito en la Parroquia del Valle",
+    "url": "https://agendatucuman.com.ar/eventos/10-de-diciembre-la-orquesta-escuela-municipal-de-yerba-buena-ofrece-un-concierto-gratuito-en-la-parroquia-del-valle/",
+    "date_start": "2026-12-10",
+    "date_end": "2026-12-10",
+    "time_start": "20:15",
+    "time_end": "",
+    "start_datetime": "2026-12-10T20:15:00-03:00",
+    "end_datetime": "",
+    "description": "La música sinfónica sale de la sala y llega a la parroquia. La Orquesta Escuela Municipal de Yerba Buena , bajo la dirección de Marcelo Ruiz , ofrecerá un concierto el jueves 10 de diciembre a las 20.15 en la Parroquia del Valle (Florida Sur 251, Yerba Buena). Música al finalizar la misa La presentación se realizará al terminar la misa y forma parte de las Muestras Anuales de Talleres de Cultura del municipio, una oportunidad para disfrutar del trabajo que la orquesta desarrolló durante todo el año. Entrada sin costo El concierto es gratuito y abierto a toda la comunidad. Una propuesta distinta para el jueves a la noche: llegá un rato antes y dejate llevar por la música en vivo de los jóvenes instrumentistas.\n\nQué: Concierto de la Orquesta Escuela Municipal (dir. Marcelo Ruiz) Cuándo: jueves 10 de diciembre, 20.15 h (al finalizar la misa) Dónde: Parroquia del Valle, Florida Sur 251, Yerba Buena Entrada: sin costo Fuente: Instagram de Cultura Yerba Buena (@ybcultura)",
+    "highlighted_metadata": {
+      "qué": "Concierto de la Orquesta Escuela Municipal (dir. Marcelo Ruiz) Cuándo: jueves 10 de diciembre, 20.15 h (al finalizar la misa) Dónde: Parroquia del Valle, Florida Sur 251, Yerba Buena Entrada: sin costo Fuente: Instagram de Cultura Yerba Buena (@ybcultura)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/yb-orquesta-escuela.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Parroquia del Valle (Yerba Buena)",
+    "address": "Florida Sur 251, Yerba Buena, Tucumán",
+    "city": "Yerba Buena",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parroquia+del+Valle+%28Yerba+Buena%29%2C+Florida+Sur+251%2C+Yerba+Buena%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-10",
+        "time_start": "20:15",
+        "time_end": "",
+        "start_datetime": "2026-12-10T20:15:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-10",
+      "card_time": "20:15",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "La Orquesta Escuela Municipal de Yerba Buena ofrecerá un concierto gratuito bajo la dirección de Marcelo Ruiz. La cita es el jueves 10 de diciembre a las 20:15, al finalizar la misa, en la Parroquia del Valle ubicada en Florida Sur 251, Yerba Buena.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "fa8f977f94cf3d97464817b6155f758840fc6de4b1029ff51786a8368af09dcb"
+  },
+  {
+    "id": "48022",
+    "source": "MEC",
+    "title": "10 de Diciembre | El Coro Estable de la Provincia ofrece su Concierto Navideño gratuito en el Teatro San Martín",
+    "url": "https://agendatucuman.com.ar/eventos/10-de-diciembre-el-coro-estable-de-la-provincia-ofrece-su-concierto-navideno-gratuito-en-el-teatro-san-martin/",
+    "date_start": "2026-12-10",
+    "date_end": "2026-12-10",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-10T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "Diciembre ya tiene su banda de sonido en Tucumán. El Coro Estable de la Provincia ofrecerá su tradicional Concierto Navideño el jueves 10 de diciembre a las 21 en el Teatro San Martín (Av. Sarmiento 601), con entrada libre y gratuita . La propuesta forma parte de las celebraciones de fin de año que organiza el Ente Cultural de Tucumán y es una de las mejores opciones para quienes buscan qué hacer en Tucumán esta semana. Un repertorio que une tradición, espiritualidad y folclore Bajo la dirección del maestro Silvio Seballos , el organismo coral preparó un programa especialmente pensado para celebrar el espíritu navideño. El repertorio incluirá obras corales contemporáneas como Ecce Novum , de Ola Gjeilo, y Ubi Caritas , de Dan Forrest, junto al célebre Villancico de las campanas (Shchedryk). También habrá lugar para piezas de raíz popular como Festejo de Navidad , Aguinaldo Carupanero , Ha llegado el Buen Pastor y Zamba de la Navidad . Homenaje a Ariel Ramírez Uno de los momentos más esperados será el dedicado a Ariel Ramírez : el público podrá disfrutar del Credo y el Gloria de la Misa Criolla , y de El Nacimiento , de Navidad Nuestra , obras que fusionan la tradición religiosa con los ritmos del folclore argentino y latinoamericano. Músicos invitados El coro estará acompañado por los instrumentistas Genaro Sánchez, Marina Jara, Alejandro Brandán, Juan Manuel Benedicto, Jesús Canaviri, Sergio Destassio, Andrea Bulacio, Diego Guzmán, José Luis Cala y Manolo Alonso. Si querés empezar a vivir la Navidad con buena música y en uno de los teatros más lindos del país, esta es la cita: llegá con tiempo, que las propuestas gratuitas del San Martín suelen llenar la sala.\n\nQué: Concierto Navideño del Coro Estable de la Provincia Cuándo: jueves 10 de diciembre, 21 h Dónde: Teatro San Martín, Av. Sarmiento 601, San Miguel de Tucumán Dirección: Mtro. Silvio Seballos Entrada: libre y gratuita Fuente: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "Concierto Navideño del Coro Estable de la Provincia Cuándo: jueves 10 de diciembre, 21 h Dónde: Teatro San Martín, Av. Sarmiento 601, San Miguel de Tucumán Dirección: Mtro. Silvio Seballos Entrada: libre y gratuita Fuente: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/concierto-navideno-coro-estable.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Teatro San Martín",
+    "address": "Avenida Sarmiento 601 - San Miguel De Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "el Ente Cultural de Tucumán y es una de las mejores opciones para quienes buscan qué hacer en Tucumán esta semana",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+San+Mart%C3%ADn%2C+Avenida+Sarmiento+601+-+San+Miguel+De+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-10",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-10T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-10",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El Coro Estable de la Provincia, dirigido por el maestro Silvio Seballos, ofrecerá su tradicional Concierto Navideño con un repertorio coral y folclórico que incluye obras de Ariel Ramírez. La cita es el jueves 10 de diciembre a las 21 horas en el Teatro San Martín, ubicado en Avenida Sarmiento 601, San Miguel de Tucumán. La entrada es libre y gratuita.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "d6a6dabfd077b51799eccd1a4f45e66909456c368ce1fce7340b82402ca79f85"
+  },
+  {
+    "id": "48058",
+    "source": "MEC",
+    "title": "10 de Diciembre | Santiago Moraes y Patuco López llegan a La Taberna de Saturno con una noche de folk y blues rioplatense",
+    "url": "https://agendatucuman.com.ar/eventos/10-de-diciembre-santiago-moraes-y-patuco-lopez-llegan-a-la-taberna-de-saturno-con-una-noche-de-folk-y-blues-rioplatense/",
+    "date_start": "2026-12-10",
+    "date_end": "2026-12-10",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-10T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "Argentina y Uruguay se dan la mano en Yerba Buena. Santiago Moraes y Patuco López llegan a Tucumán con un encuentro íntimo para compartir música, charla y canciones el jueves 10 de diciembre a las 21 en La Taberna de Saturno . Dos cantautores que cruzan fronteras Santiago Moraes es cofundador de Los Espíritus , y Patuco López es parte de Salandrú . Juntos proponen un repertorio de folk y blues en clave rioplatense , con canciones que van y vienen entre ambas orillas del Río de la Plata. Blusvalía, banda invitada Para redondear una noche especial, se suma como banda invitada Blusvalía . La propuesta llega de la mano de Saturno Producciones . Entradas anticipadas Las entradas anticipadas se venden únicamente a través de Alpogo . Al ser un formato íntimo, conviene asegurarse el lugar con tiempo. Si te gustan las canciones de autor y las noches cercanas, con los músicos a pocos metros, esta es una cita imperdible para el jueves. ¡Conseguí tu entrada y vení a disfrutarla!\n\nQué: Santiago Moraes (Los Espíritus) y Patuco López (Salandrú) en un encuentro íntimo de música y charla; banda invitada: Blusvalía Cuándo: jueves 10 de diciembre, 21 h Dónde: La Taberna de Saturno, Pringles y Chacho Peñaloza, Yerba Buena Entradas: anticipadas únicamente por Alpogo Producción: Saturno Producciones Fuente: Instagram de Saturno Producciones y La Taberna de Saturno (@saturnoproduce, @latabernadesaturno)",
+    "highlighted_metadata": {
+      "qué": "Santiago Moraes (Los Espíritus) y Patuco López (Salandrú) en un encuentro íntimo de música y charla; banda invitada: Blusvalía Cuándo: jueves 10 de diciembre, 21 h Dónde: La Taberna de Saturno, Pringles y Chacho Peñaloza, Yerba Buena Entradas: anticipadas únicamente por Alpogo Producción: Saturno Producciones Fuente: Instagram de Saturno Producciones y La Taberna de Saturno (@saturnoproduce, @latabernadesaturno)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/santiago-moraes-patuco-lopez-taberna-de-saturno.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "La Taberna de Saturno",
+    "address": "Chacho Peñaloza y Pringles, Yerba Buena",
+    "city": "Yerba Buena",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Taberna+de+Saturno%2C+Chacho+Pe%C3%B1aloza+y+Pringles%2C+Yerba+Buena%2C+Tucum%C3%A1n%2C+Argentina",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-10",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-10T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-10",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "Santiago Moraes y Patuco López ofrecerán un encuentro íntimo de folk y blues rioplatense junto a la banda invitada Blusvalía. La cita será el jueves 10 de diciembre a las 21 horas en La Taberna de Saturno, ubicada en Chacho Peñaloza y Pringles, Yerba Buena. Las entradas anticipadas se consiguen únicamente a través de la plataforma Alpogo.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "f1bedfaea3faafd198490cd731d361e48f9c1e3a8940498516d6d4824faf9540"
+  },
+  {
+    "id": "48032",
+    "source": "MEC",
+    "title": "11 de Diciembre | El Taller Ezequiel Linares inaugura su muestra de dibujos, pinturas y esculturas en el Virla",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-el-taller-ezequiel-linares-inaugura-su-muestra-de-dibujos-pinturas-y-esculturas-en-el-virla/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "19:30",
+    "time_end": "",
+    "start_datetime": "2026-12-11T19:30:00-03:00",
+    "end_datetime": "",
+    "description": "Las artes visuales tienen su espacio en la cartelera del fin de semana. La muestra de estudiantes del Taller Ezequiel Linares (4° año) de la Facultad de Artes de la UNT se inaugura el viernes 11 de diciembre a las 19.30 en el Subsuelo del Centro Cultural Virla (25 de Mayo 265). Dibujos, pinturas y esculturas La exposición reúne obras de dibujo, pintura y escultura producidas por los estudiantes del taller, una buena oportunidad para conocer el trabajo de los nuevos artistas tucumanos que se forman en la Facultad de Artes. Hasta el 16 de diciembre Luego de la inauguración, la muestra seguirá abierta al público hasta el 16 de diciembre . La entrada es libre y gratuita . Si te gusta recorrer muestras o querés acompañar a los artistas emergentes, el viernes a la tarde tenés un plan ideal antes de seguir con la agenda nocturna del centro.\n\nQué: Inauguración de la muestra del Taller Ezequiel Linares (4° año, Facultad de Artes UNT) Cuándo: viernes 11 de diciembre, 19.30 h (muestra abierta del 11 al 16 de diciembre) Dónde: Subsuelo del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán Entrada: libre y gratuita Fuente: Instagram del Centro Cultural Virla (@centroculturalvirla)",
+    "highlighted_metadata": {
+      "qué": "Inauguración de la muestra del Taller Ezequiel Linares (4° año, Facultad de Artes UNT) Cuándo: viernes 11 de diciembre, 19.30 h (muestra abierta del 11 al 16 de diciembre) Dónde: Subsuelo del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán Entrada: libre y gratuita Fuente: Instagram del Centro Cultural Virla (@centroculturalvirla)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/virla-taller-linares.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Centro Cultural Virla",
+    "address": "25 de Mayo 265 - San Miguel De Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "19:30",
+        "time_end": "",
+        "start_datetime": "2026-12-11T19:30:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "19:30",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El Centro Cultural Virla inaugura la muestra de dibujos, pinturas y esculturas de los estudiantes de cuarto año del Taller Ezequiel Linares de la Facultad de Artes de la UNT. La cita es el viernes 11 de diciembre a las 19:30 en el subsuelo del espacio ubicado en 25 de Mayo 265, San Miguel de Tucumán. La exposición se podrá visitar con entrada libre y gratuita hasta el 16 de diciembre.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "7f232bb5e3a883b59fa36f4b18fa5741983325b477a532fefe0c9aa0a792b3bc"
+  },
+  {
+    "id": "48033",
+    "source": "MEC",
+    "title": "11 de Diciembre | Plató Producciones estrena la comedia musical «La bella y la bestia (Una rosa encantada)» en el Virla",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-plato-producciones-estrena-la-comedia-musical-la-bella-y-la-bestia-una-rosa-encantada-en-el-virla/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2026-12-11T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "Un clásico de los cuentos de hadas llega convertido en comedia musical. Plató Producciones estrena «La bella y la bestia (Una rosa encantada)» el viernes 11 de diciembre a las 20 en el Auditorio del Centro Cultural Virla (25 de Mayo 265). Un estreno para toda la familia Basada en el clásico cuento, la obra propone una versión musical de la historia de Bella y la Bestia, con canciones, actuación y toda la magia de la rosa encantada, ideal para disfrutar con chicos y grandes. Entradas y reservas La entrada general cuesta $16.000 . Se pueden comprar online desde el enlace del perfil del Centro Cultural Virla, y para consultas y reservas está disponible el 381 467-4536. Si buscás un plan familiar para arrancar el fin de semana, este estreno es una gran opción: reservá tus entradas y viví la magia en el Virla.\n\nQué: Estreno de «La bella y la bestia (Una rosa encantada)», comedia musical de Plató Producciones Cuándo: viernes 11 de diciembre, 20 h Dónde: Auditorio del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán Entrada: $16.000 · consultas y reservas al 381 467-4536 Fuente: Instagram del Centro Cultural Virla (@centroculturalvirla)",
+    "highlighted_metadata": {
+      "qué": "Estreno de «La bella y la bestia (Una rosa encantada)», comedia musical de Plató Producciones Cuándo: viernes 11 de diciembre, 20 h Dónde: Auditorio del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán Entrada: $16.000 · consultas y reservas al 381 467-4536 Fuente: Instagram del Centro Cultural Virla (@centroculturalvirla)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/virla-bella-bestia.jpg",
+    "price": 16000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Centro Cultural Virla",
+    "address": "25 de Mayo 265 - San Miguel De Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Teatro"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "20:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "Plató Producciones estrena la comedia musical familiar La bella y la bestia (Una rosa encantada). La función será el viernes 11 de diciembre a las 20 h en el Auditorio del Centro Cultural Virla, ubicado en 25 de Mayo 265, San Miguel de Tucumán. La entrada general cuesta $16.000 y se pueden realizar consultas y reservas al 381 467-4536.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "6d0ba17b55b1b2baa08bc49721e8d14b88105e557a05e0e5ded966dc3ee00291"
+  },
+  {
+    "id": "48023",
+    "source": "MEC",
+    "title": "11 de Diciembre | El Coro de Niños y Jóvenes cierra el año con «Postales hechas canción» en el Teatro Orestes Caviglia",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-el-coro-de-ninos-y-jovenes-cierra-el-ano-con-postales-hechas-cancion-en-el-teatro-orestes-caviglia/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-11T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "Un viaje musical alrededor del mundo, cantado por las voces más jóvenes de la provincia. El Coro de Niños y Jóvenes del Ente Cultural de Tucumán presenta «Postales hechas canción» , su concierto de fin de año, el viernes 11 de diciembre a las 21 en el Teatro Orestes Caviglia (San Martín 251). Cada canción, una postal Bajo la dirección de la maestra Andrea Cardozo , la agrupación propone un recorrido por distintos países, culturas y tradiciones, donde cada obra funciona como una postal que evoca paisajes e historias de diferentes pueblos. Habrá ritmos latinoamericanos de Colombia, Brasil y Cuba, y melodías tradicionales de España, Italia y Estados Unidos. El cancionero argentino tendrá un lugar destacado con clásicos como Como la cigarra , Inconsciente colectivo , Mañanas campestres y A Monteros , entre otros. Un tramo dedicado a la Navidad En la previa de las fiestas, el espectáculo incluirá un segmento navideño con Zamba de Navidad , Mi burrito sabanero y Noche de paz . El coro estará acompañado por Luis Gómez Salas en piano y contará con la participación especial de Jorge Romano en percusión. Entradas La entrada general cuesta $10.000 , con promoción 2×1 , y se consigue en la boletería del teatro o a través de la plataforma de venta online del Ente Cultural (culturadetucuman.entradanet.com). Si tenés chicos en casa o simplemente querés emocionarte con un coro que crece año tras año, el viernes tenés un plan ideal: aprovechá el 2×1 y sumate a esta despedida del año.\n\nQué: «Postales hechas canción», concierto de fin de año del Coro de Niños y Jóvenes Cuándo: viernes 11 de diciembre, 21 h Dónde: Teatro Orestes Caviglia, San Martín 251, San Miguel de Tucumán Dirección: Mtra. Andrea Cardozo Entrada: $10.000 con promoción 2×1 (boletería y venta online) Fuente: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "«Postales hechas canción», concierto de fin de año del Coro de Niños y Jóvenes Cuándo: viernes 11 de diciembre, 21 h Dónde: Teatro Orestes Caviglia, San Martín 251, San Miguel de Tucumán Dirección: Mtra. Andrea Cardozo Entrada: $10.000 con promoción 2×1 (boletería y venta online) Fuente: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/postales-hechas-cancion-coro-ninos.jpeg",
+    "price": 10000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Teatro Orestes Caviglia",
+    "address": "San Martín 251 - San Miguel De Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Orestes+Caviglia%2C+San+Mart%C3%ADn+251+-+San+Miguel+De+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El Coro de Niños y Jóvenes del Ente Cultural de Tucumán presenta su concierto de fin de año titulado «Postales hechas canción», bajo la dirección de Andrea Cardozo. La cita es el viernes 11 de diciembre a las 21 en el Teatro Orestes Caviglia, ubicado en San Martín 251, San Miguel de Tucumán.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "5f44b9a15b443d8fab709f2975007a8d1baebc8784b43121770c5f2ee71b3048"
+  },
+  {
+    "id": "48030",
+    "source": "MEC",
+    "title": "11 de Diciembre | Eruca Sativa vuelve a Tucumán con show en el Teatro Puerto Libertad",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-eruca-sativa-vuelve-a-tucuman-con-show-en-el-teatro-puerto-libertad/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-11T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "El rock tiene cita de lujo este fin de semana. Eruca Sativa , el power trío cordobés liderado por Lula Bertoldi, se presenta el viernes 11 de diciembre a las 21 en el Teatro Puerto Libertad (Las Piedras 1850). Bandas invitadas La noche tendrá como teloneros a dos bandas de la escena local: Gallo Negro y Niño Fuego , que abrirán el camino para el regreso del trío a los escenarios tucumanos. Entradas Las entradas se consiguen a través de la ticketera Paseshow y en forma física en La Rockería (Buenos Aires 39, Galería Baires, local 6). Durante el miércoles 9 de diciembre la disquería ofreció una promoción 2×1 en entradas físicas, a $50.000 el par; para el resto de los valores y la disponibilidad conviene consultar en los puntos de venta. Si sos de los que no se pierden un buen show de rock, marcá el viernes en el calendario y preparate para saltar con uno de los grupos más potentes del país.\n\nQué: Eruca Sativa en vivo Invitados: Gallo Negro y Niño Fuego Cuándo: viernes 11 de diciembre, 21 h Dónde: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: Paseshow y La Rockería (Buenos Aires 39, local 6) Fuentes: Instagram de La Rockería (@larockeriatucuman) y de Rasuk Producciones",
+    "highlighted_metadata": {
+      "qué": "Eruca Sativa en vivo Invitados: Gallo Negro y Niño Fuego Cuándo: viernes 11 de diciembre, 21 h Dónde: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: Paseshow y La Rockería (Buenos Aires 39, local 6) Fuentes: Instagram de La Rockería (@larockeriatucuman) y de Rasuk Producciones"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/eruca-sativa-puerto-libertad.jpg",
+    "price": 50000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Teatro Puerto Libertad",
+    "address": "Las Piedras 1850, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Puerto+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El power trío Eruca Sativa regresa a Tucumán para brindar un show de rock junto a las bandas invitadas Gallo Negro y Niño Fuego. El concierto será el viernes 11 de diciembre a las 21 horas en el Teatro Puerto Libertad, ubicado en Las Piedras 1850. Las entradas se pueden adquirir a través de Paseshow y en La Rockería, situada en Buenos Aires 39.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "ad43e98f662d7510d481ebf27eaaae87e5e50f937a96cffd4ea8b67e187ce009"
+  },
+  {
+    "id": "48038",
+    "source": "MEC",
+    "title": "11 de Diciembre | La Academia de Folklore El Palenque celebra su «Festival Fin de Clases» en Yerba Buena",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-la-academia-de-folklore-el-palenque-celebra-su-festival-fin-de-clases-en-yerba-buena/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-11T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "El fin de semana arranca a puro folklore en Yerba Buena. La Academia de Folklore El Palenque celebra su «Festival Fin de Clases» el viernes 11 de diciembre a las 21 en la Casa de la Cultura de Yerba Buena (Higueritas 1850). Danzas y tradiciones sobre el escenario La academia subirá al escenario para compartir las danzas y tradiciones que trabajó durante todo el año, en el marco de las Muestras Anuales de Talleres de Cultura del municipio. Entrada sin costo El festival es gratuito y está pensado para disfrutar en familia. Si te gusta el folklore, esta es una gran manera de empezar el finde: acercate a la Casa de la Cultura y acompañá a los bailarines de El Palenque.\n\nQué: «Festival Fin de Clases» de la Academia de Folklore El Palenque Cuándo: viernes 11 de diciembre, 21 h Dónde: Casa de la Cultura de Yerba Buena (Higueritas 1850) Entrada: sin costo Fuente: Instagram de Cultura Yerba Buena (@ybcultura)",
+    "highlighted_metadata": {
+      "qué": "«Festival Fin de Clases» de la Academia de Folklore El Palenque Cuándo: viernes 11 de diciembre, 21 h Dónde: Casa de la Cultura de Yerba Buena (Higueritas 1850) Entrada: sin costo Fuente: Instagram de Cultura Yerba Buena (@ybcultura)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/yb-el-palenque.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Casa de la Cultura de Yerba Buena",
+    "address": "Las Higueritas 1850, Yerba Buena",
+    "city": "Yerba Buena",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+de+la+Cultura+de+Yerba+Buena%2C+Las+Higueritas+1850%2C+Yerba+Buena%2C+Tucum%C3%A1n%2C+Argentina",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "La Academia de Folklore El Palenque presenta su Festival Fin de Clases con danzas y tradiciones. La cita es el viernes 11 de diciembre a las 21 en la Casa de la Cultura de Yerba Buena, ubicada en Las Higueritas 1850. La entrada es sin costo.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "6bdeb2fe589397fd4697773b1c64239f852b88a11d8751222d91a1e3d5e30d6a"
+  },
+  {
+    "id": "48059",
+    "source": "MEC",
+    "title": "11 de Diciembre | Mugre toca por primera vez en Tucumán con su gira 2026 en La Taberna de Saturno",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-mugre-toca-por-primera-vez-en-tucuman-con-su-gira-2026-en-la-taberna-de-saturno/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-11T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "Se viene una noche de pogo en Yerba Buena. El trío Mugre llega por primera vez a Tucumán con su Gira Mugre 2026 y se presenta el viernes 11 de diciembre a las 21 en La Taberna de Saturno . Un debut muy esperado en el norte La banda viene anunciando hace semanas su desembarco en el norte argentino, y la expectativa del público tucumano se nota. Será su primera visita a la provincia, en un show pensado para saltar y cantar de principio a fin. Una gira con sello propio La fecha forma parte de la Gira Mugre 2026 , que en su paso por Tucumán cuenta con el respaldo de Rasuk , Otro Planeta y Futurock , según el afiche oficial del show. Dónde conseguir las entradas Los tickets están disponibles a través de Paseshow y también en La Rockería (Buenos Aires 39, Galería Baires, local 6, San Miguel de Tucumán). Si te gusta la música en vivo con energía de sobra, este viernes tenés una cita en La Taberna. ¡Conseguí tu entrada y sumate a este primer encuentro de Mugre con Tucumán!\n\nQué: Mugre en vivo, Gira Mugre 2026, primera vez en Tucumán Cuándo: viernes 11 de diciembre, 21 h Dónde: La Taberna de Saturno, Yerba Buena Entradas: por Paseshow y en La Rockería (Buenos Aires 39, Galería Baires, local 6) Presentan: Rasuk, Otro Planeta y Futurock Fuentes: Instagram de Mugre (@bochademugre), La Taberna de Saturno (@latabernadesaturno) y Rasuk Producciones (@rasuk.producciones)",
+    "highlighted_metadata": {
+      "qué": "Mugre en vivo, Gira Mugre 2026, primera vez en Tucumán Cuándo: viernes 11 de diciembre, 21 h Dónde: La Taberna de Saturno, Yerba Buena Entradas: por Paseshow y en La Rockería (Buenos Aires 39, Galería Baires, local 6) Presentan: Rasuk, Otro Planeta y Futurock Fuentes: Instagram de Mugre (@bochademugre), La Taberna de Saturno (@latabernadesaturno) y Rasuk Producciones (@rasuk.producciones)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/bocha-de-mugre-taberna-de-saturno.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "La Taberna de Saturno",
+    "address": "Chacho Peñaloza y Pringles, Yerba Buena",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Taberna+de+Saturno%2C+Chacho+Pe%C3%B1aloza+y+Pringles%2C+Yerba+Buena%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El trío Mugre llega por primera vez a Tucumán con su Gira Mugre 2026 para brindar un show de rock en vivo. La cita es el viernes 11 de diciembre a las 21 horas en La Taberna de Saturno, ubicada en Chacho Peñaloza y Pringles, Yerba Buena. Las entradas se pueden conseguir a través de Paseshow y en La Rockería, situada en Buenos Aires 39, San Miguel de Tucumán.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "f889aae342b7a8166bb798bea9656311c5970fec9450f3a9e784ad735e6517a9"
+  },
+  {
+    "id": "48042",
+    "source": "MEC",
+    "title": "11 de Diciembre | Nina Suárez encabeza el Fogonazo 2, el festival que vuelve a La Gesta Cultural",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-nina-suarez-encabeza-el-fogonazo-2-el-festival-que-vuelve-a-la-gesta-cultural/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-11T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "Vuelve el festival que marcó un antes y un después en la escena local. El Fogonazo 2 se realizará el viernes 11 de diciembre a las 21 en La Gesta Cultural (Av. Alem 747), con la presencia estelar de Nina Suárez , que regresa a Tucumán. La grilla Junto a Nina Suárez estarán Ril Fella & Masta Clark , Trompo y sus Destajadores y Distorsionados , además de El Rey & Las Intersindicales y Lola Bloom , dos proyectos que llegan desde Salta. Una noche para encontrarse con la música en vivo y celebrar la escena que nos une. Entradas Las entradas se venden por Passline (enlace en el perfil de La Gesta Cultural) y en La Rockería (Buenos Aires 39, local 6). La primera tanda de early birds salió a $25.000; para los valores vigentes conviene consultar en los puntos de venta. Si te gusta la música en vivo y la escena independiente, el viernes tenés que estar: sacá tu entrada y sumate al evento del año en La Gesta.\n\nQué: Festival Fogonazo 2 Artistas: Nina Suárez, Ril Fella & Masta Clark, Trompo y sus Destajadores, El Rey & Las Intersindicales, Lola Bloom y Distorsionados Cuándo: viernes 11 de diciembre, 21 h Dónde: La Gesta Cultural, Av. Alem 747, San Miguel de Tucumán Entradas: Passline y La Rockería Fuente: Instagram de La Gesta Cultural (@lagestacultural)",
+    "highlighted_metadata": {
+      "qué": "Festival Fogonazo 2 Artistas: Nina Suárez, Ril Fella & Masta Clark, Trompo y sus Destajadores, El Rey & Las Intersindicales, Lola Bloom y Distorsionados Cuándo: viernes 11 de diciembre, 21 h Dónde: La Gesta Cultural, Av. Alem 747, San Miguel de Tucumán Entradas: Passline y La Rockería Fuente: Instagram de La Gesta Cultural (@lagestacultural)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/fogonazo-2-la-gesta.jpg",
+    "price": 25000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "La Gesta Cultural",
+    "address": "Av. Alem 747, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Gesta+Cultural%2C+Av.+Alem+747%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El viernes 11 de diciembre a las 21 h se realizará el festival Fogonazo 2 en La Gesta Cultural, ubicada en Av. Alem 747, San Miguel de Tucumán. El evento contará con la actuación estelar de Nina Suárez, junto a Ril Fella & Masta Clark, Trompo y sus Destajadores, Distorsionados, El Rey & Las Intersindicales y Lola Bloom. Las entradas se pueden adquirir en Passline y en La Rockería (Buenos Aires 39, local 6).",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "caa06b8d79af69e9c282bf372e6b81a692957251f76c343735e01bfd6a6f0cff"
+  },
+  {
+    "id": "48025",
+    "source": "MEC",
+    "title": "11 de Diciembre | Pedro Aznar y Teresa Parodi encabezan el Megaconcierto de Navidad de la UNT en el Palacio de los Deportes",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-pedro-aznar-y-teresa-parodi-encabezan-el-megaconcierto-de-navidad-de-la-unt-en-el-palacio-de-los-deportes/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-11T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "La Universidad Nacional de Tucumán vuelve a regalarle a la ciudad su gran cita musical de fin de año. El Megaconcierto de Navidad de la UNT se realizará el viernes 11 de diciembre a las 21 en el Palacio de los Deportes (Av. Coronel Suárez 200) y tendrá como protagonistas a Pedro Aznar y Teresa Parodi , junto a la Orquesta Sinfónica de la UNT dirigida por el maestro Roberto Buffo . Más de 70 artistas en escena El tradicional evento, organizado por la Secretaría de Extensión Universitaria, reunirá a más de 70 artistas sobre el escenario en un encuentro entre los organismos artísticos estables de la UNT, referentes de la música popular argentina y el público tucumano. La propuesta cuenta con el acompañamiento de la Municipalidad de San Miguel de Tucumán y del Banco Galicia. Dos voces enormes de la música argentina Pedro Aznar y Teresa Parodi, dos nombres imprescindibles de la canción popular, compartirán la noche con la Sinfónica universitaria en una velada pensada para despedir el año con música de primer nivel. Entrada libre y solidaria La entrada es libre y gratuita , con carácter solidario: se solicita llevar un alimento no perecedero que será donado a Cáritas Tucumán. Es, sin dudas, uno de los planes imperdibles del fin de semana: llegá temprano, llevá tu alimento y preparate para una noche inolvidable.\n\nQué: Megaconcierto de Navidad 2026 de la UNT Artistas: Pedro Aznar, Teresa Parodi y la Orquesta Sinfónica de la UNT (dir. Roberto Buffo) Cuándo: viernes 11 de diciembre, 21 h Dónde: Palacio de los Deportes, Av. Coronel Suárez 200, San Miguel de Tucumán Entrada: libre y gratuita, con un alimento no perecedero para Cáritas Tucumán Fuentes: Instagram del Teatro Alberdi (@teatroalberdi_oficial) y Agenda El Tucumano",
+    "highlighted_metadata": {
+      "qué": "Megaconcierto de Navidad 2026 de la UNT Artistas: Pedro Aznar, Teresa Parodi y la Orquesta Sinfónica de la UNT (dir. Roberto Buffo) Cuándo: viernes 11 de diciembre, 21 h Dónde: Palacio de los Deportes, Av. Coronel Suárez 200, San Miguel de Tucumán Entrada: libre y gratuita, con un alimento no perecedero para Cáritas Tucumán Fuentes: Instagram del Teatro Alberdi (@teatroalberdi_oficial) y Agenda El Tucumano"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/megaconcierto-navidad-unt.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Palacio de los Deportes",
+    "address": "Parque 9 de Julio",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Palacio+de+los+Deportes%2C+Parque+9+de+Julio%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El Megaconcierto de Navidad de la UNT se realizará el viernes 11 de diciembre a las 21 h en el Palacio de los Deportes, ubicado en Av. Coronel Suárez 200. El evento contará con la participación de Pedro Aznar, Teresa Parodi y la Orquesta Sinfónica de la UNT. La entrada es libre y gratuita, solicitándose la colaboración de un alimento no perecedero para Cáritas Tucumán.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "a348bcdc2e28409220c6c7f423bbd9bc860549dc3bcc76ac75e6f14c28f5b6de"
+  },
+  {
+    "id": "48027",
+    "source": "MEC",
+    "title": "11 de Diciembre | Tafí Viejo celebra el Día Nacional del Tango con una noche gratuita en el Pasaje Gardel",
+    "url": "https://agendatucuman.com.ar/eventos/11-de-diciembre-tafi-viejo-celebra-el-dia-nacional-del-tango-con-una-noche-gratuita-en-el-pasaje-gardel/",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-11T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "El tango tiene su noche en Tafí Viejo. El viernes 11 de diciembre a las 21 , el Pasaje Gardel y la avenida Alem serán el escenario de la celebración del Día Nacional del Tango , una propuesta de la Secretaría de Gestión Cultural de la Municipalidad de Tafí Viejo con entrada libre y gratuita . Homenaje a Gardel y a De Caro La fecha recuerda el nacimiento de Carlos Gardel , máximo exponente del tango canción, y del violinista, compositor y director Julio de Caro , dos figuras fundamentales del género. Quiénes se presentan La noche contará con las presentaciones de Mariela Acotto, Yenny Alonso, Carlos Podazza y Matías Sosa , junto al Taller de Tango de la Casa de la Cultura , coordinado por los profesores Laura Vergara y Raúl Condorín. Un plan ideal para salir a la calle, escuchar buenas voces y, por qué no, animarse a bailar unos pasos bajo las estrellas taficeñas. ¡No te lo pierdas!\n\nQué: Celebración del Día Nacional del Tango Cuándo: viernes 11 de diciembre, 21 h Dónde: Pasaje Gardel y Av. Alem, Tafí Viejo Artistas: Mariela Acotto, Yenny Alonso, Carlos Podazza, Matías Sosa y el Taller de Tango de la Casa de la Cultura Entrada: libre y gratuita Fuente: Instagram de la Secretaría de Gestión Cultural de Tafí Viejo (@culturas_tafiviejo)",
+    "highlighted_metadata": {
+      "qué": "Celebración del Día Nacional del Tango Cuándo: viernes 11 de diciembre, 21 h Dónde: Pasaje Gardel y Av. Alem, Tafí Viejo Artistas: Mariela Acotto, Yenny Alonso, Carlos Podazza, Matías Sosa y el Taller de Tango de la Casa de la Cultura Entrada: libre y gratuita Fuente: Instagram de la Secretaría de Gestión Cultural de Tafí Viejo (@culturas_tafiviejo)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/tv-dia-del-tango.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Pasaje Gardel (Tafí Viejo)",
+    "address": "Pasaje Gardel y Av. Alem, Tafí Viejo, Tucumán",
+    "city": "Tafí Viejo",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pasaje+Gardel+%28Taf%C3%AD+Viejo%29%2C+Pasaje+Gardel+y+Av.+Alem%2C+Taf%C3%AD+Viejo%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-11",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-11T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-11",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "Tafí Viejo celebra el Día Nacional del Tango con una noche de música y baile al aire libre. El evento se realizará el viernes 11 de diciembre a las 21 h en el Pasaje Gardel y avenida Alem, con entrada libre y gratuita. Actuarán Mariela Acotto, Yenny Alonso, Carlos Podazza, Matías Sosa y el Taller de Tango de la Casa de la Cultura.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "f05a979785bc77b9b239a4ba538507655a37cd491a096b6a1ace39d03a3eff4c"
+  },
+  {
+    "id": "48028",
+    "source": "MEC",
+    "title": "12 de Diciembre | «El Ayni de los Músicos» reúne a artistas de Amaicha y Tafí Viejo en la Casa de la Cultura taficeña",
+    "url": "https://agendatucuman.com.ar/eventos/12-de-diciembre-el-ayni-de-los-musicos-reune-a-artistas-de-amaicha-y-tafi-viejo-en-la-casa-de-la-cultura-taficena/",
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-12",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2026-12-12T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "Música, colaboración y reciprocidad: esa es la idea que guía «El Ayni de los Músicos» , un encuentro que llega el sábado 12 de diciembre a las 20 a la Casa de la Cultura Catalina Albarracín de Suárez , en Tafí Viejo. Una propuesta que nace en Amaicha del Valle El encuentro es presentado por el Proyecto Parque Cultural para el Arte y los Oficios de Amaicha del Valle . Ayni es la palabra andina que nombra la ayuda mutua, y la noche celebra justamente eso: compartir canciones, sonidos y saberes entre artistas. Una grilla con muchas voces Participarán Waky Turay y Andrea Mamonde (Círculo de Canto con Caja), Los Musiqueros de Tafí, Dúo Tafinando, Tarcos, Viento Zonda, Manolo Salguero, Dúo Ortiz, Dardo Solórzano, Martín Giménez, Nancy Pedro, Dana Quiroga, Sofi Gutiérrez, Chichi y Dante Vildoza y Santa Tango . Además, habrá sorteos de productos regionales. Entradas La entrada cuesta $10.000 . Las anticipadas se reservan al 381 543-2375. La actividad cuenta con el acompañamiento de la Red Mundial de Ciudades del Aprendizaje de la UNESCO y de la Secretaría de Gestión Cultural de la Municipalidad de Tafí Viejo. Si te gusta la música de raíz y los encuentros donde se comparte de verdad, el sábado tenés una cita en Tafí Viejo.\n\nQué: «El Ayni de los Músicos», reciprocidad artística colectiva Cuándo: sábado 12 de diciembre, 20 h Dónde: Casa de la Cultura Catalina Albarracín de Suárez, Tafí Viejo Entrada: $10.000 · anticipadas al 381 543-2375 Extra: sorteos de productos regionales Fuente: Instagram de la Secretaría de Gestión Cultural de Tafí Viejo (@culturas_tafiviejo)",
+    "highlighted_metadata": {
+      "qué": "«El Ayni de los Músicos», reciprocidad artística colectiva Cuándo: sábado 12 de diciembre, 20 h Dónde: Casa de la Cultura Catalina Albarracín de Suárez, Tafí Viejo Entrada: $10.000 · anticipadas al 381 543-2375 Extra: sorteos de productos regionales Fuente: Instagram de la Secretaría de Gestión Cultural de Tafí Viejo (@culturas_tafiviejo)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/tv-ayni-musicos.jpg",
+    "price": 10000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Casa de la Cultura Catalina Albarracín de Suárez",
+    "address": "Avenida Alem 753, Tafí Viejo, Tucumán",
+    "city": "Tafí Viejo",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+de+la+Cultura+Catalina+Albarrac%C3%ADn+de+Su%C3%A1rez%2C+Avenida+Alem+753%2C+Taf%C3%AD+Viejo%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-12",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-12T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-12",
+      "card_time": "20:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El sábado 12 de diciembre a las 20 h se realizará «El Ayni de los Músicos» en la Casa de la Cultura Catalina Albarracín de Suárez, ubicada en Avenida Alem 753, Tafí Viejo. Este encuentro de música de raíz reunirá a diversos artistas locales para celebrar la ayuda mutua e incluirá sorteos de productos regionales. Las entradas tienen un valor de $10.000 y las anticipadas se pueden reservar al 381 543-2375.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "3017acb7c94f6aee2b1bb55af0f579bf8d67a1df4f08f397e3a7fd8ac310834e"
+  },
+  {
+    "id": "48043",
+    "source": "MEC",
+    "title": "12 de Diciembre | «La última parada», una creación colectiva dirigida por Ignacio Hael, sube a escena en El Atelier",
+    "url": "https://agendatucuman.com.ar/eventos/12-de-diciembre-la-ultima-parada-una-creacion-colectiva-dirigida-por-ignacio-hael-sube-a-escena-en-el-atelier/",
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-12",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2026-12-12T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "Siete personajes, un lugar incierto y una sola certeza: todavía no pueden seguir. Así se presenta «La última parada» , la muestra de teatro de creación colectiva que El Atelier Espacio Cultural presenta el sábado 12 de diciembre a las 20 en su sala de Av. Mate de Luna 2930. De qué se trata Los personajes se encuentran en un mismo espacio sin saber muy bien dónde están, cuánto tiempo llevan allí ni qué es exactamente lo que esperan. Una propuesta que invita a preguntarse por la espera, el tránsito y aquello que nos detiene. Elenco y dirección Actúan Rodrigo Sosa, Lucía Ciaravino, Claudia Freijo, Flor Sánchez, Panchi Vargas, Maxi Donzelli y Ángeles Lizondo , con dirección de Ignacio Hael . Entradas La entrada cuesta $10.000 y se puede abonar por transferencia al alias entrada.obra.ars . Informes al 381 414-9205. El Atelier cuenta con estacionamiento propio. Si te gusta el teatro independiente y las propuestas que dejan pensando, el sábado tenés una parada obligada en El Atelier.\n\nQué: «La última parada», muestra de teatro de creación colectiva Cuándo: sábado 12 de diciembre, 20 h Dónde: El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán Entrada: $10.000 · alias entrada.obra.ars · informes 381 414-9205 Fuente: Instagram de El Atelier Espacio Cultural (@elatelierespaciocultural)",
+    "highlighted_metadata": {
+      "qué": "«La última parada», muestra de teatro de creación colectiva Cuándo: sábado 12 de diciembre, 20 h Dónde: El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán Entrada: $10.000 · alias entrada.obra.ars · informes 381 414-9205 Fuente: Instagram de El Atelier Espacio Cultural (@elatelierespaciocultural)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/la-ultima-parada-atelier.jpg",
+    "price": 10000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "El Atelier Espacio Cultural",
+    "address": "Av. Mate de Luna 2930, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Teatro"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=El+Atelier+Espacio+Cultural%2C+Av.+Mate+de+Luna+2930%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-12",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-12T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-12",
+      "card_time": "20:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El sábado 12 de diciembre a las 20 se presenta en El Atelier Espacio Cultural, ubicado en Av. Mate de Luna 2930, la muestra de teatro de creación colectiva «La última parada», dirigida por Ignacio Hael. La obra reúne a siete personajes en un lugar incierto para reflexionar sobre la espera y el tránsito. Las entradas cuestan $10.000, se abonan por transferencia al alias entrada.obra.ars y hay informes al 381 414-9205.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "bb198b5669c312be3e8dc5966a4f8f39f337f4917c600a787acf88316981b6e9"
+  },
+  {
+    "id": "48040",
+    "source": "MEC",
+    "title": "12 de Diciembre | MuSiCaLeS presenta «El sueño de Ceci la guitarra» en el Teatro Puerto Libertad",
+    "url": "https://agendatucuman.com.ar/eventos/12-de-diciembre-musicales-presenta-el-sueno-de-ceci-la-guitarra-en-el-teatro-puerto-libertad/",
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-12",
+    "time_start": "20:30",
+    "time_end": "",
+    "start_datetime": "2026-12-12T20:30:00-03:00",
+    "end_datetime": "",
+    "description": "¿Y si los instrumentos musicales tuvieran vida propia? Esa es la premisa de «El sueño de Ceci la guitarra» , el espectáculo de la agrupación MuSiCaLeS que llega el sábado 12 de diciembre a las 20.30 al Teatro Puerto Libertad (Las Piedras 1850). Música en vivo, títeres y humor La propuesta artística y educativa está protagonizada por personajes muy especiales: los propios instrumentos de la banda. Combina música en vivo, títeres, humor, imaginación y mucha interacción con el público, en una invitación a disfrutar, aprender y emocionarse con la magia de la música. Una banda de músicos docentes MuSiCaLeS está formada por músicos que comparten la vocación de enseñar: Alicia Córdoba (teclados), Ana Courtade (voz), Fernando Villagra (guitarra), Juan Maldonado (bajo) y Bernardo Filippini (batería). El proyecto nació este año, inspirado en las experiencias del aula, donde el juego y la creatividad son el motor para acercar la música a escuelas y colegios. Entradas Las anticipadas con descuento cuestan $15.000 y se consiguen al 381 633-6722 o a través del perfil de la banda. Un plan ideal para ir con chicos: llevalos a descubrir la música de una forma distinta y divertida.\n\nQué: «El sueño de Ceci la guitarra», de MuSiCaLeS Cuándo: sábado 12 de diciembre, 20.30 h Dónde: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: anticipadas con descuento $15.000 · 381 633-6722 Fuente: Instagram del Teatro Puerto Libertad (@teatropuertolibertad)",
+    "highlighted_metadata": {
+      "qué": "«El sueño de Ceci la guitarra», de MuSiCaLeS Cuándo: sábado 12 de diciembre, 20.30 h Dónde: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: anticipadas con descuento $15.000 · 381 633-6722 Fuente: Instagram del Teatro Puerto Libertad (@teatropuertolibertad)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/ceci-la-guitarra-musicales.jpg",
+    "price": 15000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Teatro Puerto Libertad",
+    "address": "Las Piedras 1850, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Teatro"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Puerto+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-12",
+        "time_start": "20:30",
+        "time_end": "",
+        "start_datetime": "2026-12-12T20:30:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-12",
+      "card_time": "20:30",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El espectáculo infantil El sueño de Ceci la guitarra, de la agrupación MuSiCaLeS, combina música en vivo, títeres y humor para toda la familia. Se presenta el sábado 12 de diciembre a las 20:30 en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas anticipadas con descuento cuestan 15.000 pesos y se pueden adquirir al 381 633-6722.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "68d9b2670ddca8aca5125b7870550418f667f04c5b2866f567b8cb516b6425f1"
+  },
+  {
+    "id": "48034",
+    "source": "MEC",
+    "title": "12 de Diciembre | Las Subversas presentan «Canto por la Dignidad y la Soberanía» en el Centro Cultural Virla",
+    "url": "https://agendatucuman.com.ar/eventos/12-de-diciembre-las-subversas-presentan-canto-por-la-dignidad-y-la-soberania-en-el-centro-cultural-virla/",
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-12",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-12T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "Música, memoria y compromiso se cruzan en una noche especial. Las Subversas presentan «Canto por la Dignidad y la Soberanía» , un concierto colectivo que se realizará el sábado 12 de diciembre a las 21 en el Auditorio del Centro Cultural Virla (25 de Mayo 265). En el aniversario de la Declaración Universal de los Derechos Humanos El concierto se enmarca en el 78° aniversario de la Declaración Universal de los Derechos Humanos y propone una celebración colectiva por la dignidad y la soberanía. Con artistas y agrupaciones invitadas Además de Las Subversas, la noche contará con la participación de artistas y agrupaciones invitadas, en un encuentro pensado para cantar juntos y compartir la música como herramienta de memoria. Entradas Las anticipadas cuestan $15.000 y las generales $20.000 . Se pueden comprar online desde el enlace del perfil del Virla y en la boletería. Una propuesta con mucho para decir y cantar: sumate el sábado y sé parte de esta noche colectiva.\n\nQué: Las Subversas, «Canto por la Dignidad y la Soberanía» Cuándo: sábado 12 de diciembre, 21 h Dónde: Auditorio del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán Entradas: anticipadas $15.000; generales $20.000 Fuentes: Instagram del Centro Cultural Virla (@centroculturalvirla) y de Radio Universidad (@radiount)",
+    "highlighted_metadata": {
+      "qué": "Las Subversas, «Canto por la Dignidad y la Soberanía» Cuándo: sábado 12 de diciembre, 21 h Dónde: Auditorio del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán Entradas: anticipadas $15.000; generales $20.000 Fuentes: Instagram del Centro Cultural Virla (@centroculturalvirla) y de Radio Universidad (@radiount)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/virla-las-subversas.jpg",
+    "price": 15000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Centro Cultural Virla",
+    "address": "25 de Mayo 265 - San Miguel De Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-12",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-12T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-12",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "Las Subversas presentan el concierto colectivo Canto por la Dignidad y la Soberanía en el marco del aniversario de los derechos humanos. La cita es el sábado 12 de diciembre a las 21 h en el Auditorio del Centro Cultural Virla, ubicado en 25 de Mayo 265, San Miguel de Tucumán. Las entradas anticipadas cuestan 15.000 pesos y las generales 20.000 pesos, disponibles en la boletería y de forma online.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "7ac54333d99bbb4d0135fe12cd3f61d4af052de58adf91ab1b4a35c064c96937"
+  },
+  {
+    "id": "48044",
+    "source": "MEC",
+    "title": "12 de Diciembre | «Niño Bululú», de Dany Aráoz Tapia, suma una última función del año en La Veleta",
+    "url": "https://agendatucuman.com.ar/eventos/12-de-diciembre-nino-bululu-de-dany-araoz-tapia-suma-una-ultima-funcion-del-ano-en-la-veleta/",
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-12",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-12T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "Tras su preestreno, «Niño Bululú» agregó función. El espectáculo de Dany Aráoz Tapia vuelve el sábado 12 de diciembre a las 21 a La Veleta Cultural (Crisóstomo Álvarez 124), en la que será su última función del año . Un comediante muy pobre con las historias más ricas Así se presenta esta propuesta, definida por sus creadores como «un pequeño prodigio en un gran preestreno». Pocos lugares La función se realiza en una sala climatizada con capacidad reducida , por lo que conviene reservar con tiempo. La entrada cuesta $30.000 . Reservas al 381 625-9136 (Yudith); alias para el pago: Laveletacultural . Si te quedaste con ganas de verlo en el preestreno, esta es tu última oportunidad del año: reservá tu lugar y no te lo pierdas.\n\nQué: «Niño Bululú», un espectáculo de Dany Aráoz Tapia Cuándo: sábado 12 de diciembre, 21 h (última función del año) Dónde: La Veleta Cultural, Crisóstomo Álvarez 124, San Miguel de Tucumán Entrada: $30.000 · reservas al 381 625-9136 · alias Laveletacultural Fuente: Instagram de La Veleta Cultural (@la_veleta_)",
+    "highlighted_metadata": {
+      "qué": "«Niño Bululú», un espectáculo de Dany Aráoz Tapia Cuándo: sábado 12 de diciembre, 21 h (última función del año) Dónde: La Veleta Cultural, Crisóstomo Álvarez 124, San Miguel de Tucumán Entrada: $30.000 · reservas al 381 625-9136 · alias Laveletacultural Fuente: Instagram de La Veleta Cultural (@la_veleta_)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/nino-bululu-la-veleta-1.jpg",
+    "price": 30000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "La Veleta Espacio Cultural",
+    "address": "Crisóstomo Álvarez 124, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Teatro"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=La+Veleta+Espacio+Cultural%2C+Cris%C3%B3stomo+%C3%81lvarez+124%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-12",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-12T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-12",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El espectáculo «Niño Bululú», de Dany Aráoz Tapia, tendrá su última función del año el sábado 12 de diciembre a las 21 h en La Veleta Cultural, ubicada en Crisóstomo Álvarez 124, San Miguel de Tucumán. La entrada cuesta $30.000 y, debido a la capacidad reducida de la sala climatizada, se requiere reserva previa al 381 625-9136.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "998abb0ec577cde112e6ef7d549c210e25a2814e73a73fd06a54a6e83d23c05c"
+  },
+  {
+    "id": "48024",
+    "source": "MEC",
+    "title": "12 y 13 de Diciembre | «El Cascanueces» llega a sus últimas funciones en el Teatro San Martín",
+    "url": "https://agendatucuman.com.ar/eventos/12-y-13-de-diciembre-el-cascanueces-llega-a-sus-ultimas-funciones-en-el-teatro-san-martin/",
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-13",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-12T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "Se acerca el final de una de las producciones más convocantes del año. El Ballet y la Orquesta Estables de la Provincia ofrecerán las últimas dos funciones de «El Cascanueces» el sábado 12 de diciembre a las 21 y el domingo 13 de diciembre a las 20 en el Teatro San Martín (Av. Sarmiento 601). Un clásico navideño con música en vivo La puesta cuenta con dirección y coreografía del maestro Ángel Gómez , director del Ballet Estable, y la Orquesta Estable de la Provincia interpreta en vivo la música de Tchaikovski bajo la batuta del maestro Diego Guzmán Villalobos . Se suman el Coro de Niños del Ente Cultural , dirigido por Andrea Cardozo, y la Escuela Taller de Arte y Danza (ETAD) , dirigida por José Pintos. El vestuario es una producción propia del Teatro San Martín, con curaduría de Pablo Cabrera. Elencos y protagonistas La obra se presenta con dos elencos que se alternan. En el primero, Belén Serrano es Clara; Maximiliano Díaz interpreta al Cascanueces; Gastón Gutiérrez es Drosselmeyer y Franco Ríos, el Rey de los ratones. En el segundo, Sabrina Fresco es Clara, Emiliano Núñez Campero es el Cascanueces y Gonzalo Velardez, Drosselmeyer. El bailarín invitado Luiz Eduardo Franke, formado en la Escuela del Teatro Bolshoi de Brasil, participó de las primeras funciones. La historia Clara recibe un cascanueces de madera en la víspera de Navidad. A medianoche, los juguetes cobran vida, el Rey Ratón comanda su ejército y el cascanueces se transforma en príncipe para guiarla por bosques nevados hasta el Reino de los Dulces. Basado en el cuento de E. T. A. Hoffmann, el ballet de Tchaikovski, Petipa e Ivanov es desde 1892 un clásico infaltable de la temporada. Entradas La entrada general cuesta $10.000 , con promoción 2×1 , en la boletería del teatro y en culturadetucuman.entradanet.com. Las primeras funciones tuvieron gran demanda, así que conviene consultar disponibilidad con anticipación. Si todavía no lo viste, este fin de semana es tu última oportunidad de disfrutar este clásico en Tucumán: asegurá tu lugar y llevá a toda la familia.\n\nQué: «El Cascanueces», Ballet y Orquesta Estables de Tucumán Cuándo: sábado 12 de diciembre a las 21 y domingo 13 de diciembre a las 20 (últimas funciones) Dónde: Teatro San Martín, Av. Sarmiento 601, San Miguel de Tucumán Entrada: $10.000 con promoción 2×1 (boletería y venta online) Fuentes: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar) e Instagram @culturadetucuman",
+    "highlighted_metadata": {
+      "qué": "«El Cascanueces», Ballet y Orquesta Estables de Tucumán Cuándo: sábado 12 de diciembre a las 21 y domingo 13 de diciembre a las 20 (últimas funciones) Dónde: Teatro San Martín, Av. Sarmiento 601, San Miguel de Tucumán Entrada: $10.000 con promoción 2×1 (boletería y venta online) Fuentes: Ente Cultural de Tucumán (enteculturaltucuman.gob.ar) e Instagram @culturadetucuman"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/el-cascanueces-teatro-san-martin-12-13-dic.png",
+    "price": 10000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Teatro San Martín",
+    "address": "Avenida Sarmiento 601 - San Miguel De Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Teatro"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+San+Mart%C3%ADn%2C+Avenida+Sarmiento+601+-+San+Miguel+De+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-12",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-12T21:00:00-03:00",
+        "end_datetime": ""
+      },
+      {
+        "date": "2026-12-13",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-13T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_days",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-12",
+      "card_time": "21:00",
+      "date": "title_days",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El Ballet y la Orquesta Estables presentan las últimas funciones del clásico navideño «El Cascanueces». Las presentaciones serán el sábado 12 de diciembre a las 21 y el domingo 13 de diciembre a las 20 en el Teatro San Martín, ubicado en Avenida Sarmiento 601. La entrada general cuesta $10.000 con promoción 2×1 y se adquiere en la boletería o de forma online.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "5e18984172fcb56edfdac4d611673247c95a82fb6771abe8bd673bc410ac697e"
+  },
+  {
+    "id": "48045",
+    "source": "MEC",
+    "title": "12 de Diciembre | Matías de la Rosa despide el año con un show y fiesta en la Sociedad Sirio Libanesa",
+    "url": "https://agendatucuman.com.ar/eventos/12-de-diciembre-matias-de-la-rosa-despide-el-ano-con-un-show-y-fiesta-en-la-sociedad-sirio-libanesa/",
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-12",
+    "time_start": "22:00",
+    "time_end": "",
+    "start_datetime": "2026-12-12T22:00:00-03:00",
+    "end_datetime": "",
+    "description": "Para cerrar el año bailando. Matías de la Rosa presenta su show de despedida de año el sábado 12 de diciembre a las 22 en la Sociedad Sirio Libanesa de Tucumán (Maipú 575). Show, invitados y después a bailar La noche incluirá un show especial con artistas invitados y, al terminar, un DJ para bailar hasta tarde. Habrá cantina con comidas y bebidas y modalidad bar. No se suspende por lluvia El evento se realiza en un salón climatizado , así que el clima no será un problema. Además, hay promociones para grupos de 10 o más personas . Entradas Las promociones de entradas anticipadas se consultan por WhatsApp al 381 209-7598 . Si buscás un plan para despedir el año con amigos, música en vivo y baile, el sábado tenés una gran opción en pleno centro.\n\nQué: Despedida de año de Matías de la Rosa, con artistas invitados y DJ Cuándo: sábado 12 de diciembre, 22 h Dónde: Sociedad Sirio Libanesa de Tucumán, Maipú 575, San Miguel de Tucumán Extras: cantina, modo bar, salón climatizado y promo para grupos de 10 o más Anticipadas: consultas por WhatsApp al 381 209-7598 Fuente: Instagram de Matías de la Rosa (@matiasdelarosaok)",
+    "highlighted_metadata": {
+      "qué": "Despedida de año de Matías de la Rosa, con artistas invitados y DJ Cuándo: sábado 12 de diciembre, 22 h Dónde: Sociedad Sirio Libanesa de Tucumán, Maipú 575, San Miguel de Tucumán Extras: cantina, modo bar, salón climatizado y promo para grupos de 10 o más Anticipadas: consultas por WhatsApp al 381 209-7598 Fuente: Instagram de Matías de la Rosa (@matiasdelarosaok)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/matias-de-la-rosa-sirio.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Sociedad Sirio Libanesa",
+    "address": "Maipú 575, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Sociedad+Sirio+Libanesa%2C+Maip%C3%BA+575%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-12",
+        "time_start": "22:00",
+        "time_end": "",
+        "start_datetime": "2026-12-12T22:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-12",
+      "card_time": "22:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "Matías de la Rosa despide el año con un show, invitados especiales y baile con DJ el sábado 12 de diciembre a las 22 h en la Sociedad Sirio Libanesa, ubicada en Maipú 575. El evento en salón climatizado contará con cantina y promociones para grupos de diez o más personas. Las entradas anticipadas se consultan por WhatsApp al 381 209-7598.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "7ceef033eef4c73e80e00bdac8f1028cfaa1df865a67435bd165457638add37a"
+  },
+  {
+    "id": "48026",
+    "source": "MEC",
+    "title": "13 de Diciembre | Los Tekis y Canto 4 encabezan el primer Festival del Bombero en Tafí Viejo",
+    "url": "https://agendatucuman.com.ar/eventos/13-de-diciembre-los-tekis-y-canto-4-encabezan-el-primer-festival-del-bombero-en-tafi-viejo/",
+    "date_start": "2026-12-13",
+    "date_end": "2026-12-13",
+    "time_start": "13:00",
+    "time_end": "",
+    "start_datetime": "2026-12-13T13:00:00-03:00",
+    "end_datetime": "",
+    "description": "Tafí Viejo se prepara para una jornada a puro folclore y con un fin solidario. El domingo 13 de diciembre, desde las 13 , el Club Atlético Villa Mitre (Chacabuco 539) será sede de la primera edición del Festival del Bombero , con Los Tekis y Canto 4 como figuras principales. Una cartelera para toda la tarde Además de los dos grandes referentes del folclore nacional, subirán al escenario Promesantes, Nito Rodríguez, Azul Gallia, Cuarta Cortada, Remanso, Dúo Tafí, Dorita González y el Ballet Embrujo de Mi Tierra , en una propuesta que combina estilos y expresiones de nuestra cultura. A beneficio de los Bomberos Voluntarios Lo recaudado será destinado a colaborar con los Bomberos Voluntarios de Tafí Viejo , institución clave para la comunidad en prevención, asistencia y respuesta ante emergencias. La organización cuenta con el acompañamiento del Club Villa Mitre y de la Municipalidad de Tafí Viejo. Entradas y puntos de venta Las anticipadas cuestan $25.000 la general y $40.000 la platea . Se consiguen en el cuartel de Bomberos Voluntarios (Monteagudo 221, solo efectivo), Jack Lemon (Av. Alem 288), Club Villa Mitre (Chacabuco 539), Credimas (San Martín 160), Despensa Diaco (Sargento Cabral 100) y también por venta online desde el perfil oficial del festival. Música, familia y solidaridad en un mismo plan: sumate al debut de este festival y bancá a quienes siempre están cuando se los necesita.\n\nQué: 1° Festival del Bombero Voluntario Artistas: Los Tekis, Canto 4, Promesantes, Nito Rodríguez, Azul Gallia, Cuarta Cortada, Remanso, Dúo Tafí, Dorita González y Ballet Embrujo de Mi Tierra Cuándo: domingo 13 de diciembre, desde las 13 Dónde: Club Atlético Villa Mitre, Chacabuco 539, Tafí Viejo Entradas: general $25.000; platea $40.000 Fuentes: Municipalidad de Tafí Viejo (tafiviejo.gob.ar) e Instagram @festivaldelbombero",
+    "highlighted_metadata": {
+      "qué": "1° Festival del Bombero Voluntario Artistas: Los Tekis, Canto 4, Promesantes, Nito Rodríguez, Azul Gallia, Cuarta Cortada, Remanso, Dúo Tafí, Dorita González y Ballet Embrujo de Mi Tierra Cuándo: domingo 13 de diciembre, desde las 13 Dónde: Club Atlético Villa Mitre, Chacabuco 539, Tafí Viejo Entradas: general $25.000; platea $40.000 Fuentes: Municipalidad de Tafí Viejo (tafiviejo.gob.ar) e Instagram @festivaldelbombero"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/festival-del-bombero-tafi-viejo.jpg",
+    "price": 25000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Club Villa Mitre",
+    "address": "Alem 288",
+    "city": "Tafí Viejo",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Club+Villa+Mitre%2C+Alem+288%2C+Taf%C3%AD+Viejo%2C+Tucum%C3%A1n%2C+Argentina",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-13",
+        "time_start": "13:00",
+        "time_end": "",
+        "start_datetime": "2026-12-13T13:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-13",
+      "card_time": "13:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El domingo 13 de diciembre, desde las 13 horas, se realizará la primera edición del Festival del Bombero en el Club Atlético Villa Mitre de Tafí Viejo, con las presentaciones de Los Tekis y Canto 4 a beneficio de los bomberos voluntarios. Las entradas anticipadas cuestan $25.000 la general y $40.000 la platea.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "e3030fccfe44701d633013e3cd4e2b33ed1aaf5db66d90c8e644fce2c88817c4"
+  },
+  {
+    "id": "48039",
+    "source": "MEC",
+    "title": "13 de Diciembre | Tole Pre-teen presenta la obra «El futuro es ahora» en la Casa de la Cultura de Yerba Buena",
+    "url": "https://agendatucuman.com.ar/eventos/13-de-diciembre-tole-pre-teen-presenta-la-obra-el-futuro-es-ahora-en-la-casa-de-la-cultura-de-yerba-buena/",
+    "date_start": "2026-12-13",
+    "date_end": "2026-12-13",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2026-12-13T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "Las y los integrantes del grupo pre-teen de Tole Tole suben al escenario con «El futuro es ahora» , una obra que se presentará el domingo 13 de diciembre a las 20 en la Casa de la Cultura de Yerba Buena (Higueritas 1850). Las cosas pequeñas también cambian el mundo La obra propone una reflexión sobre cómo los gestos más pequeños pueden transformar nuestro entorno, contada por jóvenes artistas que trabajaron durante todo el año en el taller de teatro musical. Parte de las Muestras Anuales La función integra las Muestras Anuales de Talleres de Cultura de Yerba Buena. Las entradas se consiguen en la boletería, antes de la función . Un cierre de domingo ideal para ir en familia y acompañar a estos chicos en su gran noche sobre el escenario.\n\nQué: «El futuro es ahora», obra del grupo Tole Pre-teen Cuándo: domingo 13 de diciembre, 20 h Dónde: Casa de la Cultura de Yerba Buena (Higueritas 1850) Entradas: en boletería antes del evento Fuente: Instagram de Cultura Yerba Buena (@ybcultura)",
+    "highlighted_metadata": {
+      "qué": "«El futuro es ahora», obra del grupo Tole Pre-teen Cuándo: domingo 13 de diciembre, 20 h Dónde: Casa de la Cultura de Yerba Buena (Higueritas 1850) Entradas: en boletería antes del evento Fuente: Instagram de Cultura Yerba Buena (@ybcultura)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/yb-tole-preteen.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Casa de la Cultura de Yerba Buena",
+    "address": "Las Higueritas 1850, Yerba Buena",
+    "city": "Yerba Buena",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Teatro"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Casa+de+la+Cultura+de+Yerba+Buena%2C+Las+Higueritas+1850%2C+Yerba+Buena%2C+Tucum%C3%A1n%2C+Argentina",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-13",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-13T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-13",
+      "card_time": "20:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El grupo pre-teen de Tole Tole presenta la obra de teatro musical El futuro es ahora. La función será el domingo 13 de diciembre a las 20 en la Casa de la Cultura de Yerba Buena, ubicada en Las Higueritas 1850. Las entradas se pueden conseguir en la boletería antes del evento.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "809d518c83771de1932f026f2b41962b11e7241c314b7697ea57efdd2bf41d67"
+  },
+  {
+    "id": "48057",
+    "source": "MEC",
+    "title": "13 de Diciembre | «Carne», la película de Tomás Marichal Urban, llega al Espacio INCAA Tucumán",
+    "url": "https://agendatucuman.com.ar/eventos/13-de-diciembre-carne-la-pelicula-de-tomas-marichal-urban-llega-al-espacio-incaa-tucuman/",
+    "date_start": "2026-12-13",
+    "date_end": "2026-12-13",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2026-12-13T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "El Espacio INCAA Tucumán suma a su cartelera «Carne» , de Tomás Marichal Urban , una película que propone una premisa tan inquietante como original. Se podrá ver el domingo 13 y el lunes 14 de diciembre a las 20 , y el martes 15 a las 18 , en el Teatro Orestes Caviglia (San Martín 251). Una solución extrema La historia sigue a un empresario que busca salvar la industria de la carne de Uruguay quince años después de la extinción del ganado. Para lograrlo, propone una solución extrema: tras invitar a una familia sin hogar a su casa, él y su esposa ponen su plan en marcha. Un relato que promete tensión y preguntas incómodas de principio a fin. Tres funciones para elegir La película tendrá tres funciones: domingo 13 y lunes 14 a las 20, y martes 15 a las 18. Las entradas se consiguen en la boletería una hora antes de cada función y se abonan solo en efectivo . Cine distinto para cerrar el finde Si te gustan las historias que se salen de lo común, esta es una gran manera de cerrar el fin de semana o arrancar la semana con buen cine en pantalla grande. Elegí tu función, llegá con tiempo a la boletería y animate a esta experiencia.\n\nQué: proyección de «Carne», de Tomás Marichal Urban Cuándo: domingo 13 y lunes 14 de diciembre, 20 h; martes 15 de diciembre, 18 h Dónde: Teatro Orestes Caviglia, Espacio INCAA Tucumán, San Martín 251, San Miguel de Tucumán Entradas: general $5.000; estudiantes y jubilados $2.500 Venta: en boletería, una hora antes de cada función, solo en efectivo Fuente: Agenda del Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda)",
+    "highlighted_metadata": {
+      "qué": "proyección de «Carne», de Tomás Marichal Urban Cuándo: domingo 13 y lunes 14 de diciembre, 20 h; martes 15 de diciembre, 18 h Dónde: Teatro Orestes Caviglia, Espacio INCAA Tucumán, San Martín 251, San Miguel de Tucumán Entradas: general $5.000; estudiantes y jubilados $2.500 Venta: en boletería, una hora antes de cada función, solo en efectivo Fuente: Agenda del Ente Cultural de Tucumán (enteculturaltucuman.gob.ar/agenda)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/carne-espacio-incaa.jpg",
+    "price": 5000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Teatro Orestes Caviglia",
+    "address": "San Martín 251 - San Miguel De Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Cine"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Orestes+Caviglia%2C+San+Mart%C3%ADn+251+-+San+Miguel+De+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-13",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-13T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-13",
+      "card_time": "20:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "Proyección de la película «Carne», dirigida por Tomás Marichal Urban, en el Espacio INCAA Tucumán. Se podrá ver el domingo 13 y lunes 14 de diciembre a las 20 h, y el martes 15 a las 18 h en el Teatro Orestes Caviglia, ubicado en San Martín 251. Las entradas cuestan $5.000 general y $2.500 para estudiantes y jubilados, y se consiguen en la boletería una hora antes de cada función, solo en efectivo.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "4ef5e909c4ff6abd5f6b8c4ff2204304a2f719516d11dc6bc5d080ae8e0c00f6"
+  },
+  {
+    "id": "48041",
+    "source": "MEC",
+    "title": "13 de Diciembre | La escuela Amanecer Criollo presenta su gran noche en el Teatro Puerto Libertad",
+    "url": "https://agendatucuman.com.ar/eventos/13-de-diciembre-la-escuela-amanecer-criollo-presenta-su-gran-noche-en-el-teatro-puerto-libertad/",
+    "date_start": "2026-12-13",
+    "date_end": "2026-12-13",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-13T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "El domingo cierra con una noche especial en el Teatro Puerto Libertad. La escuela Amanecer Criollo presenta «La Noche de Amanecer Criollo» el domingo 13 de diciembre a las 21 en la sala de Las Piedras 1850. El cierre de un año de trabajo La presentación reúne a la comunidad de la escuela sobre el escenario en una velada pensada para compartir con familias, amigos y público en general lo trabajado a lo largo del año. Entradas Las entradas están disponibles a través del perfil de la escuela en redes sociales (@amanecer.criollo21). Si querés despedir el fin de semana acompañando a los artistas de nuestra provincia, el domingo a la noche tenés una cita en Puerto Libertad.\n\nQué: «La Noche de Amanecer Criollo» Cuándo: domingo 13 de diciembre, 21 h Dónde: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: a través del perfil de la escuela Fuente: Instagram del Teatro Puerto Libertad (@teatropuertolibertad)",
+    "highlighted_metadata": {
+      "qué": "«La Noche de Amanecer Criollo» Cuándo: domingo 13 de diciembre, 21 h Dónde: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: a través del perfil de la escuela Fuente: Instagram del Teatro Puerto Libertad (@teatropuertolibertad)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/noche-amanecer-criollo.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Teatro Puerto Libertad",
+    "address": "Las Piedras 1850, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Puerto+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-13",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-13T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-13",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "La escuela Amanecer Criollo presenta su espectáculo de cierre de año para compartir con todo el público. La cita es el domingo 13 de diciembre a las 21 horas en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas se pueden conseguir a través del perfil de Instagram de la escuela.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "0b743e1d95ab38ddeedcbe7f4783fd7d4df4be288de9b2244bd6b4314ac97464"
+  },
+  {
+    "id": "cine-estrenos-semana-2026-12-10",
+    "source": "CINEMACENTER",
+    "title": "Estrenos de la semana",
+    "url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+    "date_start": "2026-12-10",
+    "date_end": "2026-12-16",
+    "time_start": "",
+    "time_end": "",
+    "start_datetime": "2026-12-10T00:00:00-03:00",
+    "end_datetime": "",
+    "description": "<p><strong>Nuevas películas que llegan a la cartelera de Cinemacenter Tucumán esta semana:</strong></p>\n<ul>\n<li>AVENGERS DOOMSDAY — estreno 15 de diciembre de 2026</li>\n<li>DUNA: PARTE TRES — estreno 15 de diciembre de 2026</li>\n</ul>\n<p><a href=\"https://www.cinemacenter.com.ar/cartelera#contenido\">Ver cartelera y horarios</a></p>",
+    "summary": "",
+    "image": "https://www.cinemacenter.com.ar/img_movies/3440_img2.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Cinemacenter Tucumán",
+    "address": "Av. Néstor Kirchner (Ex Roca) 3450",
+    "city": "San Miguel de Tucumán",
+    "organizer": "Cinemacenter",
+    "categories": [
+      "Cine"
+    ],
+    "tags": [
+      "Cine",
+      "Estrenos"
+    ],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Cinemacenter+Tucumán",
+    "registration_urls": [
+      "https://www.miboleteria.com.ar"
+    ],
+    "external_urls": [
+      "https://www.cinemacenter.com.ar/cartelera#contenido",
+      "https://www.miboleteria.com.ar"
+    ],
+    "occurrences": [
+      {
+        "date": "2026-12-10",
+        "time_start": "",
+        "time_end": "",
+        "start_datetime": "2026-12-10T00:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "cinemacenter_release_titles": [
+      "AVENGERS DOOMSDAY",
+      "DUNA: PARTE TRES"
+    ],
+    "cinemacenter_release_count": 2
   }
 ]

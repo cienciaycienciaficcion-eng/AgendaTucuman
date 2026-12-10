@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-09T08:37:35.070898-03:00",
-  "reference_date": "2026-12-09",
+  "generated_at": "2026-12-10T00:19:10.194340-03:00",
+  "reference_date": "2026-12-10",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "cf2781e14d0c0190193505373b33024576588efb683a89983ac606101924e51f"
+    "pdf_sha256": "b93fa1e3d03ae9c572e53d04831dea319abd410220f807ef38b55878941ef744"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -17,9 +17,417 @@
     "country": "Argentina"
   },
   "cartelera": {
-    "week_start": "2026-12-03",
-    "week_end": "2026-12-09",
+    "week_start": "2026-12-10",
+    "week_end": "2026-12-16",
     "movies": [
+      {
+        "id": "cinemacenter-tucuman-duna-parte-tres-2d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "DUNA: PARTE TRES",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "CAST",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [],
+          "domingo": [],
+          "lunes": [],
+          "martes": [
+            "19:00",
+            "22:10"
+          ],
+          "miércoles": [
+            "18:50",
+            "22:00"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2026-12-15",
+            "time": "19:00",
+            "datetime": "2026-12-15T19:00:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "22:10",
+            "datetime": "2026-12-15T22:10:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "18:50",
+            "datetime": "2026-12-16T18:50:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "22:00",
+            "datetime": "2026-12-16T22:00:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 5777,
+        "metadata": {
+          "title": "DUNA: PARTE TRES - 2D CAST",
+          "original_title": null,
+          "year": 2026,
+          "release_date": "2026-12-15",
+          "duration_minutes": null,
+          "genres": [
+            "Acción Drama Ciencia Ficción"
+          ],
+          "director": [
+            "Denis Villeneuve"
+          ],
+          "cast": [
+            "Timothée Chalamet",
+            "Zendaya",
+            "Jason Momoa",
+            "Florence Pugh",
+            "Rebecca Ferguson",
+            "Isaach De Bankolé",
+            "Charlotte Rampling",
+            "Anya Taylor-Joy",
+            "Robert Pattinson",
+            "Javier Bardem",
+            "Nakoa-Wolf Momoa",
+            "Ida Brooke."
+          ],
+          "synopsis": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3521_img2.jpg",
+          "classification": "Desconocido",
+          "nationality": "Estados Unidos",
+          "distributor": "Warner Bros.",
+          "trailer": "https://www.youtube.com/embed/9iuVf3Ppb7U",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/5777-DUNA-PARTE-TRES---2D-CAST",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [
+            "duration_minutes"
+          ],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 17 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "partial_source",
+          "cinemacenter_movie_id": 5777,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-avengers-doomsday-2d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "AVENGERS DOOMSDAY",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "CAST",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [],
+          "domingo": [],
+          "lunes": [],
+          "martes": [
+            "00:00",
+            "00:10"
+          ],
+          "miércoles": [
+            "15:00",
+            "17:00",
+            "18:20",
+            "18:40",
+            "19:20",
+            "20:20",
+            "22:20",
+            "22:40"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2026-12-15",
+            "time": "00:00",
+            "datetime": "2026-12-15T00:00:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "00:10",
+            "datetime": "2026-12-15T00:10:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "15:00",
+            "datetime": "2026-12-16T15:00:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "17:00",
+            "datetime": "2026-12-16T17:00:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "18:20",
+            "datetime": "2026-12-16T18:20:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "18:40",
+            "datetime": "2026-12-16T18:40:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "19:20",
+            "datetime": "2026-12-16T19:20:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "20:20",
+            "datetime": "2026-12-16T20:20:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "22:20",
+            "datetime": "2026-12-16T22:20:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "22:40",
+            "datetime": "2026-12-16T22:40:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 5818,
+        "metadata": {
+          "title": "AVENGERS DOOMSDAY - 2D CAST",
+          "original_title": null,
+          "year": 2026,
+          "release_date": "2026-12-15",
+          "duration_minutes": 165,
+          "genres": [
+            "Ciencia Ficción"
+          ],
+          "director": [
+            "Anthony Russo",
+            "Joe Russo"
+          ],
+          "cast": [
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Chris Hemsworth",
+            "Vanessa Kirby",
+            "Anthony Mackie",
+            "Pedro Pascal",
+            "Paul Rudd"
+          ],
+          "synopsis": "Quinta entrega de la saga Vengadores incluida en el Universo Cinematográfico Marvel. ------------------------------------------------------------------------------------------- Por disposición de la distribuidora, no se aceptarán promociones para AVENGERS DOOMSDAY desde el 16 hasta el 20 de diciembre inclusive.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3440_img2.jpg",
+          "classification": "SP - Supervisión Parental sugerida",
+          "nationality": "Estados Unidos",
+          "distributor": "Disney",
+          "trailer": "https://www.youtube.com/embed/ygcH16d4v2w",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/5818-AVENGERS-DOOMSDAY---2D-CAST",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 17 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 5818,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-avengers-doomsday-2d-sub",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "AVENGERS DOOMSDAY",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "SUB",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [],
+          "domingo": [],
+          "lunes": [],
+          "martes": [],
+          "miércoles": [
+            "21:40"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2026-12-16",
+            "time": "21:40",
+            "datetime": "2026-12-16T21:40:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 5819,
+        "metadata": {
+          "title": "AVENGERS DOOMSDAY - 2D SUB",
+          "original_title": null,
+          "year": 2026,
+          "release_date": "2026-12-16",
+          "duration_minutes": 165,
+          "genres": [
+            "Ciencia Ficción"
+          ],
+          "director": [
+            "Anthony Russo",
+            "Joe Russo"
+          ],
+          "cast": [
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Chris Hemsworth",
+            "Vanessa Kirby",
+            "Anthony Mackie",
+            "Pedro Pascal",
+            "Paul Rudd"
+          ],
+          "synopsis": "Quinta entrega de la saga Vengadores incluida en el Universo Cinematográfico Marvel. ------------------------------------------------------------------------------------------- Por disposición de la distribuidora, no se aceptarán promociones para AVENGERS DOOMSDAY desde el 16 hasta el 20 de diciembre inclusive.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3440_img2.jpg",
+          "classification": "SP - Supervisión Parental sugerida",
+          "nationality": "Estados Unidos",
+          "distributor": "Disney",
+          "trailer": "https://www.youtube.com/embed/ygcH16d4v2w",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/5819-AVENGERS-DOOMSDAY---2D-SUB",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 17 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 5819,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-avengers-doomsday-3d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "AVENGERS DOOMSDAY",
+        "status": "cartelera_vigente",
+        "format": "3D",
+        "language": "CAST",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [],
+          "domingo": [],
+          "lunes": [],
+          "martes": [],
+          "miércoles": [
+            "16:00"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2026-12-16",
+            "time": "16:00",
+            "datetime": "2026-12-16T16:00:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 5818,
+        "metadata": {
+          "title": "AVENGERS DOOMSDAY - 2D CAST",
+          "original_title": null,
+          "year": 2026,
+          "release_date": "2026-12-16",
+          "duration_minutes": 165,
+          "genres": [
+            "Ciencia Ficción"
+          ],
+          "director": [
+            "Anthony Russo",
+            "Joe Russo"
+          ],
+          "cast": [
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Chris Hemsworth",
+            "Vanessa Kirby",
+            "Anthony Mackie",
+            "Pedro Pascal",
+            "Paul Rudd"
+          ],
+          "synopsis": "Quinta entrega de la saga Vengadores incluida en el Universo Cinematográfico Marvel. ------------------------------------------------------------------------------------------- Por disposición de la distribuidora, no se aceptarán promociones para AVENGERS DOOMSDAY desde el 16 hasta el 20 de diciembre inclusive.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3440_img2.jpg",
+          "classification": "SP - Supervisión Parental sugerida",
+          "nationality": "Estados Unidos",
+          "distributor": "Disney",
+          "trailer": "https://www.youtube.com/embed/ygcH16d4v2w",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/5818-AVENGERS-DOOMSDAY---2D-CAST",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 17 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 5818,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
       {
         "id": "cinemacenter-tucuman-el-gato-con-sombrero-2d-cast",
         "source": "cinemacenter",
@@ -30,25 +438,57 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
         "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
+          "jueves": [
             "16:40"
-          ]
+          ],
+          "viernes": [
+            "16:40"
+          ],
+          "sábado": [
+            "16:40"
+          ],
+          "domingo": [
+            "16:40"
+          ],
+          "lunes": [
+            "16:40"
+          ],
+          "martes": [],
+          "miércoles": []
         },
         "occurrences": [
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "time": "16:40",
-            "datetime": "2026-12-09T16:40:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T16:40:00",
+            "weekday": "jueves"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "16:40",
+            "datetime": "2026-12-11T16:40:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "16:40",
+            "datetime": "2026-12-12T16:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "16:40",
+            "datetime": "2026-12-13T16:40:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "16:40",
+            "datetime": "2026-12-14T16:40:00",
+            "weekday": "lunes"
           }
         ],
         "cinemacenter_movie_id": 6078,
@@ -56,7 +496,7 @@
           "title": "EL GATO CON SOMBRERO - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-09",
+          "release_date": "2026-12-10",
           "duration_minutes": 114,
           "genres": [
             "Animación Familiar"
@@ -103,32 +543,107 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
         "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
-            "19:20",
-            "22:30"
-          ]
+          "jueves": [
+            "18:50",
+            "22:00"
+          ],
+          "viernes": [
+            "18:50",
+            "22:00"
+          ],
+          "sábado": [
+            "18:50",
+            "22:00"
+          ],
+          "domingo": [
+            "18:50",
+            "22:00"
+          ],
+          "lunes": [
+            "18:50",
+            "22:00"
+          ],
+          "martes": [
+            "17:40",
+            "20:50"
+          ],
+          "miércoles": []
         },
         "occurrences": [
           {
-            "date": "2026-12-09",
-            "time": "19:20",
-            "datetime": "2026-12-09T19:20:00",
-            "weekday": "miércoles"
+            "date": "2026-12-10",
+            "time": "18:50",
+            "datetime": "2026-12-10T18:50:00",
+            "weekday": "jueves"
           },
           {
-            "date": "2026-12-09",
-            "time": "22:30",
-            "datetime": "2026-12-09T22:30:00",
-            "weekday": "miércoles"
+            "date": "2026-12-10",
+            "time": "22:00",
+            "datetime": "2026-12-10T22:00:00",
+            "weekday": "jueves"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "18:50",
+            "datetime": "2026-12-11T18:50:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "22:00",
+            "datetime": "2026-12-11T22:00:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "18:50",
+            "datetime": "2026-12-12T18:50:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "22:00",
+            "datetime": "2026-12-12T22:00:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "18:50",
+            "datetime": "2026-12-13T18:50:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "22:00",
+            "datetime": "2026-12-13T22:00:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "18:50",
+            "datetime": "2026-12-14T18:50:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "22:00",
+            "datetime": "2026-12-14T22:00:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "17:40",
+            "datetime": "2026-12-15T17:40:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "20:50",
+            "datetime": "2026-12-15T20:50:00",
+            "weekday": "martes"
           }
         ],
         "cinemacenter_movie_id": 6090,
@@ -136,7 +651,7 @@
           "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-09",
+          "release_date": "2026-12-10",
           "duration_minutes": 158,
           "genres": [
             "Acción Ciencia Ficción"
@@ -190,25 +705,93 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
         "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
+          "jueves": [
+            "19:20",
             "21:30"
-          ]
+          ],
+          "viernes": [
+            "19:20",
+            "21:30"
+          ],
+          "sábado": [
+            "19:20",
+            "21:30"
+          ],
+          "domingo": [
+            "19:20",
+            "21:30"
+          ],
+          "lunes": [
+            "19:20"
+          ],
+          "martes": [
+            "19:20"
+          ],
+          "miércoles": []
         },
         "occurrences": [
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
+            "time": "19:20",
+            "datetime": "2026-12-10T19:20:00",
+            "weekday": "jueves"
+          },
+          {
+            "date": "2026-12-10",
             "time": "21:30",
-            "datetime": "2026-12-09T21:30:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T21:30:00",
+            "weekday": "jueves"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "19:20",
+            "datetime": "2026-12-11T19:20:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "21:30",
+            "datetime": "2026-12-11T21:30:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "19:20",
+            "datetime": "2026-12-12T19:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "21:30",
+            "datetime": "2026-12-12T21:30:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "19:20",
+            "datetime": "2026-12-13T19:20:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "21:30",
+            "datetime": "2026-12-13T21:30:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "19:20",
+            "datetime": "2026-12-14T19:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "19:20",
+            "datetime": "2026-12-15T19:20:00",
+            "weekday": "martes"
           }
         ],
         "cinemacenter_movie_id": 6129,
@@ -216,7 +799,7 @@
           "title": "LA NUEVA FOCKER - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-09",
+          "release_date": "2026-12-10",
           "duration_minutes": 105,
           "genres": [
             "Comedia Familiar"
@@ -269,52 +852,198 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
         "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
+          "jueves": [
             "17:00",
             "18:00",
             "19:30",
-            "20:20",
-            "21:50"
+            "20:20"
+          ],
+          "viernes": [
+            "17:00",
+            "18:00",
+            "19:30",
+            "20:20"
+          ],
+          "sábado": [
+            "17:00",
+            "18:00",
+            "19:30",
+            "20:20"
+          ],
+          "domingo": [
+            "17:00",
+            "18:00",
+            "19:30",
+            "20:20"
+          ],
+          "lunes": [
+            "17:00",
+            "18:00",
+            "19:30",
+            "20:20"
+          ],
+          "martes": [
+            "17:00",
+            "18:20",
+            "19:30",
+            "20:40"
+          ],
+          "miércoles": [
+            "16:30"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "time": "17:00",
-            "datetime": "2026-12-09T17:00:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T17:00:00",
+            "weekday": "jueves"
           },
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "time": "18:00",
-            "datetime": "2026-12-09T18:00:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T18:00:00",
+            "weekday": "jueves"
           },
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "time": "19:30",
-            "datetime": "2026-12-09T19:30:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T19:30:00",
+            "weekday": "jueves"
           },
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "time": "20:20",
-            "datetime": "2026-12-09T20:20:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T20:20:00",
+            "weekday": "jueves"
           },
           {
-            "date": "2026-12-09",
-            "time": "21:50",
-            "datetime": "2026-12-09T21:50:00",
+            "date": "2026-12-11",
+            "time": "17:00",
+            "datetime": "2026-12-11T17:00:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "18:00",
+            "datetime": "2026-12-11T18:00:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "19:30",
+            "datetime": "2026-12-11T19:30:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "20:20",
+            "datetime": "2026-12-11T20:20:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "17:00",
+            "datetime": "2026-12-12T17:00:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "18:00",
+            "datetime": "2026-12-12T18:00:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "19:30",
+            "datetime": "2026-12-12T19:30:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "20:20",
+            "datetime": "2026-12-12T20:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "17:00",
+            "datetime": "2026-12-13T17:00:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "18:00",
+            "datetime": "2026-12-13T18:00:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "19:30",
+            "datetime": "2026-12-13T19:30:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "20:20",
+            "datetime": "2026-12-13T20:20:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "17:00",
+            "datetime": "2026-12-14T17:00:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "18:00",
+            "datetime": "2026-12-14T18:00:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "19:30",
+            "datetime": "2026-12-14T19:30:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "20:20",
+            "datetime": "2026-12-14T20:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "17:00",
+            "datetime": "2026-12-15T17:00:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "18:20",
+            "datetime": "2026-12-15T18:20:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "19:30",
+            "datetime": "2026-12-15T19:30:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "20:40",
+            "datetime": "2026-12-15T20:40:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "16:30",
+            "datetime": "2026-12-16T16:30:00",
             "weekday": "miércoles"
           }
         ],
@@ -323,7 +1052,7 @@
           "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-09",
+          "release_date": "2026-12-10",
           "duration_minutes": 109,
           "genres": [
             "Animación"
@@ -373,32 +1102,65 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
         "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
-            "17:10",
-            "22:20"
-          ]
+          "jueves": [
+            "21:40"
+          ],
+          "viernes": [
+            "21:40"
+          ],
+          "sábado": [
+            "21:40"
+          ],
+          "domingo": [
+            "21:40"
+          ],
+          "lunes": [
+            "21:40"
+          ],
+          "martes": [
+            "21:40"
+          ],
+          "miércoles": []
         },
         "occurrences": [
           {
-            "date": "2026-12-09",
-            "time": "17:10",
-            "datetime": "2026-12-09T17:10:00",
-            "weekday": "miércoles"
+            "date": "2026-12-10",
+            "time": "21:40",
+            "datetime": "2026-12-10T21:40:00",
+            "weekday": "jueves"
           },
           {
-            "date": "2026-12-09",
-            "time": "22:20",
-            "datetime": "2026-12-09T22:20:00",
-            "weekday": "miércoles"
+            "date": "2026-12-11",
+            "time": "21:40",
+            "datetime": "2026-12-11T21:40:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "21:40",
+            "datetime": "2026-12-12T21:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "21:40",
+            "datetime": "2026-12-13T21:40:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "21:40",
+            "datetime": "2026-12-14T21:40:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "21:40",
+            "datetime": "2026-12-15T21:40:00",
+            "weekday": "martes"
           }
         ],
         "cinemacenter_movie_id": 6146,
@@ -406,7 +1168,7 @@
           "title": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-09",
+          "release_date": "2026-12-10",
           "duration_minutes": 163,
           "genres": [
             "Acción Ciencia Ficción"
@@ -454,32 +1216,65 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
         "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
-            "17:20",
-            "20:30"
-          ]
+          "jueves": [
+            "17:20"
+          ],
+          "viernes": [
+            "17:20"
+          ],
+          "sábado": [
+            "17:20"
+          ],
+          "domingo": [
+            "17:20"
+          ],
+          "lunes": [
+            "17:20"
+          ],
+          "martes": [
+            "17:20"
+          ],
+          "miércoles": []
         },
         "occurrences": [
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "time": "17:20",
-            "datetime": "2026-12-09T17:20:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T17:20:00",
+            "weekday": "jueves"
           },
           {
-            "date": "2026-12-09",
-            "time": "20:30",
-            "datetime": "2026-12-09T20:30:00",
-            "weekday": "miércoles"
+            "date": "2026-12-11",
+            "time": "17:20",
+            "datetime": "2026-12-11T17:20:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "17:20",
+            "datetime": "2026-12-12T17:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "17:20",
+            "datetime": "2026-12-13T17:20:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "17:20",
+            "datetime": "2026-12-14T17:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "17:20",
+            "datetime": "2026-12-15T17:20:00",
+            "weekday": "martes"
           }
         ],
         "cinemacenter_movie_id": 6161,
@@ -487,7 +1282,7 @@
           "title": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-09",
+          "release_date": "2026-12-10",
           "duration_minutes": 80,
           "genres": [
             "Animación"
@@ -536,32 +1331,135 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-03",
-        "week_end": "2026-12-09",
+        "week_start": "2026-12-10",
+        "week_end": "2026-12-16",
         "schedule": {
-          "jueves": [],
-          "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
+          "jueves": [
             "19:10",
+            "21:50",
             "22:40"
-          ]
+          ],
+          "viernes": [
+            "19:10",
+            "21:50",
+            "22:40"
+          ],
+          "sábado": [
+            "19:10",
+            "21:50",
+            "22:40"
+          ],
+          "domingo": [
+            "19:10",
+            "21:50",
+            "22:40"
+          ],
+          "lunes": [
+            "19:10",
+            "21:50",
+            "22:40"
+          ],
+          "martes": [
+            "21:50"
+          ],
+          "miércoles": []
         },
         "occurrences": [
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "time": "19:10",
-            "datetime": "2026-12-09T19:10:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T19:10:00",
+            "weekday": "jueves"
           },
           {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
+            "time": "21:50",
+            "datetime": "2026-12-10T21:50:00",
+            "weekday": "jueves"
+          },
+          {
+            "date": "2026-12-10",
             "time": "22:40",
-            "datetime": "2026-12-09T22:40:00",
-            "weekday": "miércoles"
+            "datetime": "2026-12-10T22:40:00",
+            "weekday": "jueves"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "19:10",
+            "datetime": "2026-12-11T19:10:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "21:50",
+            "datetime": "2026-12-11T21:50:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "22:40",
+            "datetime": "2026-12-11T22:40:00",
+            "weekday": "viernes"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "19:10",
+            "datetime": "2026-12-12T19:10:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "21:50",
+            "datetime": "2026-12-12T21:50:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "22:40",
+            "datetime": "2026-12-12T22:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "19:10",
+            "datetime": "2026-12-13T19:10:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "21:50",
+            "datetime": "2026-12-13T21:50:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "22:40",
+            "datetime": "2026-12-13T22:40:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "19:10",
+            "datetime": "2026-12-14T19:10:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "21:50",
+            "datetime": "2026-12-14T21:50:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "22:40",
+            "datetime": "2026-12-14T22:40:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "21:50",
+            "datetime": "2026-12-15T21:50:00",
+            "weekday": "martes"
           }
         ],
         "cinemacenter_movie_id": 6162,
@@ -569,7 +1467,7 @@
           "title": "LA PSICÓPATA - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-09",
+          "release_date": "2026-12-10",
           "duration_minutes": 90,
           "genres": [
             "Thriller"
@@ -651,9 +1549,9 @@
   ],
   "mi_boleteria_url": "https://www.miboleteria.com.ar",
   "summary": {
-    "cartelera_total": 7,
-    "metadata_con_movie_id": 7,
-    "metadata_ok": 7,
+    "cartelera_total": 11,
+    "metadata_con_movie_id": 11,
+    "metadata_ok": 11,
     "metadata_failures": 0,
     "metadata_source": "Cinemacenter-only",
     "failures": []
