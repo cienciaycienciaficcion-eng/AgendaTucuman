@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-18T10:05:32.590569-03:00",
+  "generated_at": "2026-12-18T19:15:36.315421-03:00",
   "reference_date": "2026-12-18",
   "source": {
     "name": "Cinemacenter",
@@ -8,7 +8,7 @@
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "b26f5ceea3d6a216d1cc39dc8a309abdf6e4904e05037f56cd67d658315d76bd"
+    "pdf_sha256": "78131787c4012bcdb17e7a9f5a5e4e48b0c1601113a63621f85f80eb3bf568cc"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -290,7 +290,6 @@
         "schedule": {
           "jueves": [],
           "viernes": [
-            "15:00",
             "17:00",
             "18:20",
             "18:40",
@@ -354,12 +353,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-18",
-            "time": "15:00",
-            "datetime": "2026-12-18T15:00:00",
-            "weekday": "viernes"
-          },
           {
             "date": "2026-12-18",
             "time": "17:00",
@@ -834,125 +827,6 @@
           "cinemacenter_ficha_source": "direct_ficha_link",
           "release_date_source": "Cinemacenter cartelera Tucumán"
         }
-      },
-      {
-        "id": "cinemacenter-tucuman-avengers-doomsday-3d-cast",
-        "source": "cinemacenter",
-        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
-        "cinema": "Cinemacenter Tucumán",
-        "city": "San Miguel de Tucumán",
-        "title": "AVENGERS DOOMSDAY",
-        "status": "cartelera_vigente",
-        "format": "3D",
-        "language": "CAST",
-        "week_start": "2026-12-17",
-        "week_end": "2026-12-23",
-        "schedule": {
-          "jueves": [],
-          "viernes": [
-            "16:00"
-          ],
-          "sábado": [
-            "16:00"
-          ],
-          "domingo": [
-            "16:00"
-          ],
-          "lunes": [
-            "16:00"
-          ],
-          "martes": [
-            "16:00"
-          ],
-          "miércoles": [
-            "16:00"
-          ]
-        },
-        "occurrences": [
-          {
-            "date": "2026-12-18",
-            "time": "16:00",
-            "datetime": "2026-12-18T16:00:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "16:00",
-            "datetime": "2026-12-19T16:00:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-20",
-            "time": "16:00",
-            "datetime": "2026-12-20T16:00:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "16:00",
-            "datetime": "2026-12-21T16:00:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "16:00",
-            "datetime": "2026-12-22T16:00:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-23",
-            "time": "16:00",
-            "datetime": "2026-12-23T16:00:00",
-            "weekday": "miércoles"
-          }
-        ],
-        "cinemacenter_movie_id": 5818,
-        "metadata": {
-          "title": "AVENGERS DOOMSDAY - 2D CAST",
-          "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-18",
-          "duration_minutes": 165,
-          "genres": [
-            "Ciencia Ficción"
-          ],
-          "director": [
-            "Anthony Russo",
-            "Joe Russo"
-          ],
-          "cast": [
-            "Robert Downey Jr.",
-            "Chris Evans",
-            "Chris Hemsworth",
-            "Vanessa Kirby",
-            "Anthony Mackie",
-            "Pedro Pascal",
-            "Paul Rudd"
-          ],
-          "synopsis": "Quinta entrega de la saga Vengadores incluida en el Universo Cinematográfico Marvel. ------------------------------------------------------------------------------------------- Por disposición de la distribuidora, no se aceptarán promociones para AVENGERS DOOMSDAY desde el 16 hasta el 20 de diciembre inclusive.",
-          "poster": "https://www.cinemacenter.com.ar/img_movies/3440_img2.jpg",
-          "classification": "SP - Supervisión Parental sugerida",
-          "nationality": "Estados Unidos",
-          "distributor": "Disney",
-          "trailer": "https://www.youtube.com/embed/ygcH16d4v2w",
-          "source_url": "https://www.cinemacenter.com.ar/ficha/5818-AVENGERS-DOOMSDAY---2D-CAST",
-          "source": "Cinemacenter",
-          "trailer_source": "iframe",
-          "metadata_missing": [],
-          "metadata_unavailable_on_source": [
-            "original_title"
-          ],
-          "metadata_warnings": [
-            "Fecha de estreno de Cinemacenter no válida: Jueves 17 de Diciembre de 2026",
-            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
-          ],
-          "metadata_status": "complete_source",
-          "cinemacenter_movie_id": 5818,
-          "cinemacenter_cinema_id": null,
-          "cinemacenter_city_id": 13,
-          "cinemacenter_ficha_source": "direct_ficha_link",
-          "release_date_source": "Cinemacenter cartelera Tucumán"
-        }
       }
     ]
   },
@@ -1000,9 +874,9 @@
   ],
   "mi_boleteria_url": "https://www.miboleteria.com.ar",
   "summary": {
-    "cartelera_total": 5,
-    "metadata_con_movie_id": 5,
-    "metadata_ok": 5,
+    "cartelera_total": 4,
+    "metadata_con_movie_id": 4,
+    "metadata_ok": 4,
     "metadata_failures": 0,
     "metadata_source": "Cinemacenter-only",
     "failures": []

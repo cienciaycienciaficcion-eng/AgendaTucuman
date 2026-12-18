@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-18T10:05:32.590414-03:00",
+  "generated_at": "2026-12-18T19:15:36.315243-03:00",
   "source_policy": "Cinemacenter-only",
   "movies": [
     {
@@ -196,52 +196,6 @@
       "release_date_source": "Cinemacenter cartelera Tucumán"
     },
     {
-      "title": "AVENGERS DOOMSDAY - 2D CAST",
-      "original_title": null,
-      "year": 2026,
-      "release_date": "2026-12-18",
-      "duration_minutes": 165,
-      "genres": [
-        "Ciencia Ficción"
-      ],
-      "director": [
-        "Anthony Russo",
-        "Joe Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Vanessa Kirby",
-        "Anthony Mackie",
-        "Pedro Pascal",
-        "Paul Rudd"
-      ],
-      "synopsis": "Quinta entrega de la saga Vengadores incluida en el Universo Cinematográfico Marvel. ------------------------------------------------------------------------------------------- Por disposición de la distribuidora, no se aceptarán promociones para AVENGERS DOOMSDAY desde el 16 hasta el 20 de diciembre inclusive.",
-      "poster": "https://www.cinemacenter.com.ar/img_movies/3440_img2.jpg",
-      "classification": "SP - Supervisión Parental sugerida",
-      "nationality": "Estados Unidos",
-      "distributor": "Disney",
-      "trailer": "https://www.youtube.com/embed/ygcH16d4v2w",
-      "source_url": "https://www.cinemacenter.com.ar/ficha/5818-AVENGERS-DOOMSDAY---2D-CAST",
-      "source": "Cinemacenter",
-      "trailer_source": "iframe",
-      "metadata_missing": [],
-      "metadata_unavailable_on_source": [
-        "original_title"
-      ],
-      "metadata_warnings": [
-        "Fecha de estreno de Cinemacenter no válida: Jueves 17 de Diciembre de 2026",
-        "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
-      ],
-      "metadata_status": "complete_source",
-      "cinemacenter_movie_id": 5818,
-      "cinemacenter_cinema_id": null,
-      "cinemacenter_city_id": 13,
-      "cinemacenter_ficha_source": "direct_ficha_link",
-      "release_date_source": "Cinemacenter cartelera Tucumán"
-    },
-    {
       "title": "INICIO",
       "original_title": null,
       "release_date": "2026-10-03",
@@ -275,8 +229,8 @@
     }
   ],
   "summary": {
-    "total": 5,
-    "complete_source": 5,
+    "total": 4,
+    "complete_source": 4,
     "partial_source": 0,
     "without_metadata": 0,
     "upcoming_with_metadata": 0,
