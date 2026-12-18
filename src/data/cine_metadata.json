@@ -1,13 +1,13 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-17T10:22:09.740532-03:00",
+  "generated_at": "2026-12-18T10:05:32.590414-03:00",
   "source_policy": "Cinemacenter-only",
   "movies": [
     {
       "title": "DUNA: PARTE TRES - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-18",
       "duration_minutes": 150,
       "genres": [
         "Acción Drama Ciencia Ficción"
@@ -57,7 +57,7 @@
       "title": "DUNA: PARTE TRES - 2D SUB",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-20",
       "duration_minutes": 150,
       "genres": [
         "Acción Drama Ciencia Ficción"
@@ -107,7 +107,7 @@
       "title": "AVENGERS DOOMSDAY - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-18",
       "duration_minutes": 165,
       "genres": [
         "Ciencia Ficción"
@@ -153,7 +153,7 @@
       "title": "AVENGERS DOOMSDAY - 2D SUB",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-18",
       "duration_minutes": 165,
       "genres": [
         "Ciencia Ficción"
@@ -199,7 +199,7 @@
       "title": "AVENGERS DOOMSDAY - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-18",
       "duration_minutes": 165,
       "genres": [
         "Ciencia Ficción"

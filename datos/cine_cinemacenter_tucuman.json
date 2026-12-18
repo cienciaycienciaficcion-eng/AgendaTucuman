@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-17T10:22:09.740670-03:00",
-  "reference_date": "2026-12-17",
+  "generated_at": "2026-12-18T10:05:32.590569-03:00",
+  "reference_date": "2026-12-18",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "4e3a5dfc3de2af9a0887d06032344cf47515c3850b254c8cc8d513a9bd0d9245"
+    "pdf_sha256": "b26f5ceea3d6a216d1cc39dc8a309abdf6e4904e05037f56cd67d658315d76bd"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -33,9 +33,7 @@
         "week_start": "2026-12-17",
         "week_end": "2026-12-23",
         "schedule": {
-          "jueves": [
-            "19:10"
-          ],
+          "jueves": [],
           "viernes": [
             "19:10",
             "22:20"
@@ -63,12 +61,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-17",
-            "time": "19:10",
-            "datetime": "2026-12-17T19:10:00",
-            "weekday": "jueves"
-          },
           {
             "date": "2026-12-18",
             "time": "19:10",
@@ -153,7 +145,7 @@
           "title": "DUNA: PARTE TRES - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-17",
+          "release_date": "2026-12-18",
           "duration_minutes": 150,
           "genres": [
             "Acción Drama Ciencia Ficción"
@@ -213,9 +205,7 @@
         "week_start": "2026-12-17",
         "week_end": "2026-12-23",
         "schedule": {
-          "jueves": [
-            "22:20"
-          ],
+          "jueves": [],
           "viernes": [],
           "sábado": [],
           "domingo": [
@@ -226,12 +216,6 @@
           "miércoles": []
         },
         "occurrences": [
-          {
-            "date": "2026-12-17",
-            "time": "22:20",
-            "datetime": "2026-12-17T22:20:00",
-            "weekday": "jueves"
-          },
           {
             "date": "2026-12-20",
             "time": "22:20",
@@ -244,7 +228,7 @@
           "title": "DUNA: PARTE TRES - 2D SUB",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-17",
+          "release_date": "2026-12-20",
           "duration_minutes": 150,
           "genres": [
             "Acción Drama Ciencia Ficción"
@@ -304,15 +288,7 @@
         "week_start": "2026-12-17",
         "week_end": "2026-12-23",
         "schedule": {
-          "jueves": [
-            "15:00",
-            "17:00",
-            "18:20",
-            "18:40",
-            "19:20",
-            "22:10",
-            "22:40"
-          ],
+          "jueves": [],
           "viernes": [
             "15:00",
             "17:00",
@@ -378,48 +354,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-17",
-            "time": "15:00",
-            "datetime": "2026-12-17T15:00:00",
-            "weekday": "jueves"
-          },
-          {
-            "date": "2026-12-17",
-            "time": "17:00",
-            "datetime": "2026-12-17T17:00:00",
-            "weekday": "jueves"
-          },
-          {
-            "date": "2026-12-17",
-            "time": "18:20",
-            "datetime": "2026-12-17T18:20:00",
-            "weekday": "jueves"
-          },
-          {
-            "date": "2026-12-17",
-            "time": "18:40",
-            "datetime": "2026-12-17T18:40:00",
-            "weekday": "jueves"
-          },
-          {
-            "date": "2026-12-17",
-            "time": "19:20",
-            "datetime": "2026-12-17T19:20:00",
-            "weekday": "jueves"
-          },
-          {
-            "date": "2026-12-17",
-            "time": "22:10",
-            "datetime": "2026-12-17T22:10:00",
-            "weekday": "jueves"
-          },
-          {
-            "date": "2026-12-17",
-            "time": "22:40",
-            "datetime": "2026-12-17T22:40:00",
-            "weekday": "jueves"
-          },
           {
             "date": "2026-12-18",
             "time": "15:00",
@@ -732,7 +666,7 @@
           "title": "AVENGERS DOOMSDAY - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-17",
+          "release_date": "2026-12-18",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -788,10 +722,7 @@
         "week_start": "2026-12-17",
         "week_end": "2026-12-23",
         "schedule": {
-          "jueves": [
-            "20:20",
-            "21:40"
-          ],
+          "jueves": [],
           "viernes": [
             "21:40"
           ],
@@ -813,18 +744,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-17",
-            "time": "20:20",
-            "datetime": "2026-12-17T20:20:00",
-            "weekday": "jueves"
-          },
-          {
-            "date": "2026-12-17",
-            "time": "21:40",
-            "datetime": "2026-12-17T21:40:00",
-            "weekday": "jueves"
-          },
           {
             "date": "2026-12-18",
             "time": "21:40",
@@ -873,7 +792,7 @@
           "title": "AVENGERS DOOMSDAY - 2D SUB",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-17",
+          "release_date": "2026-12-18",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -929,9 +848,7 @@
         "week_start": "2026-12-17",
         "week_end": "2026-12-23",
         "schedule": {
-          "jueves": [
-            "16:00"
-          ],
+          "jueves": [],
           "viernes": [
             "16:00"
           ],
@@ -952,12 +869,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-17",
-            "time": "16:00",
-            "datetime": "2026-12-17T16:00:00",
-            "weekday": "jueves"
-          },
           {
             "date": "2026-12-18",
             "time": "16:00",
@@ -1000,7 +911,7 @@
           "title": "AVENGERS DOOMSDAY - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-17",
+          "release_date": "2026-12-18",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
