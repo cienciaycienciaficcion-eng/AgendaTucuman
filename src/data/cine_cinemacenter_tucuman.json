@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-18T19:15:36.315421-03:00",
-  "reference_date": "2026-12-18",
+  "generated_at": "2026-12-20T02:14:52.866173-03:00",
+  "reference_date": "2026-12-20",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "78131787c4012bcdb17e7a9f5a5e4e48b0c1601113a63621f85f80eb3bf568cc"
+    "pdf_sha256": "763fc80e3099e6c36b78721dbdee8273b2df1de8e777cf036ca8304f45e3b4ff"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -34,15 +34,8 @@
         "week_end": "2026-12-23",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "19:10",
-            "22:20"
-          ],
-          "sábado": [
-            "15:50",
-            "19:10",
-            "22:20"
-          ],
+          "viernes": [],
+          "sábado": [],
           "domingo": [
             "15:50",
             "19:10"
@@ -61,36 +54,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-18",
-            "time": "19:10",
-            "datetime": "2026-12-18T19:10:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "22:20",
-            "datetime": "2026-12-18T22:20:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "15:50",
-            "datetime": "2026-12-19T15:50:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "19:10",
-            "datetime": "2026-12-19T19:10:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "22:20",
-            "datetime": "2026-12-19T22:20:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-12-20",
             "time": "15:50",
@@ -145,7 +108,7 @@
           "title": "DUNA: PARTE TRES - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-18",
+          "release_date": "2026-12-20",
           "duration_minutes": 150,
           "genres": [
             "Acción Drama Ciencia Ficción"
@@ -289,26 +252,8 @@
         "week_end": "2026-12-23",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "17:00",
-            "18:20",
-            "18:40",
-            "19:20",
-            "20:20",
-            "22:10",
-            "22:40",
-            "23:40"
-          ],
+          "viernes": [],
           "sábado": [
-            "15:00",
-            "15:20",
-            "17:00",
-            "18:20",
-            "18:40",
-            "19:20",
-            "20:20",
-            "22:10",
-            "22:40",
             "23:40"
           ],
           "domingo": [
@@ -353,108 +298,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-18",
-            "time": "17:00",
-            "datetime": "2026-12-18T17:00:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "18:20",
-            "datetime": "2026-12-18T18:20:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "18:40",
-            "datetime": "2026-12-18T18:40:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "19:20",
-            "datetime": "2026-12-18T19:20:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "20:20",
-            "datetime": "2026-12-18T20:20:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "22:10",
-            "datetime": "2026-12-18T22:10:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "22:40",
-            "datetime": "2026-12-18T22:40:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "23:40",
-            "datetime": "2026-12-18T23:40:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "15:00",
-            "datetime": "2026-12-19T15:00:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "15:20",
-            "datetime": "2026-12-19T15:20:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "17:00",
-            "datetime": "2026-12-19T17:00:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "18:20",
-            "datetime": "2026-12-19T18:20:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "18:40",
-            "datetime": "2026-12-19T18:40:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "19:20",
-            "datetime": "2026-12-19T19:20:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "20:20",
-            "datetime": "2026-12-19T20:20:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "22:10",
-            "datetime": "2026-12-19T22:10:00",
-            "weekday": "sábado"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "22:40",
-            "datetime": "2026-12-19T22:40:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-12-19",
             "time": "23:40",
@@ -659,7 +502,7 @@
           "title": "AVENGERS DOOMSDAY - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-18",
+          "release_date": "2026-12-19",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -716,12 +559,8 @@
         "week_end": "2026-12-23",
         "schedule": {
           "jueves": [],
-          "viernes": [
-            "21:40"
-          ],
-          "sábado": [
-            "21:40"
-          ],
+          "viernes": [],
+          "sábado": [],
           "domingo": [
             "20:20",
             "21:40"
@@ -737,18 +576,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-18",
-            "time": "21:40",
-            "datetime": "2026-12-18T21:40:00",
-            "weekday": "viernes"
-          },
-          {
-            "date": "2026-12-19",
-            "time": "21:40",
-            "datetime": "2026-12-19T21:40:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-12-20",
             "time": "20:20",
@@ -785,7 +612,7 @@
           "title": "AVENGERS DOOMSDAY - 2D SUB",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-18",
+          "release_date": "2026-12-20",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
