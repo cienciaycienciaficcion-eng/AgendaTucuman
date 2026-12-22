@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-21T02:50:41.085441-03:00",
+  "generated_at": "2026-12-21T21:45:19.471763-03:00",
   "reference_date": "2026-12-21",
   "source": {
     "name": "Cinemacenter",
@@ -8,7 +8,7 @@
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "7ff2b9e0f48007900ad7a20dedd9eecd92a78eb19b911130f389a18d6e3ab96d"
+    "pdf_sha256": "353390040a4a0d9ad1c18402a763dcfea7610e7809af26aee558c33abe30d12b"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -37,10 +37,7 @@
           "viernes": [],
           "sábado": [],
           "domingo": [],
-          "lunes": [
-            "19:10",
-            "22:20"
-          ],
+          "lunes": [],
           "martes": [
             "19:10",
             "22:20"
@@ -51,18 +48,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-21",
-            "time": "19:10",
-            "datetime": "2026-12-21T19:10:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "22:20",
-            "datetime": "2026-12-21T22:20:00",
-            "weekday": "lunes"
-          },
           {
             "date": "2026-12-22",
             "time": "19:10",
@@ -93,7 +78,7 @@
           "title": "DUNA: PARTE TRES - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-21",
+          "release_date": "2026-12-22",
           "duration_minutes": 150,
           "genres": [
             "Acción Drama Ciencia Ficción"
@@ -158,12 +143,6 @@
           "sábado": [],
           "domingo": [],
           "lunes": [
-            "15:00",
-            "17:00",
-            "18:20",
-            "18:40",
-            "19:20",
-            "20:20",
             "22:10",
             "22:40"
           ],
@@ -189,42 +168,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-21",
-            "time": "15:00",
-            "datetime": "2026-12-21T15:00:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "17:00",
-            "datetime": "2026-12-21T17:00:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "18:20",
-            "datetime": "2026-12-21T18:20:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "18:40",
-            "datetime": "2026-12-21T18:40:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "19:20",
-            "datetime": "2026-12-21T19:20:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "20:20",
-            "datetime": "2026-12-21T20:20:00",
-            "weekday": "lunes"
-          },
           {
             "date": "2026-12-21",
             "time": "22:10",
