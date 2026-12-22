@@ -62,7 +62,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-21",
+      "card_date": "2026-12-22",
       "card_time": "10:00",
       "date": "title_day",
       "time": "mec_card",
@@ -139,7 +139,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-21",
+      "card_date": "2026-12-22",
       "card_time": "10:00",
       "date": "title_day",
       "time": "mec_card",
@@ -152,5 +152,227 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "6c63c4c0d4a428c79d1a94a85af3dd22a340c035dd1dcd4f9a38dac4bee35c3e"
+  },
+  {
+    "id": "48301",
+    "source": "MEC",
+    "title": "25 de Diciembre | Club de Amigos cierra su temporada con Adam Sellouk en una noche open air en Jack’s London",
+    "url": "https://agendatucuman.com.ar/eventos/25-de-diciembre-club-de-amigos-cierra-su-temporada-con-adam-sellouk-en-una-noche-open-air-en-jacks-london/",
+    "date_start": "2026-12-25",
+    "date_end": "2026-12-25",
+    "time_start": "22:00",
+    "time_end": "",
+    "start_datetime": "2026-12-25T22:00:00-03:00",
+    "end_datetime": "",
+    "description": "Club de Amigos cierra su temporada 2026 con una propuesta internacional y al aire libre. El viernes 25 de diciembre , la productora llevará a Jack’s London al DJ y productor israelí Adam Sellouk , que llega a Tucumán después de un año de shows con entradas agotadas en Argentina, incluidos escenarios porteños como Crobar y Palacio Alsina. Una noche open air hasta el amanecer La fiesta se hará bajo formato open air, desde las 22 y hasta las 6 de la mañana. La programación combina figuras de la escena nacional con talentos tucumanos, en una grilla pensada para acompañar toda la noche. El line up completo Uno de los momentos destacados será el back to back entre Brian Gros y Martino Stefano . Gros es DJ residente de Club de Amigos y acompaña a la productora desde hace seis años. Stefano, por su parte, atraviesa un gran presente: es el creador de «Chin Fin», un track que Solomun incluyó en su gira internacional y que fue editado por su sello, Diynamic. La presencia tucumana estará a cargo de Lucio Lazarte , productor que cuenta con el respaldo de referentes como Magdalena, Sasha Carassi y Massano, y de Paz Soria , que aporta un sonido propio y viene creciendo dentro de la escena local. El cierre de un gran año La fecha llega después de una temporada muy significativa para Club de Amigos, que durante 2026 trajo a la provincia a artistas como Pavel Petrov, Omri y Bart Skils, y agotó entradas con la presentación de MECA el pasado 7 de diciembre. Si querés pasar la noche de Navidad bailando y buscás un plan distinto para este fin de semana en Tucumán, no te quedes afuera: la capacidad es limitada y las entradas se consiguen a través de Passline. Resumen Evento: cierre de temporada 2026 de Club de Amigos Artistas: Adam Sellouk, Brian Gros b2b Martino Stefano, Lucio Lazarte y Paz Soria Fecha: viernes 25 de diciembre de 2026 Horario: de 22 a 6 Lugar: Jack’s London, avenida Benjamín Aráoz 700, San Miguel de Tucumán (open air) Entradas: en Passline. Capacidad limitada Fuente: Agenda El Tucumano (agenda.eltucumano.com/evento/14203/club-amigos)",
+    "highlighted_metadata": {},
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/club-de-amigos-adam-sellouk-jacks-london.png.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Jack's London",
+    "address": "Av. Benjamín Aráoz 700, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Jack%27s+London%2C+Av.+Benjam%C3%ADn+Ar%C3%A1oz+700%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-25",
+        "time_start": "22:00",
+        "time_end": "",
+        "start_datetime": "2026-12-25T22:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-25",
+      "card_time": "22:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El viernes 25 de diciembre de 2026, Club de Amigos cerrará su temporada con un evento open air en Jack’s London, ubicado en avenida Benjamín Aráoz 700, San Miguel de Tucumán. Desde las 22 hasta las 6, se presentará el DJ internacional Adam Sellouk junto a Brian Gros, Martino Stefano, Lucio Lazarte y Paz Soria. Las entradas se consiguen a través de Passline y la capacidad es limitada.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "ac43ddd306aa2bb9310d926f46abf6e21eadf3b522f68dfdfed420dbe48cfd41"
+  },
+  {
+    "id": "48300",
+    "source": "MEC",
+    "title": "26 de Diciembre | Konstantin Sibold abre en Tucumán su gira sudamericana con una noche electrónica en el Palacio de los Deportes",
+    "url": "https://agendatucuman.com.ar/eventos/26-de-diciembre-konstantin-sibold-abre-en-tucuman-su-gira-sudamericana-con-una-noche-electronica-en-el-palacio-de-los-deportes/",
+    "date_start": "2026-12-26",
+    "date_end": "2026-12-26",
+    "time_start": "22:00",
+    "time_end": "",
+    "start_datetime": "2026-12-26T22:00:00-03:00",
+    "end_datetime": "",
+    "description": "La escena electrónica tucumana se prepara para una de las noches más fuertes del verano. Konstantin Sibold , DJ y productor alemán con lanzamientos en sellos de culto del circuito internacional, se presentará el sábado 26 de diciembre en el Palacio de los Deportes del Parque 9 de Julio , en una fecha organizada por Proyecto Aborigen para despedir el 2026 a puro baile. Quién es Konstantin Sibold Originario de Stuttgart, Sibold construyó durante la última década una identidad sonora propia en la que conviven el melodic techno, el house profundo y el indie dance. Sus sets se caracterizan por melodías envolventes, sonidos contundentes y climas hipnóticos, con un recorrido que va armando una verdadera narrativa en la pista. Su trayectoria incluye lanzamientos en sellos como Afterlife, Innervisions, Running Back y Cocoon. Entre sus producciones más reconocidas aparece «Madeleine», además de colaboraciones recientes con Kevin de Vries y Argy. Ese camino lo llevó a tocar en escenarios como Tomorrowland, Printworks y Time Warp, y a participar de residencias en Ibiza. Tucumán, primera parada de su gira sudamericana La visita tiene un condimento especial para la escena local: Tucumán será el punto de partida de su gira de verano por Sudamérica, que luego seguirá por Punta del Este, Mar del Plata y Mendoza. Una señal del crecimiento que viene mostrando la plaza tucumana dentro del mapa electrónico del país. La noche contará además con la participación de Agustín Giri y una puesta en escena pensada para acompañar la intensidad de los sets del artista alemán. Una salida distinta para el fin de semana en Tucumán Si estás buscando qué hacer este fin de semana en Tucumán y te gusta la música electrónica, esta es una cita para agendar. Las entradas ya están disponibles a través de la plataforma Venti: conseguí la tuya con tiempo, armá el grupo y preparate para despedir el año bailando en uno de los escenarios más emblemáticos de la ciudad. Resumen Evento: Konstantin Sibold en Tucumán, presentado por Proyecto Aborigen Artistas: Konstantin Sibold y Agustín Giri Fecha: sábado 26 de diciembre de 2026 Hora: desde las 22 Lugar: Palacio de los Deportes, Parque 9 de Julio (avenida de las Tipas), San Miguel de Tucumán Entradas: a la venta en la plataforma Venti Fuente: Agenda El Tucumano (agenda.eltucumano.com/evento/14202/proyecto-aborigen)",
+    "highlighted_metadata": {},
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/konstantin-sibold-palacio-de-los-deportes-tucuman.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Palacio de los Deportes",
+    "address": "Parque 9 de Julio",
+    "city": "San Miguel de Tucumán",
+    "organizer": "Proyecto Aborigen para despedir el 2026 a puro baile",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Palacio+de+los+Deportes%2C+Parque+9+de+Julio%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-26",
+        "time_start": "22:00",
+        "time_end": "",
+        "start_datetime": "2026-12-26T22:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-26",
+      "card_time": "22:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "El DJ y productor alemán Konstantin Sibold se presentará el sábado 26 de diciembre de 2026 en el Palacio de los Deportes del Parque 9 de Julio para iniciar su gira sudamericana. La noche electrónica, organizada por Proyecto Aborigen, comenzará a las 22 e incluirá la participación de Agustín Giri. Las entradas se encuentran a la venta en la plataforma Venti.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "6be4222abded5003c2706cf328e12c6895540e7e7fd7cad2f5e5b890d70c4528"
+  },
+  {
+    "id": "48302",
+    "source": "MEC",
+    "title": "27 de Diciembre | Estrella Federal presenta «Quimeras» en el Teatro Puerto Libertad",
+    "url": "https://agendatucuman.com.ar/eventos/27-de-diciembre-estrella-federal-presenta-quimeras-en-el-teatro-puerto-libertad/",
+    "date_start": "2026-12-27",
+    "date_end": "2026-12-27",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2026-12-27T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "La danza folklórica tiene una cita especial para cerrar el fin de semana. El domingo 27 de diciembre , a las 21, la compañía Estrella Federal presentará «Quimeras» en el Teatro Puerto Libertad , un espectáculo con dirección de Andrea Sosa . Estrella Federal sube al escenario Estrella Federal es una prestigiosa compañía de danzas folklóricas de Tucumán. En «Quimeras», sus bailarines suben al escenario bajo la dirección de Andrea Sosa, en una función pensada para disfrutar de la danza de nuestra tierra. Un plan para el domingo El Teatro Puerto Libertad, en Las Piedras 1850, será el escenario de esta función que llega en plena semana de fiestas, ideal para quienes buscan qué hacer en familia o con amigos antes de que termine el año. Cómo conseguir las entradas Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas de la compañía. Reservá la tuya con tiempo y acompañá a la danza folklórica tucumana en una noche de escenario. Resumen Espectáculo: «Quimeras», de la compañía de danzas folklóricas Estrella Federal Dirección: Andrea Sosa Fecha: domingo 27 de diciembre de 2026 Hora: 21 Lugar: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: anticipadas a $15.000, con los artistas Fuente: Instagram de Teatro Puerto Libertad (instagram.com/p/Dg69wS8JueK/)",
+    "highlighted_metadata": {},
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/quimeras-estrella-federal-teatro-puerto-libertad.jpg",
+    "price": 15000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "Teatro Puerto Libertad",
+    "address": "Las Piedras 1850, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Teatro"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Puerto+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-27",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2026-12-27T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2026-12-27",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "La compañía Estrella Federal presenta el espectáculo de danza folklórica «Quimeras», dirigido por Andrea Sosa. La función será el domingo 27 de diciembre de 2026, a las 21, en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "47545b7c5ad7192374256db557e18873c47bb8420e99a40e9d5710a01249651b"
   }
 ]
