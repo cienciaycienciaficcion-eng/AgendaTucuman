@@ -1,82 +1,5 @@
 [
   {
-    "id": "48177",
-    "source": "MEC",
-    "title": "19 al 22 de Diciembre | La XIII Feria de Regalos reúne a productores y artesanos tucumanos en el Virla",
-    "url": "https://agendatucuman.com.ar/eventos/19-al-22-de-diciembre-la-xiii-feria-de-regalos-reune-a-productores-y-artesanos-tucumanos-en-el-virla/",
-    "date_start": "2026-12-22",
-    "date_end": "2026-12-22",
-    "time_start": "10:00",
-    "time_end": "22:00",
-    "start_datetime": "2026-12-22T10:00:00-03:00",
-    "end_datetime": "2026-12-22T22:00:00-03:00",
-    "description": "Los regalos de estas fiestas pueden tener sello tucumano. Del sábado 19 al martes 22 de diciembre, de 10 a 22 , el Centro Cultural Virla (25 de Mayo 265) organiza la XIII Feria de Regalos , con entrada libre y gratuita . El talento local en todas las salas Bajo el lema «Celebramos con arte», la feria ocupa todas las salas del Virla con producciones artesanales, objetos originales, obras de arte de autor, diseño, indumentaria, joyería, accesorios, juguetes didácticos y muchas otras propuestas creativas. Regalá productos tucumanos La iniciativa, impulsada por la Secretaría de Extensión Universitaria de la UNT, busca ser un espacio para apoyar a los emprendimientos de la provincia y celebrar el trabajo de productores y artesanos locales, justo en la semana previa a Navidad. Cuatro días para recorrerla Con un horario amplio, de 10 a 22, la feria permite pasar a cualquier hora del día, ya sea en un recreo del trabajo o en una salida del fin de semana. Si todavía te faltan regalos, date una vuelta por el Virla: vas a encontrar opciones únicas y, de paso, apoyás a quienes producen en Tucumán.\n\nQué: XIII Feria de Regalos del Centro Cultural Virla Cuándo: del sábado 19 al martes 22 de diciembre, de 10 a 22 h Dónde: todas las salas del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán Qué vas a encontrar: arte, diseño, objetos, indumentaria, joyería, accesorios y juguetes didácticos Entrada: libre y gratuita Fuente: Instagram del Centro Cultural Virla (@centroculturalvirla)",
-    "highlighted_metadata": {
-      "qué": "XIII Feria de Regalos del Centro Cultural Virla Cuándo: del sábado 19 al martes 22 de diciembre, de 10 a 22 h Dónde: todas las salas del Centro Cultural Virla, 25 de Mayo 265, San Miguel de Tucumán Qué vas a encontrar: arte, diseño, objetos, indumentaria, joyería, accesorios y juguetes didácticos Entrada: libre y gratuita Fuente: Instagram del Centro Cultural Virla (@centroculturalvirla)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/xiii-feria-de-regalos-centro-cultural-virla.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Centro Cultural Virla",
-    "address": "25 de Mayo 265 - San Miguel De Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "la XIII Feria de Regalos , con entrada libre y gratuita",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Virla%2C+25+de+Mayo+265+-+San+Miguel+De+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-22",
-        "time_start": "10:00",
-        "time_end": "22:00",
-        "start_datetime": "2026-12-22T10:00:00-03:00",
-        "end_datetime": "2026-12-22T22:00:00-03:00"
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": true
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-22",
-      "card_time": "10:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "La XIII Feria de Regalos se realiza del sábado 19 al martes 22 de diciembre, de 10 a 22, en el Centro Cultural Virla, ubicado en 25 de Mayo 265, San Miguel de Tucumán. El evento reúne a productores y artesanos locales con propuestas de arte, diseño, indumentaria, joyería y juguetes didácticos. La entrada es libre y gratuita.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "ab231c32246c2983fccb8fb24ebbb56d2ee035c2222384ae928622c1c6c0c6ca"
-  },
-  {
     "id": "48250",
     "source": "MEC",
     "title": "18 al 24 de Diciembre | El Mercado Navideño de Expo Arte Emprende reúne a más de 150 emprendedores en el Hotel Tucumán Center",
@@ -139,7 +62,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-22",
+      "card_date": "2026-12-23",
       "card_time": "10:00",
       "date": "title_day",
       "time": "mec_card",
