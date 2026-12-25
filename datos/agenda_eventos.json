@@ -183,8 +183,7 @@
     "contact_email": [],
     "contact_phone": [],
     "categories": [
-      "Gratis",
-      "Variedades"
+      "Gratis"
     ],
     "tags": [],
     "map_urls": [],
@@ -328,24 +327,19 @@
     "time_end": "",
     "start_datetime": "2026-12-26T18:00:00-03:00",
     "end_datetime": "",
-    "description": "El último fin de semana de 2026 llega con las ferias de la Municipalidad de San Miguel de Tucumán repartidas por la ciudad. El sábado 26 y el domingo 27 de diciembre , los parques Avellaneda, El Provincial y 9 de Julio , la plaza Independencia y el barrio Manantial Sur se llenan de puestos de artesanías, emprendimientos y propuestas gastronómicas, con entrada libre . Sábado 26 de diciembre Parque El Provincial: Feria de Emprendedores, de 18 a 00, en el predio de avenida Roca y Chacabuco. Parque Avellaneda: Feria de Artesanos, de 18 a 00, sobre avenida Mate de Luna y caminería central; y Feria Gourmet, de 18 a 00, sobre calle Asunción. Parque 9 de Julio: Feria Parque 9 de Julio, de 18 a 00, en avenida Soldati al 300. Manantial Sur: Feria Manantial Sur – 2500 Viviendas, de 18 a 22, sobre avenida Palavecino, entre Constitución y Pueyrredón. Domingo 27 de diciembre Plaza Independencia: Feria Paseo Gastronómico, de 17 a 00, sobre 24 de Septiembre al 300; Feria de Emprendedores y Feria Parque 9 de Julio, de 17.30 a 00, en 24 de Septiembre y Laprida. Parque Avellaneda: Feria de Artesanos y Feria Gourmet, de 18 a 00. Manantial Sur: Feria Manantial Sur – 2500 Viviendas, de 18 a 22. Un paseo para despedir el año Las ferias son una buena excusa para salir a caminar cuando baja el sol, comprar algo hecho por manos tucumanas y probar comidas regionales. Si estás pensando qué hacer en Tucumán este fin de semana, elegí la feria que te quede más cerca y acompañá a los emprendedores locales en el cierre de la temporada.\n\nQué: ferias municipales de artesanos, emprendedores y gastronomía Cuándo: sábado 26 y domingo 27 de diciembre, desde las 17 o 18 según la feria Dónde: parques Avellaneda, El Provincial y 9 de Julio, plaza Independencia y Manantial Sur Entrada: libre Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "ferias municipales de artesanos, emprendedores y gastronomía Cuándo: sábado 26 y domingo 27 de diciembre, desde las 17 o 18 según la feria Dónde: parques Avellaneda, El Provincial y 9 de Julio, plaza Independencia y Manantial Sur Entrada: libre Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>El último fin de semana de 2026 llega con las ferias de la Municipalidad de San Miguel de Tucumán repartidas por la ciudad. El <strong>sábado 26 y el domingo 27 de diciembre</strong>, los parques <strong>Avellaneda, El Provincial y 9 de Julio</strong>, la <strong>plaza Independencia</strong> y el barrio <strong>Manantial Sur</strong> se llenan de puestos de artesanías, emprendimientos y propuestas gastronómicas, con <strong>entrada libre</strong>.</p><h2>Sábado 26 de diciembre</h2><ul><li><strong>Parque El Provincial:</strong> Feria de Emprendedores, de 18 a 00, en el predio de avenida Roca y Chacabuco.</li><li><strong>Parque Avellaneda:</strong> Feria de Artesanos, de 18 a 00, sobre avenida Mate de Luna y caminería central; y Feria Gourmet, de 18 a 00, sobre calle Asunción.</li><li><strong>Parque 9 de Julio:</strong> Feria Parque 9 de Julio, de 18 a 00, en avenida Soldati al 300.</li><li><strong>Manantial Sur:</strong> Feria Manantial Sur – 2500 Viviendas, de 18 a 22, sobre avenida Palavecino, entre Constitución y Pueyrredón.</li></ul><h2>Domingo 27 de diciembre</h2><ul><li><strong>Plaza Independencia:</strong> Feria Paseo Gastronómico, de 17 a 00, sobre 24 de Septiembre al 300; Feria de Emprendedores y Feria Parque 9 de Julio, de 17.30 a 00, en 24 de Septiembre y Laprida.</li><li><strong>Parque Avellaneda:</strong> Feria de Artesanos y Feria Gourmet, de 18 a 00.</li><li><strong>Manantial Sur:</strong> Feria Manantial Sur – 2500 Viviendas, de 18 a 22.</li></ul><h2>Un paseo para despedir el año</h2><p>Las ferias son una buena excusa para salir a caminar cuando baja el sol, comprar algo hecho por manos tucumanas y probar comidas regionales. Si estás pensando qué hacer en Tucumán este fin de semana, elegí la feria que te quede más cerca y acompañá a los emprendedores locales en el cierre de la temporada.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> ferias municipales de artesanos, emprendedores y gastronomía</li><li><strong>Cuándo:</strong> sábado 26 y domingo 27 de diciembre, desde las 17 o 18 según la feria</li><li><strong>Dónde:</strong> parques Avellaneda, El Provincial y 9 de Julio, plaza Independencia y Manantial Sur</li><li><strong>Entrada:</strong> libre</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/ferias-municipales-smt-25-27-diciembre.webp",
     "price": null,
     "currency": "",
-    "is_free": true,
+    "is_free": false,
     "location": "Parque Avellaneda",
     "address": "Avenida Mate de Luna y caminería central, San Miguel de Tucumán, Tucumán",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parque+Avellaneda%2C+Avenida+Mate+de+Luna+y+caminer%C3%ADa+central%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
@@ -382,11 +376,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "18:00",
       "date": "title_days",
@@ -396,10 +390,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El sábado 26 y domingo 27 de diciembre se realizan las ferias municipales de artesanos, emprendedores y gastronomía en distintos parques, plazas y barrios de San Miguel de Tucumán. Las actividades se desarrollan por la tarde, con entrada libre. Participan el Parque Avellaneda, Parque El Provincial, Parque 9 de Julio, Plaza Independencia y Manantial Sur.",
+    "summary": "El sábado 26 y domingo 27 de diciembre se realizarán las ferias municipales de artesanos, emprendedores y gastronomía en los parques Avellaneda, El Provincial y 9 de Julio, la plaza Independencia y Manantial Sur. Las actividades se desarrollarán desde las 17 o 18 hasta las 22 o 00 horas según el espacio, con entrada libre. Es una propuesta para despedir el año recorriendo puestos y disfrutando de comidas regionales.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "0c6232d935e14ade48fdb323053449e11e24e2d1f7764fdcf7f2fcac2fefedd1"
+    "summary_source_hash": "f455eaace727f366cc4feeb0af60059ff0fd681c6eb12992a757f3247c4d6224"
   },
   {
     "id": "48323",
@@ -412,24 +406,19 @@
     "time_end": "",
     "start_datetime": "2026-12-26T19:00:00-03:00",
     "end_datetime": "",
-    "description": "Las vacaciones de verano ya tienen uno de sus planes favoritos para los más chicos. El sábado 26 y el domingo 27 de diciembre , con salidas a las 19 y a las 20 , el Autobús de la Aventura realiza paseos gratuitos desde la parada del Bus Turístico SMT, frente a la plaza Independencia . Diversión sobre ruedas Se trata de una propuesta impulsada por la Dirección de Niñez y Juventud de la Municipalidad de San Miguel de Tucumán, pensada para que chicos y grandes compartan momentos de diversión durante las vacaciones, recorriendo la ciudad a bordo de un colorido autobús. Cómo conseguir un lugar Las inscripciones se reciben de manera presencial en el lugar, desde las 18.40, por orden de llegada. La partida es desde la parada del Bus Turístico SMT, en calle Laprida primera cuadra, frente a la plaza Independencia. La actividad se suspende en caso de lluvia. Un plan para las vacaciones Si estás buscando qué hacer en Tucumán con los chicos este fin de semana, acercate temprano para asegurar tu asiento. Y al bajar, el domingo podés quedarte en la plaza para recorrer las ferias y disfrutar del concierto de la Banda de Música Municipal.\n\nQué: paseos gratuitos del Autobús de la Aventura Cuándo: sábado 26 y domingo 27 de diciembre, salidas a las 19 y a las 20 Dónde: parada del Bus Turístico SMT, Laprida primera cuadra, frente a plaza Independencia Inscripción: presencial desde las 18.40, por orden de llegada Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "paseos gratuitos del Autobús de la Aventura Cuándo: sábado 26 y domingo 27 de diciembre, salidas a las 19 y a las 20 Dónde: parada del Bus Turístico SMT, Laprida primera cuadra, frente a plaza Independencia Inscripción: presencial desde las 18.40, por orden de llegada Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>Las vacaciones de verano ya tienen uno de sus planes favoritos para los más chicos. El <strong>sábado 26 y el domingo 27 de diciembre</strong>, con salidas a las <strong>19 y a las 20</strong>, el <strong>Autobús de la Aventura</strong> realiza <strong>paseos gratuitos</strong> desde la parada del Bus Turístico SMT, frente a la <strong>plaza Independencia</strong>.</p><h2>Diversión sobre ruedas</h2><p>Se trata de una propuesta impulsada por la Dirección de Niñez y Juventud de la Municipalidad de San Miguel de Tucumán, pensada para que chicos y grandes compartan momentos de diversión durante las vacaciones, recorriendo la ciudad a bordo de un colorido autobús.</p><h2>Cómo conseguir un lugar</h2><p>Las inscripciones se reciben de manera presencial en el lugar, desde las 18.40, por orden de llegada. La partida es desde la parada del Bus Turístico SMT, en calle Laprida primera cuadra, frente a la plaza Independencia. La actividad se suspende en caso de lluvia.</p><h2>Un plan para las vacaciones</h2><p>Si estás buscando qué hacer en Tucumán con los chicos este fin de semana, acercate temprano para asegurar tu asiento. Y al bajar, el domingo podés quedarte en la plaza para recorrer las ferias y disfrutar del concierto de la Banda de Música Municipal.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> paseos gratuitos del Autobús de la Aventura</li><li><strong>Cuándo:</strong> sábado 26 y domingo 27 de diciembre, salidas a las 19 y a las 20</li><li><strong>Dónde:</strong> parada del Bus Turístico SMT, Laprida primera cuadra, frente a plaza Independencia</li><li><strong>Inscripción:</strong> presencial desde las 18.40, por orden de llegada</li><li><strong>Importante:</strong> se suspende por lluvia</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/01/Autobus.webp",
     "price": null,
     "currency": "",
-    "is_free": true,
+    "is_free": false,
     "location": "Parada del Bus Turístico SMT - Plaza Independencia",
     "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
@@ -466,11 +455,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "19:00",
       "date": "title_days",
@@ -480,10 +469,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El Autobús de la Aventura ofrece paseos gratuitos para toda la familia los días 26 y 27 de diciembre, con salidas a las 19 y a las 20. La partida es desde la parada del Bus Turístico SMT, frente a la plaza Independencia, en Laprida 50. Las inscripciones son presenciales por orden de llegada desde las 18.40 y la actividad se suspende por lluvia.",
+    "summary": "El Autobús de la Aventura ofrece paseos gratuitos por la ciudad para toda la familia. Las salidas serán el sábado 26 y domingo 27 de diciembre a las 19 y 20 horas desde la parada del Bus Turístico SMT, frente a la plaza Independencia. La inscripción es presencial por orden de llegada desde las 18:40 y la actividad se suspende por lluvia.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "ab6b7315d1548a41085319a376c071651346f572f869f4bdec199b271bcae581"
+    "summary_source_hash": "4070518876fd532d6ede19d17d602fcd864273d1bbe18bbb807fd6bd94931f53"
   },
   {
     "id": "48321",
@@ -496,24 +485,19 @@
     "time_end": "",
     "start_datetime": "2026-12-26T20:00:00-03:00",
     "end_datetime": "",
-    "description": "Historia, arquitectura y leyendas tucumanas en un recorrido diferente. El sábado 26 de diciembre a las 20 , el Cementerio del Oeste (Asunción 150) abre sus puertas para una nueva edición de sus visitas guiadas nocturnas , con entrada libre y gratuita y sin inscripción previa. Un patrimonio para redescubrir La propuesta de la Municipalidad de San Miguel de Tucumán invita a recorrer uno de los espacios con mayor valor histórico y arquitectónico de la ciudad. Mausoleos, bóvedas y esculturas cuentan la historia de familias y personajes que marcaron la vida de la provincia, y la luz de la noche le suma un clima especial a la caminata. Sin inscripción previa No hace falta anotarse: alcanza con acercarse a la entrada de calle Asunción 150 un poco antes del horario de inicio. Conviene llevar calzado cómodo y, si querés, una linterna o el celular para iluminar algunos rincones del recorrido. Una salida distinta para el sábado Si buscás qué hacer en Tucumán con un plan fuera de lo común, esta visita nocturna es una gran opción para compartir con amigos o en familia, mientras aprendés sobre el patrimonio de la ciudad.\n\nQué: visitas guiadas nocturnas al Cementerio del Oeste Cuándo: sábado 26 de diciembre, 20 h Dónde: Cementerio del Oeste, Asunción 150, San Miguel de Tucumán Entrada: libre y gratuita, sin inscripción previa Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "visitas guiadas nocturnas al Cementerio del Oeste Cuándo: sábado 26 de diciembre, 20 h Dónde: Cementerio del Oeste, Asunción 150, San Miguel de Tucumán Entrada: libre y gratuita, sin inscripción previa Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>Historia, arquitectura y leyendas tucumanas en un recorrido diferente. El <strong>sábado 26 de diciembre a las 20</strong>, el <strong>Cementerio del Oeste</strong> (Asunción 150) abre sus puertas para una nueva edición de sus <strong>visitas guiadas nocturnas</strong>, con <strong>entrada libre y gratuita</strong> y sin inscripción previa.</p><h2>Un patrimonio para redescubrir</h2><p>La propuesta de la Municipalidad de San Miguel de Tucumán invita a recorrer uno de los espacios con mayor valor histórico y arquitectónico de la ciudad. Mausoleos, bóvedas y esculturas cuentan la historia de familias y personajes que marcaron la vida de la provincia, y la luz de la noche le suma un clima especial a la caminata.</p><h2>Sin inscripción previa</h2><p>No hace falta anotarse: alcanza con acercarse a la entrada de calle Asunción 150 un poco antes del horario de inicio. Conviene llevar calzado cómodo y, si querés, una linterna o el celular para iluminar algunos rincones del recorrido.</p><h2>Una salida distinta para el sábado</h2><p>Si buscás qué hacer en Tucumán con un plan fuera de lo común, esta visita nocturna es una gran opción para compartir con amigos o en familia, mientras aprendés sobre el patrimonio de la ciudad.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> visitas guiadas nocturnas al Cementerio del Oeste</li><li><strong>Cuándo:</strong> sábado 26 de diciembre, 20 h</li><li><strong>Dónde:</strong> Cementerio del Oeste, Asunción 150, San Miguel de Tucumán</li><li><strong>Entrada:</strong> libre y gratuita, sin inscripción previa</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/cementerio-del-oeste-visita-nocturna-1-scaled.jpg",
     "price": null,
     "currency": "",
-    "is_free": true,
+    "is_free": false,
     "location": "Cementerio del Oeste",
     "address": "Asunción 150, San Miguel de Tucumán, Tucumán, Argentina",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Cementerio+del+Oeste%2C+Asunci%C3%B3n+150%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n%2C+Argentina",
@@ -543,11 +527,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "20:00",
       "date": "title_day",
@@ -557,10 +541,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El sábado 26 de diciembre a las 20 h se realizarán visitas guiadas nocturnas en el Cementerio del Oeste, ubicado en Asunción 150, San Miguel de Tucumán. El recorrido permite descubrir la historia, la arquitectura y las leyendas del lugar. La entrada es libre y gratuita, sin inscripción previa. Se recomienda llevar calzado cómodo y linterna.",
+    "summary": "El sábado 26 de diciembre a las 20 h se realizarán visitas guiadas nocturnas gratuitas en el Cementerio del Oeste, ubicado en Asunción 150, San Miguel de Tucumán. La actividad no requiere inscripción previa y propone un recorrido para descubrir la historia, arquitectura y leyendas del lugar. Se recomienda asistir con calzado cómodo y linterna.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "0a63ddcf4cac467a2a2a2831e197daee2ec5325d3ed4d8b7b450d4a07d45d8a2"
+    "summary_source_hash": "165861836749d8925050dedffa07ee40aa94122546ff315b7bcaf6e99a678109"
   },
   {
     "id": "48318",
@@ -573,24 +557,19 @@
     "time_end": "",
     "start_datetime": "2026-12-26T20:00:00-03:00",
     "end_datetime": "",
-    "description": "San Miguel de Tucumán se ve distinta cuando cae la noche. El sábado 26 de diciembre a las 20 , el Bus Turístico SMT realiza su recorrido nocturno «Las luces de mi ciudad» , con salida desde la plaza Independencia , por calle Laprida primera cuadra. La actividad es gratuita . La ciudad iluminada El paseo propone descubrir la capital de una manera diferente, recorriendo sus principales espacios y edificios con la iluminación nocturna como protagonista. Es una salida ideal para quienes visitan Tucumán en estas Fiestas y también para los tucumanos que quieren redescubrir su ciudad. Cómo inscribirse Para participar hay que anotarse a través del formulario de inscripción del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también está la grilla completa de salidas. La actividad se suspende en caso de lluvias fuertes. Un plan nocturno para el sábado Si estás armando tu lista de qué hacer en Tucumán el sábado a la noche, este recorrido es una opción gratuita, cómoda y para toda la familia. Inscribite con tiempo, porque los lugares son limitados.\n\nQué: «Las luces de mi ciudad», recorrido nocturno del Bus Turístico SMT Cuándo: sábado 26 de diciembre, 20 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: gratuita, por el formulario del Bus Turístico SMT Importante: se suspende por lluvias fuertes Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "«Las luces de mi ciudad», recorrido nocturno del Bus Turístico SMT Cuándo: sábado 26 de diciembre, 20 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: gratuita, por el formulario del Bus Turístico SMT Importante: se suspende por lluvias fuertes Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>San Miguel de Tucumán se ve distinta cuando cae la noche. El <strong>sábado 26 de diciembre a las 20</strong>, el <strong>Bus Turístico SMT</strong> realiza su recorrido nocturno <strong>«Las luces de mi ciudad»</strong>, con salida desde la <strong>plaza Independencia</strong>, por calle Laprida primera cuadra. La actividad es <strong>gratuita</strong>.</p><h2>La ciudad iluminada</h2><p>El paseo propone descubrir la capital de una manera diferente, recorriendo sus principales espacios y edificios con la iluminación nocturna como protagonista. Es una salida ideal para quienes visitan Tucumán en estas Fiestas y también para los tucumanos que quieren redescubrir su ciudad.</p><h2>Cómo inscribirse</h2><p>Para participar hay que anotarse a través del formulario de inscripción del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también está la grilla completa de salidas. La actividad se suspende en caso de lluvias fuertes.</p><h2>Un plan nocturno para el sábado</h2><p>Si estás armando tu lista de qué hacer en Tucumán el sábado a la noche, este recorrido es una opción gratuita, cómoda y para toda la familia. Inscribite con tiempo, porque los lugares son limitados.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> «Las luces de mi ciudad», recorrido nocturno del Bus Turístico SMT</li><li><strong>Cuándo:</strong> sábado 26 de diciembre, 20 h</li><li><strong>Dónde:</strong> salida desde plaza Independencia, Laprida primera cuadra</li><li><strong>Inscripción:</strong> gratuita, por el formulario del Bus Turístico SMT</li><li><strong>Importante:</strong> se suspende por lluvias fuertes</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/las-luces-de-mi-ciudad-bus-nocturno.jpg",
     "price": null,
     "currency": "",
-    "is_free": true,
+    "is_free": false,
     "location": "Parada del Bus Turístico SMT - Plaza Independencia",
     "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
@@ -620,11 +599,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "20:00",
       "date": "title_day",
@@ -634,10 +613,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El sábado 26 de diciembre a las 20 h se realizará el recorrido nocturno Las luces de mi ciudad a bordo del Bus Turístico SMT. La salida será desde la plaza Independencia, en Laprida 50. La actividad es gratuita con inscripción previa y cupos limitados, y se suspende por lluvias fuertes.",
+    "summary": "El Bus Turístico SMT realiza el recorrido nocturno Las luces de mi ciudad para descubrir la capital iluminada. La salida es el sábado 26 de diciembre a las 20 h desde la plaza Independencia, en Laprida 50. La actividad es gratuita con inscripción previa en el formulario oficial y cupos limitados, y se suspende por lluvias fuertes.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "8116678f3714329ff03a8cdf2463e96863fba5354d052461cba6df52e5382700"
+    "summary_source_hash": "8bc8dec71ab556d6a1c65a29b41961e55011cb21865bbd4c9d594a914dea6b0f"
   },
   {
     "id": "48300",
@@ -650,7 +629,7 @@
     "time_end": "",
     "start_datetime": "2026-12-26T22:00:00-03:00",
     "end_datetime": "",
-    "description": "La escena electrónica tucumana se prepara para una de las noches más fuertes del verano. Konstantin Sibold , DJ y productor alemán con lanzamientos en sellos de culto del circuito internacional, se presentará el sábado 26 de diciembre en el Palacio de los Deportes del Parque 9 de Julio , en una fecha organizada por Proyecto Aborigen para despedir el 2026 a puro baile. Quién es Konstantin Sibold Originario de Stuttgart, Sibold construyó durante la última década una identidad sonora propia en la que conviven el melodic techno, el house profundo y el indie dance. Sus sets se caracterizan por melodías envolventes, sonidos contundentes y climas hipnóticos, con un recorrido que va armando una verdadera narrativa en la pista. Su trayectoria incluye lanzamientos en sellos como Afterlife, Innervisions, Running Back y Cocoon. Entre sus producciones más reconocidas aparece «Madeleine», además de colaboraciones recientes con Kevin de Vries y Argy. Ese camino lo llevó a tocar en escenarios como Tomorrowland, Printworks y Time Warp, y a participar de residencias en Ibiza. Tucumán, primera parada de su gira sudamericana La visita tiene un condimento especial para la escena local: Tucumán será el punto de partida de su gira de verano por Sudamérica, que luego seguirá por Punta del Este, Mar del Plata y Mendoza. Una señal del crecimiento que viene mostrando la plaza tucumana dentro del mapa electrónico del país. La noche contará además con la participación de Agustín Giri y una puesta en escena pensada para acompañar la intensidad de los sets del artista alemán. Una salida distinta para el fin de semana en Tucumán Si estás buscando qué hacer este fin de semana en Tucumán y te gusta la música electrónica, esta es una cita para agendar. Las entradas ya están disponibles a través de la plataforma Venti: conseguí la tuya con tiempo, armá el grupo y preparate para despedir el año bailando en uno de los escenarios más emblemáticos de la ciudad. Resumen Evento: Konstantin Sibold en Tucumán, presentado por Proyecto Aborigen Artistas: Konstantin Sibold y Agustín Giri Fecha: sábado 26 de diciembre de 2026 Hora: desde las 22 Lugar: Palacio de los Deportes, Parque 9 de Julio (avenida de las Tipas), San Miguel de Tucumán Entradas: a la venta en la plataforma Venti Fuente: Agenda El Tucumano (agenda.eltucumano.com/evento/14202/proyecto-aborigen)",
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>La escena electrónica tucumana se prepara para una de las noches más fuertes del verano. <strong>Konstantin Sibold</strong>, DJ y productor alemán con lanzamientos en sellos de culto del circuito internacional, se presentará el <strong>sábado 26 de diciembre</strong> en el <strong>Palacio de los Deportes del Parque 9 de Julio</strong>, en una fecha organizada por <strong>Proyecto Aborigen</strong> para despedir el 2026 a puro baile.</p><h2>Quién es Konstantin Sibold</h2><p>Originario de Stuttgart, Sibold construyó durante la última década una identidad sonora propia en la que conviven el melodic techno, el house profundo y el indie dance. Sus sets se caracterizan por melodías envolventes, sonidos contundentes y climas hipnóticos, con un recorrido que va armando una verdadera narrativa en la pista.</p><p>Su trayectoria incluye lanzamientos en sellos como Afterlife, Innervisions, Running Back y Cocoon. Entre sus producciones más reconocidas aparece «Madeleine», además de colaboraciones recientes con Kevin de Vries y Argy. Ese camino lo llevó a tocar en escenarios como Tomorrowland, Printworks y Time Warp, y a participar de residencias en Ibiza.</p><h2>Tucumán, primera parada de su gira sudamericana</h2><p>La visita tiene un condimento especial para la escena local: Tucumán será el punto de partida de su gira de verano por Sudamérica, que luego seguirá por Punta del Este, Mar del Plata y Mendoza. Una señal del crecimiento que viene mostrando la plaza tucumana dentro del mapa electrónico del país.</p><p>La noche contará además con la participación de <strong>Agustín Giri</strong> y una puesta en escena pensada para acompañar la intensidad de los sets del artista alemán.</p><h2>Una salida distinta para el fin de semana en Tucumán</h2><p>Si estás buscando qué hacer este fin de semana en Tucumán y te gusta la música electrónica, esta es una cita para agendar. Las entradas ya están disponibles a través de la plataforma Venti: conseguí la tuya con tiempo, armá el grupo y preparate para despedir el año bailando en uno de los escenarios más emblemáticos de la ciudad.</p><h2>Resumen</h2><ul><li><strong>Evento:</strong> Konstantin Sibold en Tucumán, presentado por Proyecto Aborigen</li><li><strong>Artistas:</strong> Konstantin Sibold y Agustín Giri</li><li><strong>Fecha:</strong> sábado 26 de diciembre de 2026</li><li><strong>Hora:</strong> desde las 22</li><li><strong>Lugar:</strong> Palacio de los Deportes, Parque 9 de Julio (avenida de las Tipas), San Miguel de Tucumán</li><li><strong>Entradas:</strong> a la venta en la plataforma Venti</li></ul><p><em>Fuente: Agenda El Tucumano (agenda.eltucumano.com/evento/14202/proyecto-aborigen)</em></p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/konstantin-sibold-palacio-de-los-deportes-tucuman.jpg",
     "price": null,
@@ -658,16 +637,14 @@
     "is_free": false,
     "location": "Palacio de los Deportes",
     "address": "Parque 9 de Julio",
-    "city": "San Miguel de Tucumán",
+    "city": "",
     "organizer": "Proyecto Aborigen para despedir el 2026 a puro baile",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Palacio+de+los+Deportes%2C+Parque+9+de+Julio%2C+San+Miguel+de+Tucum%C3%A1n",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Palacio+de+los+Deportes%2C+Parque+9+de+Julio%2C+Tucum%C3%A1n%2C+Argentina",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -694,11 +671,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "22:00",
       "date": "title_day",
@@ -708,7 +685,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El DJ y productor alemán Konstantin Sibold se presentará el sábado 26 de diciembre de 2026 en el Palacio de los Deportes del Parque 9 de Julio para iniciar su gira sudamericana. La noche electrónica, organizada por Proyecto Aborigen, comenzará a las 22 e incluirá la participación de Agustín Giri. Las entradas se encuentran a la venta en la plataforma Venti.",
+    "summary": "El DJ y productor alemán Konstantin Sibold iniciará su gira sudamericana en Tucumán con una noche de música electrónica. El evento se realizará el sábado 26 de diciembre de 2026, desde las 22 horas, en el Palacio de los Deportes del Parque 9 de Julio, con la participación de Agustín Giri. Las entradas se encuentran a la venta en la plataforma Venti.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "6be4222abded5003c2706cf328e12c6895540e7e7fd7cad2f5e5b890d70c4528"
@@ -724,10 +701,8 @@
     "time_end": "",
     "start_datetime": "2026-12-26T22:00:00-03:00",
     "end_datetime": "",
-    "description": "El folclore tucumano se prepara para el gran festival del verano y la peña La Escondida le pone fecha a la previa. El sábado 26 de diciembre , desde las 22 , la casa de calle Miguel Lillo 234 propone una Noche Pre Cosquín con los artistas que representarán a Tucumán en el certamen. Una noche a puro folclore La propuesta reúne a los solistas y grupos tucumanos que competirán en el Pre Cosquín, en una velada pensada para escucharlos de cerca y acompañarlos antes de su paso por el escenario cordobés. Música en vivo, baile, comida y el clima de peña que caracteriza a La Escondida, con la promesa de «una noche llena de folclore, música, alegría y sobre todo amistad». Cerrado por Navidad, abierto el sábado Tené en cuenta que la peña permanece cerrada el jueves 24 y el viernes 25 de diciembre por las Fiestas, así que el sábado es la gran cita del fin de semana. Para consultar por reservas y valores de entrada, lo mejor es comunicarse directamente con la peña a través de sus redes sociales. El plan folclórico del finde Si buscás qué hacer en Tucumán el sábado a la noche y te gusta la música de raíz, esta es una oportunidad ideal para bancar a los artistas locales y disfrutar de una peña con todas las letras. Armá la mesa con amigos y prepará el pañuelo para la zamba.\n\nQué: Noche Pre Cosquín, con los artistas que representarán a Tucumán en el certamen Cuándo: sábado 26 de diciembre, desde las 22 Dónde: Peña La Escondida, Miguel Lillo 234, San Miguel de Tucumán Importante: la peña está cerrada el jueves 24 y el viernes 25 Reservas: consultar en las redes de La Escondida Fuente: Peña La Escondida (Instagram @laescondida.tucuman)",
-    "highlighted_metadata": {
-      "qué": "Noche Pre Cosquín, con los artistas que representarán a Tucumán en el certamen Cuándo: sábado 26 de diciembre, desde las 22 Dónde: Peña La Escondida, Miguel Lillo 234, San Miguel de Tucumán Importante: la peña está cerrada el jueves 24 y el viernes 25 Reservas: consultar en las redes de La Escondida Fuente: Peña La Escondida (Instagram @laescondida.tucuman)"
-    },
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>El folclore tucumano se prepara para el gran festival del verano y la peña <strong>La Escondida</strong> le pone fecha a la previa. El <strong>sábado 26 de diciembre</strong>, desde las <strong>22</strong>, la casa de calle Miguel Lillo 234 propone una <strong>Noche Pre Cosquín</strong> con los artistas que representarán a Tucumán en el certamen.</p><h2>Una noche a puro folclore</h2><p>La propuesta reúne a los solistas y grupos tucumanos que competirán en el Pre Cosquín, en una velada pensada para escucharlos de cerca y acompañarlos antes de su paso por el escenario cordobés. Música en vivo, baile, comida y el clima de peña que caracteriza a La Escondida, con la promesa de «una noche llena de folclore, música, alegría y sobre todo amistad».</p><h2>Cerrado por Navidad, abierto el sábado</h2><p>Tené en cuenta que la peña permanece cerrada el jueves 24 y el viernes 25 de diciembre por las Fiestas, así que el sábado es la gran cita del fin de semana. Para consultar por reservas y valores de entrada, lo mejor es comunicarse directamente con la peña a través de sus redes sociales.</p><h2>El plan folclórico del finde</h2><p>Si buscás qué hacer en Tucumán el sábado a la noche y te gusta la música de raíz, esta es una oportunidad ideal para bancar a los artistas locales y disfrutar de una peña con todas las letras. Armá la mesa con amigos y prepará el pañuelo para la zamba.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> Noche Pre Cosquín, con los artistas que representarán a Tucumán en el certamen</li><li><strong>Cuándo:</strong> sábado 26 de diciembre, desde las 22</li><li><strong>Dónde:</strong> Peña La Escondida, Miguel Lillo 234, San Miguel de Tucumán</li><li><strong>Importante:</strong> la peña está cerrada el jueves 24 y el viernes 25</li><li><strong>Reservas:</strong> consultar en las redes de La Escondida</li></ul><p>Fuente: Peña La Escondida (Instagram @laescondida.tucuman)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/noche-pre-cosquin-la-escondida.jpg",
     "price": null,
     "currency": "",
@@ -738,9 +713,7 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+La+Escondida%2C+Miguel+Lillo+234%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -770,11 +743,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "22:00",
       "date": "title_day",
@@ -784,10 +757,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "La peña La Escondida presenta la Noche Pre Cosquín con los artistas que representarán a Tucumán en el certamen nacional. La cita es el sábado 26 de diciembre desde las 22 en Miguel Lillo 234, San Miguel de Tucumán. Se puede consultar por reservas y precios de entradas a través de las redes sociales de la peña.",
+    "summary": "El sábado 26 de diciembre a las 22 se realizará la Noche Pre Cosquín en la Peña La Escondida, ubicada en Miguel Lillo 234, San Miguel de Tucumán. El evento reunirá a los artistas locales que representarán a la provincia en el certamen nacional con música en vivo y baile. Las reservas y el valor de las entradas se deben consultar en las redes sociales de la peña.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "11c5015e68637e81947e2bf52c35ba6abde524a678430d7147ce9158ae9d5c6d"
+    "summary_source_hash": "9f70e507e26d79f770b8470987b44507dad8e6e97f21aca8ef68d11c9cd9f8f3"
   },
   {
     "id": "48320",
@@ -800,10 +773,8 @@
     "time_end": "",
     "start_datetime": "2026-12-27T18:00:00-03:00",
     "end_datetime": "",
-    "description": "El domingo por la tarde tiene un paseo guiado para conocer lo mejor de la capital. El domingo 27 de diciembre a las 18 , el Bus Turístico SMT realiza su City Tour por lugares notables de San Miguel de Tucumán, con salida desde la plaza Independencia y una parada especial en el Cementerio del Oeste . Los puntos más emblemáticos Se trata de un recorrido guiado que pasa por los sitios más representativos de la ciudad, con explicaciones sobre su historia y su valor patrimonial. El paseo incluye una visita al Cementerio del Oeste, uno de los espacios con mayor riqueza histórica y arquitectónica de Tucumán. Cómo participar La inscripción se realiza a través del formulario del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también está disponible la grilla de horarios de todas las salidas. La partida es desde la parada del Bus Turístico, en calle Laprida primera cuadra, frente a la plaza Independencia. Una tarde para redescubrir la ciudad Si te preguntás qué hacer en Tucumán el domingo, este City Tour combina paseo, historia y patrimonio en un mismo plan. Y al regresar, la plaza Independencia te espera con las ferias municipales y el concierto de la Banda de Música Municipal a las 19.\n\nQué: City Tour por lugares notables, con visita al Cementerio del Oeste Cuándo: domingo 27 de diciembre, 18 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "City Tour por lugares notables, con visita al Cementerio del Oeste Cuándo: domingo 27 de diciembre, 18 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>El domingo por la tarde tiene un paseo guiado para conocer lo mejor de la capital. El <strong>domingo 27 de diciembre a las 18</strong>, el <strong>Bus Turístico SMT</strong> realiza su <strong>City Tour por lugares notables</strong> de San Miguel de Tucumán, con salida desde la <strong>plaza Independencia</strong> y una parada especial en el <strong>Cementerio del Oeste</strong>.</p><h2>Los puntos más emblemáticos</h2><p>Se trata de un recorrido guiado que pasa por los sitios más representativos de la ciudad, con explicaciones sobre su historia y su valor patrimonial. El paseo incluye una visita al Cementerio del Oeste, uno de los espacios con mayor riqueza histórica y arquitectónica de Tucumán.</p><h2>Cómo participar</h2><p>La inscripción se realiza a través del formulario del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también está disponible la grilla de horarios de todas las salidas. La partida es desde la parada del Bus Turístico, en calle Laprida primera cuadra, frente a la plaza Independencia.</p><h2>Una tarde para redescubrir la ciudad</h2><p>Si te preguntás qué hacer en Tucumán el domingo, este City Tour combina paseo, historia y patrimonio en un mismo plan. Y al regresar, la plaza Independencia te espera con las ferias municipales y el concierto de la Banda de Música Municipal a las 19.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> City Tour por lugares notables, con visita al Cementerio del Oeste</li><li><strong>Cuándo:</strong> domingo 27 de diciembre, 18 h</li><li><strong>Dónde:</strong> salida desde plaza Independencia, Laprida primera cuadra</li><li><strong>Inscripción:</strong> por el formulario del Bus Turístico SMT</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/city-tour-cementerio-del-oeste.jpg",
     "price": null,
     "currency": "",
@@ -814,9 +785,7 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
@@ -846,11 +815,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-27",
       "card_time": "18:00",
       "date": "title_day",
@@ -860,10 +829,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 27 de diciembre a las 18 h se realiza el City Tour del Bus Turístico SMT, un paseo guiado por los lugares más notables de San Miguel de Tucumán que incluye una visita al Cementerio del Oeste. La salida es desde la parada ubicada en Laprida 50, frente a la plaza Independencia. La participación requiere inscripción previa a través del formulario oficial del Bus Turístico de la Municipalidad.",
+    "summary": "El domingo 27 de diciembre a las 18 h se realizará un City Tour guiado en el Bus Turístico SMT para recorrer los lugares notables de San Miguel de Tucumán, incluyendo una visita al Cementerio del Oeste. La salida será desde la parada ubicada en Laprida 50, frente a la plaza Independencia. La inscripción previa debe realizarse a través del formulario oficial del Bus Turístico de la Municipalidad.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "6e91b41a956d548e6f93c03482bd11e40724009c464ed5acad8d57db48d0fd27"
+    "summary_source_hash": "b903061c126caa38fbf45774d570062cfe73bffe846afe578f677a9e9e8467d6"
   },
   {
     "id": "48317",
@@ -876,27 +845,22 @@
     "time_end": "",
     "start_datetime": "2026-12-27T19:00:00-03:00",
     "end_datetime": "",
-    "description": "La música vuelve a sonar en el corazón de la ciudad para despedir el año. El domingo 27 de diciembre a las 19 , la Banda de Música Municipal «Maestro Luzbel Giacobbe» brinda un concierto gratuito en la plaza Independencia , una de las propuestas destacadas de la agenda municipal para el último fin de semana de 2026. La banda de la ciudad, al aire libre La formación municipal es una de las agrupaciones con más historia de San Miguel de Tucumán y suele acompañar las fechas importantes de la capital. Esta vez sale a la plaza para compartir su repertorio con vecinos y visitantes, en un concierto abierto a todo público. Un domingo con música y feria El concierto coincide con las ferias municipales que se instalan ese mismo día en la plaza Independencia, con paseo gastronómico y puestos de emprendedores desde las 17 y las 17.30. Así que se puede armar un plan completo: recorrer los puestos, comer algo y quedarse a escuchar a la banda. La actividad se suspende en caso de lluvia. El cierre ideal del finde Si estás buscando qué hacer en Tucumán el domingo a la tarde, esta es una propuesta gratuita y para toda la familia. Llevá a los chicos, acercá una silla o buscá un banco a la sombra de los naranjos y disfrutá del concierto.\n\nQué: concierto de la Banda de Música Municipal «Maestro Luzbel Giacobbe» Cuándo: domingo 27 de diciembre, 19 h Dónde: plaza Independencia, San Miguel de Tucumán Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "concierto de la Banda de Música Municipal «Maestro Luzbel Giacobbe» Cuándo: domingo 27 de diciembre, 19 h Dónde: plaza Independencia, San Miguel de Tucumán Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>La música vuelve a sonar en el corazón de la ciudad para despedir el año. El <strong>domingo 27 de diciembre a las 19</strong>, la <strong>Banda de Música Municipal «Maestro Luzbel Giacobbe»</strong> brinda un <strong>concierto gratuito</strong> en la <strong>plaza Independencia</strong>, una de las propuestas destacadas de la agenda municipal para el último fin de semana de 2026.</p><h2>La banda de la ciudad, al aire libre</h2><p>La formación municipal es una de las agrupaciones con más historia de San Miguel de Tucumán y suele acompañar las fechas importantes de la capital. Esta vez sale a la plaza para compartir su repertorio con vecinos y visitantes, en un concierto abierto a todo público.</p><h2>Un domingo con música y feria</h2><p>El concierto coincide con las ferias municipales que se instalan ese mismo día en la plaza Independencia, con paseo gastronómico y puestos de emprendedores desde las 17 y las 17.30. Así que se puede armar un plan completo: recorrer los puestos, comer algo y quedarse a escuchar a la banda. La actividad se suspende en caso de lluvia.</p><h2>El cierre ideal del finde</h2><p>Si estás buscando qué hacer en Tucumán el domingo a la tarde, esta es una propuesta gratuita y para toda la familia. Llevá a los chicos, acercá una silla o buscá un banco a la sombra de los naranjos y disfrutá del concierto.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> concierto de la Banda de Música Municipal «Maestro Luzbel Giacobbe»</li><li><strong>Cuándo:</strong> domingo 27 de diciembre, 19 h</li><li><strong>Dónde:</strong> plaza Independencia, San Miguel de Tucumán</li><li><strong>Entrada:</strong> libre y gratuita</li><li><strong>Importante:</strong> se suspende por lluvia</li></ul><p>Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/banda-de-musica-municipal-plaza-independencia.jpg",
     "price": null,
     "currency": "",
-    "is_free": true,
+    "is_free": false,
     "location": "Plaza Independencia",
     "address": "Laprida 50",
-    "city": "San Miguel de Tucumán",
+    "city": "",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Musica"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Independencia%2C+Laprida+50%2C+Tucum%C3%A1n%2C+Argentina",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -923,11 +887,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-27",
       "card_time": "19:00",
       "date": "title_day",
@@ -937,10 +901,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "La Banda de Música Municipal «Maestro Luzbel Giacobbe» ofrecerá un concierto gratuito al aire libre para despedir el año. La cita es el domingo 27 de diciembre a las 19 h en la plaza Independencia, ubicada en Laprida 50. La entrada es libre y la actividad se suspende en caso de lluvia.",
+    "summary": "La Banda de Música Municipal «Maestro Luzbel Giacobbe» ofrecerá un concierto gratuito al aire libre para despedir el año. La cita es el domingo 27 de diciembre a las 19 h en la plaza Independencia (Laprida 50), en el marco de las ferias municipales con paseo gastronómico y emprendedores. La entrada es libre y la actividad se suspende en caso de lluvia.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "e56143beca77811749d05936cc35909554b233a8daa0496ff1ee905747f2cd27"
+    "summary_source_hash": "5969c564d06bab363248c801a8da19b76a11f2df10fe888f494c56ffa875679a"
   },
   {
     "id": "48313",
@@ -1107,11 +1071,11 @@
     "time_end": "",
     "start_datetime": "2026-12-27T21:00:00-03:00",
     "end_datetime": "",
-    "description": "La danza folklórica tiene una cita especial para cerrar el fin de semana. El domingo 27 de diciembre , a las 21, la compañía Estrella Federal presentará «Quimeras» en el Teatro Puerto Libertad , un espectáculo con dirección de Andrea Sosa . Estrella Federal sube al escenario Estrella Federal es una prestigiosa compañía de danzas folklóricas de Tucumán. En «Quimeras», sus bailarines suben al escenario bajo la dirección de Andrea Sosa, en una función pensada para disfrutar de la danza de nuestra tierra. Un plan para el domingo El Teatro Puerto Libertad, en Las Piedras 1850, será el escenario de esta función que llega en plena semana de fiestas, ideal para quienes buscan qué hacer en familia o con amigos antes de que termine el año. Cómo conseguir las entradas Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas de la compañía. Reservá la tuya con tiempo y acompañá a la danza folklórica tucumana en una noche de escenario. Resumen Espectáculo: «Quimeras», de la compañía de danzas folklóricas Estrella Federal Dirección: Andrea Sosa Fecha: domingo 27 de diciembre de 2026 Hora: 21 Lugar: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: anticipadas a $15.000, con los artistas Fuente: Instagram de Teatro Puerto Libertad (instagram.com/p/Dg69wS8JueK/)",
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>La danza folklórica tiene una cita especial para cerrar el fin de semana. El <strong>domingo 27 de diciembre</strong>, a las 21, la compañía <strong>Estrella Federal</strong> presentará <strong>«Quimeras»</strong> en el <strong>Teatro Puerto Libertad</strong>, un espectáculo con dirección de <strong>Andrea Sosa</strong>.</p><h2>Estrella Federal sube al escenario</h2><p>Estrella Federal es una prestigiosa compañía de danzas folklóricas de Tucumán. En «Quimeras», sus bailarines suben al escenario bajo la dirección de Andrea Sosa, en una función pensada para disfrutar de la danza de nuestra tierra.</p><h2>Un plan para el domingo</h2><p>El Teatro Puerto Libertad, en Las Piedras 1850, será el escenario de esta función que llega en plena semana de fiestas, ideal para quienes buscan qué hacer en familia o con amigos antes de que termine el año.</p><h2>Cómo conseguir las entradas</h2><p>Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas de la compañía. Reservá la tuya con tiempo y acompañá a la danza folklórica tucumana en una noche de escenario.</p><h2>Resumen</h2><ul><li><strong>Espectáculo:</strong> «Quimeras», de la compañía de danzas folklóricas Estrella Federal</li><li><strong>Dirección:</strong> Andrea Sosa</li><li><strong>Fecha:</strong> domingo 27 de diciembre de 2026</li><li><strong>Hora:</strong> 21</li><li><strong>Lugar:</strong> Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán</li><li><strong>Entradas:</strong> anticipadas a $15.000, con los artistas</li></ul><p><em>Fuente: Instagram de Teatro Puerto Libertad (instagram.com/p/Dg69wS8JueK/)</em></p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/quimeras-estrella-federal-teatro-puerto-libertad.jpg",
-    "price": 15000.0,
-    "currency": "ARS",
+    "price": null,
+    "currency": "",
     "is_free": false,
     "location": "Teatro Puerto Libertad",
     "address": "Las Piedras 1850, San Miguel de Tucumán",
@@ -1119,9 +1083,7 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Teatro"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Puerto+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -1151,11 +1113,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-27",
       "card_time": "21:00",
       "date": "title_day",
@@ -1165,7 +1127,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "La compañía Estrella Federal presenta el espectáculo de danza folklórica «Quimeras», dirigido por Andrea Sosa. La función será el domingo 27 de diciembre de 2026, a las 21, en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas.",
+    "summary": "La compañía de danzas folklóricas Estrella Federal presentará el espectáculo «Quimeras», bajo la dirección de Andrea Sosa. La función será el domingo 27 de diciembre de 2026, a las 21, en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas anticipadas cuestan $15.000 y se pueden conseguir directamente con los artistas de la compañía.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "47545b7c5ad7192374256db557e18873c47bb8420e99a40e9d5710a01249651b"
