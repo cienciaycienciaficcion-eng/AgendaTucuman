@@ -1,82 +1,5 @@
 [
   {
-    "id": "48250",
-    "source": "MEC",
-    "title": "18 al 24 de Diciembre | El Mercado Navideño de Expo Arte Emprende reúne a más de 150 emprendedores en el Hotel Tucumán Center",
-    "url": "https://agendatucuman.com.ar/eventos/18-al-24-de-diciembre-el-mercado-navideno-de-expo-arte-emprende-reune-a-mas-de-150-emprendedores-en-el-hotel-tucuman-center/",
-    "date_start": "2026-12-24",
-    "date_end": "2026-12-24",
-    "time_start": "10:00",
-    "time_end": "",
-    "start_datetime": "2026-12-24T10:00:00-03:00",
-    "end_datetime": "",
-    "description": "Para las compras de Navidad hay una parada obligada en el centro. Del viernes 18 al jueves 24 de diciembre , de 10 a 22.30 , el Mercado Navideño de Expo Arte Emprende funciona en el Hotel Tucumán Center (25 de Mayo 230, San Miguel de Tucumán). Una feria mágica La propuesta reúne a más de 150 emprendedores seleccionados , con opciones para encontrar el regalo ideal y apoyar la producción local. Premios y sorpresas La organización anuncia más de $1.000.000 en premios y muchas propuestas más durante las jornadas. Entrada libre El ingreso es libre y gratuito . Si estás buscando qué hacer en Tucumán estos días y todavía te faltan regalos, date una vuelta.\n\nQué: Mercado Navideño de Expo Arte Emprende Cuándo: del 18 al 24 de diciembre, de 10 a 22.30 h Dónde: Hotel Tucumán Center, 25 de Mayo 230, San Miguel de Tucumán Entrada: libre y gratuita Fuente: Tucumán Turismo – Agenda de eventos",
-    "highlighted_metadata": {
-      "qué": "Mercado Navideño de Expo Arte Emprende Cuándo: del 18 al 24 de diciembre, de 10 a 22.30 h Dónde: Hotel Tucumán Center, 25 de Mayo 230, San Miguel de Tucumán Entrada: libre y gratuita Fuente: Tucumán Turismo – Agenda de eventos"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/mercado-navideno-expo-arte-emprende-18-al-24-diciembre.jpg",
-    "price": 1000000.0,
-    "currency": "ARS",
-    "is_free": true,
-    "location": "Hotel Tucumán Center",
-    "address": "25 de Mayo 230, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Hotel+Tucum%C3%A1n+Center%2C+25+de+Mayo+230%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-24",
-        "time_start": "10:00",
-        "time_end": "",
-        "start_datetime": "2026-12-24T10:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-24",
-      "card_time": "10:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "Del 18 al 24 de diciembre, de 10 a 22.30 h, se realiza el Mercado Navideño de Expo Arte Emprende en el Hotel Tucumán Center, ubicado en 25 de Mayo 230, San Miguel de Tucumán. La feria reúne a más de 150 emprendedores locales con opciones de regalos, sorpresas y premios por más de un millón de pesos. La entrada es libre y gratuita.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "6c63c4c0d4a428c79d1a94a85af3dd22a340c035dd1dcd4f9a38dac4bee35c3e"
-  },
-  {
     "id": "48316",
     "source": "MEC",
     "title": "25 y 26 de Diciembre | La feria «Manos que crean» de Casa Azul reúne a familias emprendedoras en la plaza Libertad",
@@ -1082,7 +1005,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-24",
+      "card_date": "2026-12-25",
       "card_time": "20:30",
       "date": "title_day",
       "time": "mec_card",
@@ -1159,7 +1082,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-24",
+      "card_date": "2026-12-25",
       "card_time": "20:30",
       "date": "title_day",
       "time": "mec_card",
@@ -1246,55 +1169,5 @@
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "47545b7c5ad7192374256db557e18873c47bb8420e99a40e9d5710a01249651b"
-  },
-  {
-    "id": "cine-estrenos-semana-2026-12-24",
-    "source": "CINEMACENTER",
-    "title": "Estrenos de la semana",
-    "url": "https://www.cinemacenter.com.ar/cartelera#contenido",
-    "date_start": "2026-12-24",
-    "date_end": "2026-12-30",
-    "time_start": "",
-    "time_end": "",
-    "start_datetime": "2026-12-24T00:00:00-03:00",
-    "end_datetime": "",
-    "description": "<p><strong>Nuevas películas que llegan a la cartelera de Cinemacenter Tucumán esta semana:</strong></p>\n<ul>\n<li>HECHIZO: BIENVENIDOS A HEXE — estreno 26 de diciembre de 2026</li>\n</ul>\n<p><a href=\"https://www.cinemacenter.com.ar/cartelera#contenido\">Ver cartelera y horarios</a></p>",
-    "summary": "",
-    "image": "https://www.cinemacenter.com.ar/img_movies/3581_img2.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Cinemacenter Tucumán",
-    "address": "Av. Néstor Kirchner (Ex Roca) 3450",
-    "city": "San Miguel de Tucumán",
-    "organizer": "Cinemacenter",
-    "categories": [
-      "Cine"
-    ],
-    "tags": [
-      "Cine",
-      "Estrenos"
-    ],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Cinemacenter+Tucumán",
-    "registration_urls": [
-      "https://www.miboleteria.com.ar"
-    ],
-    "external_urls": [
-      "https://www.cinemacenter.com.ar/cartelera#contenido",
-      "https://www.miboleteria.com.ar"
-    ],
-    "occurrences": [
-      {
-        "date": "2026-12-24",
-        "time_start": "",
-        "time_end": "",
-        "start_datetime": "2026-12-24T00:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "cinemacenter_release_titles": [
-      "HECHIZO: BIENVENIDOS A HEXE"
-    ],
-    "cinemacenter_release_count": 1
   }
 ]
