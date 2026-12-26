@@ -84,80 +84,6 @@
     "summary_source_hash": "2d22d7a5b47625a792914c77e34fd5058560d964db739f739118d0adb1622a81"
   },
   {
-    "id": "48301",
-    "source": "MEC",
-    "title": "25 de Diciembre | Club de Amigos cierra su temporada con Adam Sellouk en una noche open air en Jack’s London",
-    "url": "https://agendatucuman.com.ar/eventos/25-de-diciembre-club-de-amigos-cierra-su-temporada-con-adam-sellouk-en-una-noche-open-air-en-jacks-london/",
-    "date_start": "2026-12-25",
-    "date_end": "2026-12-25",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-12-25T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "Club de Amigos cierra su temporada 2026 con una propuesta internacional y al aire libre. El viernes 25 de diciembre , la productora llevará a Jack’s London al DJ y productor israelí Adam Sellouk , que llega a Tucumán después de un año de shows con entradas agotadas en Argentina, incluidos escenarios porteños como Crobar y Palacio Alsina. Una noche open air hasta el amanecer La fiesta se hará bajo formato open air, desde las 22 y hasta las 6 de la mañana. La programación combina figuras de la escena nacional con talentos tucumanos, en una grilla pensada para acompañar toda la noche. El line up completo Uno de los momentos destacados será el back to back entre Brian Gros y Martino Stefano . Gros es DJ residente de Club de Amigos y acompaña a la productora desde hace seis años. Stefano, por su parte, atraviesa un gran presente: es el creador de «Chin Fin», un track que Solomun incluyó en su gira internacional y que fue editado por su sello, Diynamic. La presencia tucumana estará a cargo de Lucio Lazarte , productor que cuenta con el respaldo de referentes como Magdalena, Sasha Carassi y Massano, y de Paz Soria , que aporta un sonido propio y viene creciendo dentro de la escena local. El cierre de un gran año La fecha llega después de una temporada muy significativa para Club de Amigos, que durante 2026 trajo a la provincia a artistas como Pavel Petrov, Omri y Bart Skils, y agotó entradas con la presentación de MECA el pasado 7 de diciembre. Si querés pasar la noche de Navidad bailando y buscás un plan distinto para este fin de semana en Tucumán, no te quedes afuera: la capacidad es limitada y las entradas se consiguen a través de Passline. Resumen Evento: cierre de temporada 2026 de Club de Amigos Artistas: Adam Sellouk, Brian Gros b2b Martino Stefano, Lucio Lazarte y Paz Soria Fecha: viernes 25 de diciembre de 2026 Horario: de 22 a 6 Lugar: Jack’s London, avenida Benjamín Aráoz 700, San Miguel de Tucumán (open air) Entradas: en Passline. Capacidad limitada Fuente: Agenda El Tucumano (agenda.eltucumano.com/evento/14203/club-amigos)",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/club-de-amigos-adam-sellouk-jacks-london.png.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Jack's London",
-    "address": "Av. Benjamín Aráoz 700, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Jack%27s+London%2C+Av.+Benjam%C3%ADn+Ar%C3%A1oz+700%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-25",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-12-25T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-26",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El viernes 25 de diciembre de 2026, Club de Amigos cerrará su temporada con un evento open air en Jack’s London, ubicado en avenida Benjamín Aráoz 700, San Miguel de Tucumán. Desde las 22 hasta las 6, se presentará el DJ internacional Adam Sellouk junto a Brian Gros, Martino Stefano, Lucio Lazarte y Paz Soria. Las entradas se consiguen a través de Passline y la capacidad es limitada.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "ac43ddd306aa2bb9310d926f46abf6e21eadf3b522f68dfdfed420dbe48cfd41"
-  },
-  {
     "id": "48322",
     "source": "MEC",
     "title": "26 de Diciembre | Paseos gratuitos en bicicletas acuáticas por el lago San Miguel del Parque 9 de Julio",
@@ -496,27 +422,22 @@
     "time_end": "",
     "start_datetime": "2026-12-26T20:00:00-03:00",
     "end_datetime": "",
-    "description": "Historia, arquitectura y leyendas tucumanas en un recorrido diferente. El sábado 26 de diciembre a las 20 , el Cementerio del Oeste (Asunción 150) abre sus puertas para una nueva edición de sus visitas guiadas nocturnas , con entrada libre y gratuita y sin inscripción previa. Un patrimonio para redescubrir La propuesta de la Municipalidad de San Miguel de Tucumán invita a recorrer uno de los espacios con mayor valor histórico y arquitectónico de la ciudad. Mausoleos, bóvedas y esculturas cuentan la historia de familias y personajes que marcaron la vida de la provincia, y la luz de la noche le suma un clima especial a la caminata. Sin inscripción previa No hace falta anotarse: alcanza con acercarse a la entrada de calle Asunción 150 un poco antes del horario de inicio. Conviene llevar calzado cómodo y, si querés, una linterna o el celular para iluminar algunos rincones del recorrido. Una salida distinta para el sábado Si buscás qué hacer en Tucumán con un plan fuera de lo común, esta visita nocturna es una gran opción para compartir con amigos o en familia, mientras aprendés sobre el patrimonio de la ciudad.\n\nQué: visitas guiadas nocturnas al Cementerio del Oeste Cuándo: sábado 26 de diciembre, 20 h Dónde: Cementerio del Oeste, Asunción 150, San Miguel de Tucumán Entrada: libre y gratuita, sin inscripción previa Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "visitas guiadas nocturnas al Cementerio del Oeste Cuándo: sábado 26 de diciembre, 20 h Dónde: Cementerio del Oeste, Asunción 150, San Miguel de Tucumán Entrada: libre y gratuita, sin inscripción previa Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/cementerio-del-oeste-visita-nocturna-1-scaled.jpg",
+    "description": "",
+    "highlighted_metadata": {},
+    "image": "",
     "price": null,
     "currency": "",
-    "is_free": true,
-    "location": "Cementerio del Oeste",
-    "address": "Asunción 150, San Miguel de Tucumán, Tucumán, Argentina",
-    "city": "San Miguel de Tucumán",
+    "is_free": false,
+    "location": "",
+    "address": "",
+    "city": "",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Cementerio+del+Oeste%2C+Asunci%C3%B3n+150%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n%2C+Argentina",
+    "map_search_url": "",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -540,27 +461,27 @@
         "has_end": false
       },
       "location": {
-        "source": "jsonld",
-        "score": 0.9
+        "source": "",
+        "score": 0
       },
-      "overall": 0.96
+      "overall": 0.63
     },
     "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
+      "page_status": 429,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "20:00",
       "date": "title_day",
       "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
+      "location": "",
+      "jsonld_count": 0,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El sábado 26 de diciembre a las 20 h se realizarán visitas guiadas nocturnas en el Cementerio del Oeste, ubicado en Asunción 150, San Miguel de Tucumán. El recorrido propone descubrir la historia, la arquitectura y las leyendas del lugar. La entrada es libre y gratuita, sin inscripción previa.",
-    "summary_generated": true,
+    "summary": "",
+    "summary_generated": false,
     "summary_version": 1,
-    "summary_source_hash": "0a63ddcf4cac467a2a2a2831e197daee2ec5325d3ed4d8b7b450d4a07d45d8a2"
+    "summary_source_hash": ""
   },
   {
     "id": "48318",
@@ -573,27 +494,22 @@
     "time_end": "",
     "start_datetime": "2026-12-26T20:00:00-03:00",
     "end_datetime": "",
-    "description": "San Miguel de Tucumán se ve distinta cuando cae la noche. El sábado 26 de diciembre a las 20 , el Bus Turístico SMT realiza su recorrido nocturno «Las luces de mi ciudad» , con salida desde la plaza Independencia , por calle Laprida primera cuadra. La actividad es gratuita . La ciudad iluminada El paseo propone descubrir la capital de una manera diferente, recorriendo sus principales espacios y edificios con la iluminación nocturna como protagonista. Es una salida ideal para quienes visitan Tucumán en estas Fiestas y también para los tucumanos que quieren redescubrir su ciudad. Cómo inscribirse Para participar hay que anotarse a través del formulario de inscripción del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también está la grilla completa de salidas. La actividad se suspende en caso de lluvias fuertes. Un plan nocturno para el sábado Si estás armando tu lista de qué hacer en Tucumán el sábado a la noche, este recorrido es una opción gratuita, cómoda y para toda la familia. Inscribite con tiempo, porque los lugares son limitados.\n\nQué: «Las luces de mi ciudad», recorrido nocturno del Bus Turístico SMT Cuándo: sábado 26 de diciembre, 20 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: gratuita, por el formulario del Bus Turístico SMT Importante: se suspende por lluvias fuertes Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "«Las luces de mi ciudad», recorrido nocturno del Bus Turístico SMT Cuándo: sábado 26 de diciembre, 20 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: gratuita, por el formulario del Bus Turístico SMT Importante: se suspende por lluvias fuertes Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/las-luces-de-mi-ciudad-bus-nocturno.jpg",
+    "description": "",
+    "highlighted_metadata": {},
+    "image": "",
     "price": null,
     "currency": "",
-    "is_free": true,
-    "location": "Parada del Bus Turístico SMT - Plaza Independencia",
-    "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
-    "city": "San Miguel de Tucumán",
+    "is_free": false,
+    "location": "",
+    "address": "",
+    "city": "",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
+    "map_search_url": "",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -617,27 +533,27 @@
         "has_end": false
       },
       "location": {
-        "source": "jsonld",
-        "score": 0.9
+        "source": "",
+        "score": 0
       },
-      "overall": 0.96
+      "overall": 0.63
     },
     "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
+      "page_status": 429,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "20:00",
       "date": "title_day",
       "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
+      "location": "",
+      "jsonld_count": 0,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El sábado 26 de diciembre a las 20 h se realizará el recorrido nocturno Las luces de mi ciudad a bordo del Bus Turístico SMT. La salida gratuita partirá desde la plaza Independencia, en Laprida 50. Requiere inscripción previa a través del formulario oficial y se suspende por lluvias fuertes.",
-    "summary_generated": true,
+    "summary": "",
+    "summary_generated": false,
     "summary_version": 1,
-    "summary_source_hash": "8116678f3714329ff03a8cdf2463e96863fba5354d052461cba6df52e5382700"
+    "summary_source_hash": ""
   },
   {
     "id": "48300",
@@ -650,24 +566,22 @@
     "time_end": "",
     "start_datetime": "2026-12-26T22:00:00-03:00",
     "end_datetime": "",
-    "description": "La escena electrónica tucumana se prepara para una de las noches más fuertes del verano. Konstantin Sibold , DJ y productor alemán con lanzamientos en sellos de culto del circuito internacional, se presentará el sábado 26 de diciembre en el Palacio de los Deportes del Parque 9 de Julio , en una fecha organizada por Proyecto Aborigen para despedir el 2026 a puro baile. Quién es Konstantin Sibold Originario de Stuttgart, Sibold construyó durante la última década una identidad sonora propia en la que conviven el melodic techno, el house profundo y el indie dance. Sus sets se caracterizan por melodías envolventes, sonidos contundentes y climas hipnóticos, con un recorrido que va armando una verdadera narrativa en la pista. Su trayectoria incluye lanzamientos en sellos como Afterlife, Innervisions, Running Back y Cocoon. Entre sus producciones más reconocidas aparece «Madeleine», además de colaboraciones recientes con Kevin de Vries y Argy. Ese camino lo llevó a tocar en escenarios como Tomorrowland, Printworks y Time Warp, y a participar de residencias en Ibiza. Tucumán, primera parada de su gira sudamericana La visita tiene un condimento especial para la escena local: Tucumán será el punto de partida de su gira de verano por Sudamérica, que luego seguirá por Punta del Este, Mar del Plata y Mendoza. Una señal del crecimiento que viene mostrando la plaza tucumana dentro del mapa electrónico del país. La noche contará además con la participación de Agustín Giri y una puesta en escena pensada para acompañar la intensidad de los sets del artista alemán. Una salida distinta para el fin de semana en Tucumán Si estás buscando qué hacer este fin de semana en Tucumán y te gusta la música electrónica, esta es una cita para agendar. Las entradas ya están disponibles a través de la plataforma Venti: conseguí la tuya con tiempo, armá el grupo y preparate para despedir el año bailando en uno de los escenarios más emblemáticos de la ciudad. Resumen Evento: Konstantin Sibold en Tucumán, presentado por Proyecto Aborigen Artistas: Konstantin Sibold y Agustín Giri Fecha: sábado 26 de diciembre de 2026 Hora: desde las 22 Lugar: Palacio de los Deportes, Parque 9 de Julio (avenida de las Tipas), San Miguel de Tucumán Entradas: a la venta en la plataforma Venti Fuente: Agenda El Tucumano (agenda.eltucumano.com/evento/14202/proyecto-aborigen)",
+    "description": "",
     "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/konstantin-sibold-palacio-de-los-deportes-tucuman.jpg",
+    "image": "",
     "price": null,
     "currency": "",
     "is_free": false,
-    "location": "Palacio de los Deportes",
-    "address": "Parque 9 de Julio",
-    "city": "San Miguel de Tucumán",
-    "organizer": "Proyecto Aborigen para despedir el 2026 a puro baile",
+    "location": "",
+    "address": "",
+    "city": "",
+    "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Palacio+de+los+Deportes%2C+Parque+9+de+Julio%2C+San+Miguel+de+Tucum%C3%A1n",
+    "map_search_url": "",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -691,27 +605,27 @@
         "has_end": false
       },
       "location": {
-        "source": "jsonld",
-        "score": 0.9
+        "source": "",
+        "score": 0
       },
-      "overall": 0.96
+      "overall": 0.63
     },
     "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
+      "page_status": 429,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "22:00",
       "date": "title_day",
       "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
+      "location": "",
+      "jsonld_count": 0,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El DJ y productor alemán Konstantin Sibold se presentará el sábado 26 de diciembre de 2026 en el Palacio de los Deportes del Parque 9 de Julio para iniciar su gira sudamericana. La noche electrónica, organizada por Proyecto Aborigen, comenzará a las 22 e incluirá la participación de Agustín Giri. Las entradas se encuentran a la venta a través de la plataforma Venti.",
-    "summary_generated": true,
+    "summary": "",
+    "summary_generated": false,
     "summary_version": 1,
-    "summary_source_hash": "6be4222abded5003c2706cf328e12c6895540e7e7fd7cad2f5e5b890d70c4528"
+    "summary_source_hash": ""
   },
   {
     "id": "48314",
@@ -724,26 +638,94 @@
     "time_end": "",
     "start_datetime": "2026-12-26T22:00:00-03:00",
     "end_datetime": "",
-    "description": "El folclore tucumano se prepara para el gran festival del verano y la peña La Escondida le pone fecha a la previa. El sábado 26 de diciembre , desde las 22 , la casa de calle Miguel Lillo 234 propone una Noche Pre Cosquín con los artistas que representarán a Tucumán en el certamen. Una noche a puro folclore La propuesta reúne a los solistas y grupos tucumanos que competirán en el Pre Cosquín, en una velada pensada para escucharlos de cerca y acompañarlos antes de su paso por el escenario cordobés. Música en vivo, baile, comida y el clima de peña que caracteriza a La Escondida, con la promesa de «una noche llena de folclore, música, alegría y sobre todo amistad». Cerrado por Navidad, abierto el sábado Tené en cuenta que la peña permanece cerrada el jueves 24 y el viernes 25 de diciembre por las Fiestas, así que el sábado es la gran cita del fin de semana. Para consultar por reservas y valores de entrada, lo mejor es comunicarse directamente con la peña a través de sus redes sociales. El plan folclórico del finde Si buscás qué hacer en Tucumán el sábado a la noche y te gusta la música de raíz, esta es una oportunidad ideal para bancar a los artistas locales y disfrutar de una peña con todas las letras. Armá la mesa con amigos y prepará el pañuelo para la zamba.\n\nQué: Noche Pre Cosquín, con los artistas que representarán a Tucumán en el certamen Cuándo: sábado 26 de diciembre, desde las 22 Dónde: Peña La Escondida, Miguel Lillo 234, San Miguel de Tucumán Importante: la peña está cerrada el jueves 24 y el viernes 25 Reservas: consultar en las redes de La Escondida Fuente: Peña La Escondida (Instagram @laescondida.tucuman)",
-    "highlighted_metadata": {
-      "qué": "Noche Pre Cosquín, con los artistas que representarán a Tucumán en el certamen Cuándo: sábado 26 de diciembre, desde las 22 Dónde: Peña La Escondida, Miguel Lillo 234, San Miguel de Tucumán Importante: la peña está cerrada el jueves 24 y el viernes 25 Reservas: consultar en las redes de La Escondida Fuente: Peña La Escondida (Instagram @laescondida.tucuman)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/noche-pre-cosquin-la-escondida.jpg",
+    "description": "",
+    "highlighted_metadata": {},
+    "image": "",
     "price": null,
     "currency": "",
     "is_free": false,
-    "location": "Peña La Escondida",
-    "address": "Miguel Lillo 234, San Miguel de Tucumán",
+    "location": "",
+    "address": "",
+    "city": "",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-26",
+        "time_start": "22:00",
+        "time_end": "",
+        "start_datetime": "2026-12-26T22:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "",
+        "score": 0
+      },
+      "overall": 0.63
+    },
+    "_sources": {
+      "page_status": 429,
+      "rest_status": 429,
+      "card_date": "2026-12-26",
+      "card_time": "22:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "",
+      "jsonld_count": 0,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "",
+    "summary_generated": false,
+    "summary_version": 1,
+    "summary_source_hash": ""
+  },
+  {
+    "id": "48329",
+    "source": "MEC",
+    "title": "26 de Diciembre | Ricardo Carrizo encabeza una Noche de Folclore en la Peña El Cardón con Sofía Castaño y Alina Di Vece",
+    "url": "https://agendatucuman.com.ar/eventos/26-de-diciembre-ricardo-carrizo-encabeza-una-noche-de-folclore-en-la-pena-el-cardon-con-sofia-castano-y-alina-di-vece/",
+    "date_start": "2026-12-26",
+    "date_end": "2026-12-26",
+    "time_start": "22:00",
+    "time_end": "",
+    "start_datetime": "2026-12-26T22:00:00-03:00",
+    "end_datetime": "",
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>La <strong>Peña Cultural El Cardón</strong> prepara su último show del año y lo hace con música de raíz. Este <strong>sábado 26 de diciembre</strong>, a las <strong>22</strong>, la casona de <strong>Las Heras 50</strong>, en pleno centro de San Miguel de Tucumán, presenta una <strong>Noche de Folclore</strong> encabezada por <strong>Ricardo Carrizo</strong>, con <strong>Sofía Castaño</strong> y <strong>Alina Di Vece</strong> como artistas invitadas.</p><h2>Un cierre de año a puro folclore</h2><p>Bajo la consigna de un «fin de semana navideño», El Cardón despide la temporada con una velada pensada para disfrutar de la música en vivo de cerca. Ricardo Carrizo, guitarra en mano, será el anfitrión de una noche en la que también sonarán las voces de dos artistas invitadas, en un formato íntimo y bien peñero.</p><h2>Comidas regionales y sin reserva</h2><p>Como es costumbre en la casa, la propuesta se completa con <strong>comidas regionales</strong> para acompañar el show. Además, desde la peña aclararon que <strong>no hace falta reservar</strong>: basta con acercarse a Las Heras 50 para sumarse a la noche.</p><h2>El último show del año en El Cardón</h2><p>Si estás buscando qué hacer en Tucumán este sábado a la noche y te gusta el folclore, esta es una gran opción para despedir el año entre zambas, chacareras y buena comida. Juntá a la familia o a los amigos y date una vuelta por El Cardón: es la última oportunidad de 2026 para disfrutar de un show en la peña.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> Noche de Folclore con Ricardo Carrizo y las artistas invitadas Sofía Castaño y Alina Di Vece</li><li><strong>Cuándo:</strong> sábado 26 de diciembre, a las 22</li><li><strong>Dónde:</strong> Peña Cultural El Cardón, Las Heras 50, San Miguel de Tucumán</li><li><strong>Reservas:</strong> no hace falta reservar</li><li><strong>Además:</strong> comidas regionales</li></ul><p>Fuente: El Cardón – Patio de Comidas (Instagram @elcardonpatiodecomidas)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/noche-de-folclore-ricardo-carrizo-pena-el-cardon.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Peña El Cardón",
+    "address": "Las Heras 50, San Miguel de Tucumán",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+La+Escondida%2C+Miguel+Lillo+234%2C+San+Miguel+de+Tucum%C3%A1n",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+El+Card%C3%B3n%2C+Las+Heras+50%2C+San+Miguel+de+Tucum%C3%A1n",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -770,11 +752,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "22:00",
       "date": "title_day",
@@ -784,10 +766,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "La peña La Escondida presenta la Noche Pre Cosquín con los artistas que representarán a Tucumán en el certamen. La cita es el sábado 26 de diciembre desde las 22 en Miguel Lillo 234, San Miguel de Tucumán. Para reservas y precios de entrada se debe consultar en las redes sociales de la peña.",
+    "summary": "La Peña Cultural El Cardón despide el año este sábado 26 de diciembre a las 22 con una Noche de Folclore encabezada por Ricardo Carrizo, junto a las invitadas Sofía Castaño y Alina Di Vece. La cita es en Las Heras 50, San Miguel de Tucumán, y habrá venta de comidas regionales. No es necesario realizar reservas previas para asistir al evento.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "11c5015e68637e81947e2bf52c35ba6abde524a678430d7147ce9158ae9d5c6d"
+    "summary_source_hash": "94b9d91700fde02097e3c5a27d6365e136083610c9f88192f6b6d0cdbf2bc2cc"
   },
   {
     "id": "48320",
@@ -800,26 +782,22 @@
     "time_end": "",
     "start_datetime": "2026-12-27T18:00:00-03:00",
     "end_datetime": "",
-    "description": "El domingo por la tarde tiene un paseo guiado para conocer lo mejor de la capital. El domingo 27 de diciembre a las 18 , el Bus Turístico SMT realiza su City Tour por lugares notables de San Miguel de Tucumán, con salida desde la plaza Independencia y una parada especial en el Cementerio del Oeste . Los puntos más emblemáticos Se trata de un recorrido guiado que pasa por los sitios más representativos de la ciudad, con explicaciones sobre su historia y su valor patrimonial. El paseo incluye una visita al Cementerio del Oeste, uno de los espacios con mayor riqueza histórica y arquitectónica de Tucumán. Cómo participar La inscripción se realiza a través del formulario del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también está disponible la grilla de horarios de todas las salidas. La partida es desde la parada del Bus Turístico, en calle Laprida primera cuadra, frente a la plaza Independencia. Una tarde para redescubrir la ciudad Si te preguntás qué hacer en Tucumán el domingo, este City Tour combina paseo, historia y patrimonio en un mismo plan. Y al regresar, la plaza Independencia te espera con las ferias municipales y el concierto de la Banda de Música Municipal a las 19.\n\nQué: City Tour por lugares notables, con visita al Cementerio del Oeste Cuándo: domingo 27 de diciembre, 18 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "City Tour por lugares notables, con visita al Cementerio del Oeste Cuándo: domingo 27 de diciembre, 18 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/city-tour-cementerio-del-oeste.jpg",
+    "description": "",
+    "highlighted_metadata": {},
+    "image": "",
     "price": null,
     "currency": "",
     "is_free": false,
-    "location": "Parada del Bus Turístico SMT - Plaza Independencia",
-    "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
-    "city": "San Miguel de Tucumán",
+    "location": "",
+    "address": "",
+    "city": "",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
+    "map_search_url": "",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -843,27 +821,27 @@
         "has_end": false
       },
       "location": {
-        "source": "jsonld",
-        "score": 0.9
+        "source": "",
+        "score": 0
       },
-      "overall": 0.96
+      "overall": 0.63
     },
     "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
+      "page_status": 429,
+      "rest_status": 429,
       "card_date": "2026-12-27",
       "card_time": "18:00",
       "date": "title_day",
       "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
+      "location": "",
+      "jsonld_count": 0,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El Bus Turístico SMT realiza un recorrido guiado por los lugares notables de la ciudad, incluyendo una visita al Cementerio del Oeste. La actividad se realiza el domingo 27 de diciembre a las 18 horas, con salida desde la plaza Independencia, en Laprida 50. La inscripción se realiza a través del formulario online del Bus Turístico de la Municipalidad.",
-    "summary_generated": true,
+    "summary": "",
+    "summary_generated": false,
     "summary_version": 1,
-    "summary_source_hash": "6e91b41a956d548e6f93c03482bd11e40724009c464ed5acad8d57db48d0fd27"
+    "summary_source_hash": ""
   },
   {
     "id": "48317",
@@ -876,27 +854,22 @@
     "time_end": "",
     "start_datetime": "2026-12-27T19:00:00-03:00",
     "end_datetime": "",
-    "description": "La música vuelve a sonar en el corazón de la ciudad para despedir el año. El domingo 27 de diciembre a las 19 , la Banda de Música Municipal «Maestro Luzbel Giacobbe» brinda un concierto gratuito en la plaza Independencia , una de las propuestas destacadas de la agenda municipal para el último fin de semana de 2026. La banda de la ciudad, al aire libre La formación municipal es una de las agrupaciones con más historia de San Miguel de Tucumán y suele acompañar las fechas importantes de la capital. Esta vez sale a la plaza para compartir su repertorio con vecinos y visitantes, en un concierto abierto a todo público. Un domingo con música y feria El concierto coincide con las ferias municipales que se instalan ese mismo día en la plaza Independencia, con paseo gastronómico y puestos de emprendedores desde las 17 y las 17.30. Así que se puede armar un plan completo: recorrer los puestos, comer algo y quedarse a escuchar a la banda. La actividad se suspende en caso de lluvia. El cierre ideal del finde Si estás buscando qué hacer en Tucumán el domingo a la tarde, esta es una propuesta gratuita y para toda la familia. Llevá a los chicos, acercá una silla o buscá un banco a la sombra de los naranjos y disfrutá del concierto.\n\nQué: concierto de la Banda de Música Municipal «Maestro Luzbel Giacobbe» Cuándo: domingo 27 de diciembre, 19 h Dónde: plaza Independencia, San Miguel de Tucumán Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "concierto de la Banda de Música Municipal «Maestro Luzbel Giacobbe» Cuándo: domingo 27 de diciembre, 19 h Dónde: plaza Independencia, San Miguel de Tucumán Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/banda-de-musica-municipal-plaza-independencia.jpg",
+    "description": "",
+    "highlighted_metadata": {},
+    "image": "",
     "price": null,
     "currency": "",
-    "is_free": true,
-    "location": "Plaza Independencia",
-    "address": "Laprida 50",
-    "city": "San Miguel de Tucumán",
+    "is_free": false,
+    "location": "",
+    "address": "",
+    "city": "",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Musica"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n",
+    "map_search_url": "",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -920,16 +893,88 @@
         "has_end": false
       },
       "location": {
+        "source": "",
+        "score": 0
+      },
+      "overall": 0.63
+    },
+    "_sources": {
+      "page_status": 429,
+      "rest_status": 429,
+      "card_date": "2026-12-27",
+      "card_time": "19:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "",
+      "jsonld_count": 0,
+      "v11_enrichment_error": "",
+      "query_month": "2026-12"
+    },
+    "summary": "",
+    "summary_generated": false,
+    "summary_version": 1,
+    "summary_source_hash": ""
+  },
+  {
+    "id": "48328",
+    "source": "MEC",
+    "title": "27 de Diciembre | Susini Cine-Café despide el año con «Linda Linda Linda» y el estreno del videoclip de Moscow on Fire en El Atelier",
+    "url": "https://agendatucuman.com.ar/eventos/27-de-diciembre-susini-cine-cafe-despide-el-ano-con-linda-linda-linda-y-el-estreno-del-videoclip-de-moscow-on-fire-en-el-atelier/",
+    "date_start": "2026-12-27",
+    "date_end": "2026-12-27",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2026-12-27T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>El ciclo <strong>Susini Cine-Café</strong> llega a su última función del año y lo hace con una propuesta muy pedida por su público: cine japonés. El <strong>domingo 27 de diciembre</strong>, a las <strong>20</strong>, <strong>El Atelier Espacio Cultural</strong> (Av. Mate de Luna 2930) proyectará <strong>«Linda Linda Linda»</strong>, la película dirigida por <strong>Nobuhiro Yamashita</strong> en 2005. La entrada es <strong>libre y gratuita</strong>.</p><h2>Cine japonés para cerrar la temporada</h2><p>Después de mucho tiempo sin títulos de Japón en su programación, el ciclo vuelve a ese cine con una película que sus propios seguidores venían reclamando. «Linda Linda Linda» sigue a un grupo de chicas de secundaria que arman una banda, una historia con guitarras, amistad y mucha música que encaja perfecto con el espíritu de una noche de domingo entre amigos.</p><h2>Función especial con Moscow on Fire</h2><p>La despedida trae un plus: antes de la película, la banda tucumana <strong>Moscow on Fire</strong> presentará <strong>«Clueless ;)»</strong>, su primer videoclip, que forma parte del álbum <strong>«2001»</strong>. Una buena oportunidad para conocer de primera mano el trabajo audiovisual de una banda local en pantalla grande.</p><h2>Café y galletas antes de la peli</h2><p>Fiel a su formato de cine-café, la previa de la proyección tendrá <strong>café y galletas veganas</strong> para compartir antes de que se apaguen las luces. Un plan tranquilo, cultural y sin costo para cerrar el último fin de semana del año.</p><h2>Un domingo distinto en la ciudad</h2><p>Si estás buscando qué hacer en Tucumán este domingo y te gusta el cine de autor, la música independiente o simplemente un buen encuentro en un espacio cultural, esta función es para vos. Acercate temprano, sumá a tus amigos y despedí el año con Susini en El Atelier.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> proyección de «Linda Linda Linda» (Nobuhiro Yamashita, 2005) y presentación del videoclip «Clueless ;)» de Moscow on Fire</li><li><strong>Cuándo:</strong> domingo 27 de diciembre, a las 20</li><li><strong>Dónde:</strong> El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán</li><li><strong>Entrada:</strong> libre y gratuita</li><li><strong>Extra:</strong> café y galletas veganas antes de la película</li></ul><p>Fuente: Susini Cine-Café (Instagram @susini.cinecafe)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "highlighted_metadata": {},
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/linda-linda-linda-susini-cine-cafe-el-atelier.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "El Atelier Espacio Cultural",
+    "address": "Av. Mate de Luna 2930, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=El+Atelier+Espacio+Cultural%2C+Av.+Mate+de+Luna+2930%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2026-12-27",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2026-12-27T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-27",
-      "card_time": "19:00",
+      "card_time": "20:00",
       "date": "title_day",
       "time": "mec_card",
       "location": "jsonld",
@@ -937,10 +982,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El domingo 27 de diciembre de 2026 a las 19 h, la Banda de Música Municipal «Maestro Luzbel Giacobbe» ofrecerá un concierto gratuito al aire libre en la plaza Independencia, ubicada en Laprida 50. La presentación incluirá un recorrido musical abierto a todo público y se suspenderá en caso de lluvia.",
+    "summary": "El ciclo Susini Cine-Café despide el año el domingo 27 de diciembre a las 20 en El Atelier Espacio Cultural, ubicado en Av. Mate de Luna 2930. La función incluye la proyección de la película japonesa «Linda Linda Linda» y el estreno del videoclip de la banda local Moscow on Fire. La entrada es libre y gratuita e incluye café y galletas veganas en la previa.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "e56143beca77811749d05936cc35909554b233a8daa0496ff1ee905747f2cd27"
+    "summary_source_hash": "b334a008462779732721383576bb9a49ca1ea160abad023f94afc82d6465d7ce"
   },
   {
     "id": "48313",
@@ -953,27 +998,22 @@
     "time_end": "",
     "start_datetime": "2026-12-27T20:30:00-03:00",
     "end_datetime": "",
-    "description": "San Pedro de Colalao suma una propuesta especial para estas Fiestas. Del miércoles 23 al domingo 27 de diciembre , la Gruta de Lourdes se ilumina con «Lourdes, un mensaje de amor» , una experiencia inmersiva de arte y fe que, a través del mapping, recrea las apariciones de Nuestra Señora de Lourdes. Hay funciones a las 20.30 y a las 21 , con entrada gratuita . Arte, luz y devoción en la villa veraniega La propuesta forma parte de la Ruta de la Fe que impulsa Tucumán Turismo junto a la Comuna de San Pedro de Colalao y el Arzobispado de Tucumán. Las proyecciones transforman la gruta en un escenario de imágenes y música que narra la historia de las apariciones de la Virgen, en uno de los rincones más queridos del valle. Funciones y recomendaciones El espectáculo se presenta de miércoles a domingos, con dos funciones por noche: 20.30 y 21. Conviene llegar unos minutos antes para conseguir una buena ubicación. La actividad se suspende en caso de lluvia, así que antes de salir revisá el pronóstico. Una escapada ideal para estas Fiestas Si estás armando tu agenda de qué hacer en Tucumán esta semana, una noche en San Pedro de Colalao es un plan perfecto: aire fresco, paseo por la villa y un espectáculo que emociona a grandes y chicos. Anotá la fecha, sumá a la familia y viví la Navidad de una manera distinta.\n\nQué: «Lourdes, un mensaje de amor», mapping y experiencia inmersiva de arte y fe Cuándo: del miércoles 23 al domingo 27 de diciembre, funciones a las 20.30 y a las 21 Dónde: Gruta de Lourdes, San Pedro de Colalao Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "«Lourdes, un mensaje de amor», mapping y experiencia inmersiva de arte y fe Cuándo: del miércoles 23 al domingo 27 de diciembre, funciones a las 20.30 y a las 21 Dónde: Gruta de Lourdes, San Pedro de Colalao Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/lourdes-un-mensaje-de-amor-san-pedro-de-colalao.jpg",
+    "description": "",
+    "highlighted_metadata": {},
+    "image": "",
     "price": null,
     "currency": "",
-    "is_free": true,
-    "location": "Gruta de Lourdes – San Pedro de Colalao",
-    "address": "San Pedro de Colalao, Tucumán",
-    "city": "San Pedro de Colalao",
+    "is_free": false,
+    "location": "",
+    "address": "",
+    "city": "",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Gruta+de+Lourdes+%E2%80%93+San+Pedro+de+Colalao%2C+San+Pedro+de+Colalao%2C+Tucum%C3%A1n",
+    "map_search_url": "",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -997,27 +1037,27 @@
         "has_end": false
       },
       "location": {
-        "source": "jsonld",
-        "score": 0.9
+        "source": "",
+        "score": 0
       },
-      "overall": 0.96
+      "overall": 0.63
     },
     "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
+      "page_status": 429,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "20:30",
       "date": "title_day",
       "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
+      "location": "",
+      "jsonld_count": 0,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "Del 23 al 27 de diciembre se presenta el espectáculo inmersivo de mapping «Lourdes, un mensaje de amor» en la Gruta de Lourdes de San Pedro de Colalao. Las funciones son a las 20:30 y a las 21:00 horas, con entrada libre y gratuita. La actividad se suspende en caso de lluvia.",
-    "summary_generated": true,
+    "summary": "",
+    "summary_generated": false,
     "summary_version": 1,
-    "summary_source_hash": "7f168f7c2706d95cc36dc00ee27b6e3a2ca2ec9b5652664d9c280e72f1937f7b"
+    "summary_source_hash": ""
   },
   {
     "id": "48312",
@@ -1030,27 +1070,22 @@
     "time_end": "",
     "start_datetime": "2026-12-27T20:30:00-03:00",
     "end_datetime": "",
-    "description": "Una de las postales más altas de Tucumán se transforma cada noche en una experiencia de luz y color. Del jueves 24 al domingo 27 de diciembre , la explanada del Cristo Bendicente de San Javier recibe «Cristo Resplandeciente» , un show de mapping que se proyecta sobre la escultura y la convierte en un lienzo luminoso, con funciones a las 20.30 y a las 21 . La propuesta es gratuita . Un espectáculo de luz sobre el cerro «Cristo Resplandeciente» forma parte de la Ruta de la Fe que impulsa Tucumán Turismo en estas Fiestas. El mapping recorre la emblemática figura del Cristo Bendicente con imágenes proyectadas que realzan sus formas y su valor simbólico, en un marco natural privilegiado: la cima de San Javier, con la ciudad iluminada a lo lejos. Días, horarios y recomendaciones El espectáculo se presenta de jueves a domingo, con dos pasadas por noche: a las 20.30 y a las 21. Conviene llegar con tiempo para estacionar, ubicarse en la explanada y disfrutar del atardecer en el cerro. Llevá un abrigo liviano: aun en pleno verano, en San Javier la noche refresca. La actividad se suspende en caso de lluvia, así que vale la pena mirar el pronóstico antes de subir. Un plan distinto para las Fiestas Si estás buscando qué hacer en Tucumán en estos días de Navidad, esta es una salida ideal para compartir en familia o con amigos: naturaleza, arte y una de las vistas más lindas de la provincia, sin pagar entrada. Subí al cerro, elegí tu función y dejate sorprender por el Cristo iluminado.\n\nQué: «Cristo Resplandeciente», show de mapping sobre el Cristo Bendicente Cuándo: del jueves 24 al domingo 27 de diciembre, funciones a las 20.30 y a las 21 Dónde: explanada del Cristo Bendicente, San Javier Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "«Cristo Resplandeciente», show de mapping sobre el Cristo Bendicente Cuándo: del jueves 24 al domingo 27 de diciembre, funciones a las 20.30 y a las 21 Dónde: explanada del Cristo Bendicente, San Javier Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/cristo-resplandeciente-san-javier.jpg",
+    "description": "",
+    "highlighted_metadata": {},
+    "image": "",
     "price": null,
     "currency": "",
-    "is_free": true,
-    "location": "Explanada del Cristo Bendicente – San Javier",
-    "address": "Cerro San Javier, Yerba Buena, Tucumán",
-    "city": "Yerba Buena",
+    "is_free": false,
+    "location": "",
+    "address": "",
+    "city": "",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Cristo+Bendicente+%E2%80%93+San+Javier%2C+Cerro+San+Javier%2C+Yerba+Buena%2C+Tucum%C3%A1n",
+    "map_search_url": "",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -1074,27 +1109,27 @@
         "has_end": false
       },
       "location": {
-        "source": "jsonld",
-        "score": 0.9
+        "source": "",
+        "score": 0
       },
-      "overall": 0.96
+      "overall": 0.63
     },
     "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
+      "page_status": 429,
+      "rest_status": 429,
       "card_date": "2026-12-26",
       "card_time": "20:30",
       "date": "title_day",
       "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
+      "location": "",
+      "jsonld_count": 0,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "Del 24 al 27 de diciembre se presenta Cristo Resplandeciente, un show gratuito de mapping sobre la escultura del Cristo Bendicente en San Javier. Las funciones son a las 20.30 y a las 21 en la explanada del cerro. La actividad se suspende por lluvia y se recomienda llevar abrigo.",
-    "summary_generated": true,
+    "summary": "",
+    "summary_generated": false,
     "summary_version": 1,
-    "summary_source_hash": "ac1cfcb45f4c919fa83254283e407b7fd6eb54dcefe64062f9e653fa2f31b20c"
+    "summary_source_hash": ""
   },
   {
     "id": "48302",
@@ -1107,11 +1142,11 @@
     "time_end": "",
     "start_datetime": "2026-12-27T21:00:00-03:00",
     "end_datetime": "",
-    "description": "La danza folklórica tiene una cita especial para cerrar el fin de semana. El domingo 27 de diciembre , a las 21, la compañía Estrella Federal presentará «Quimeras» en el Teatro Puerto Libertad , un espectáculo con dirección de Andrea Sosa . Estrella Federal sube al escenario Estrella Federal es una prestigiosa compañía de danzas folklóricas de Tucumán. En «Quimeras», sus bailarines suben al escenario bajo la dirección de Andrea Sosa, en una función pensada para disfrutar de la danza de nuestra tierra. Un plan para el domingo El Teatro Puerto Libertad, en Las Piedras 1850, será el escenario de esta función que llega en plena semana de fiestas, ideal para quienes buscan qué hacer en familia o con amigos antes de que termine el año. Cómo conseguir las entradas Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas de la compañía. Reservá la tuya con tiempo y acompañá a la danza folklórica tucumana en una noche de escenario. Resumen Espectáculo: «Quimeras», de la compañía de danzas folklóricas Estrella Federal Dirección: Andrea Sosa Fecha: domingo 27 de diciembre de 2026 Hora: 21 Lugar: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: anticipadas a $15.000, con los artistas Fuente: Instagram de Teatro Puerto Libertad (instagram.com/p/Dg69wS8JueK/)",
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>La danza folklórica tiene una cita especial para cerrar el fin de semana. El <strong>domingo 27 de diciembre</strong>, a las 21, la compañía <strong>Estrella Federal</strong> presentará <strong>«Quimeras»</strong> en el <strong>Teatro Puerto Libertad</strong>, un espectáculo con dirección de <strong>Andrea Sosa</strong>.</p><h2>Estrella Federal sube al escenario</h2><p>Estrella Federal es una prestigiosa compañía de danzas folklóricas de Tucumán. En «Quimeras», sus bailarines suben al escenario bajo la dirección de Andrea Sosa, en una función pensada para disfrutar de la danza de nuestra tierra.</p><h2>Un plan para el domingo</h2><p>El Teatro Puerto Libertad, en Las Piedras 1850, será el escenario de esta función que llega en plena semana de fiestas, ideal para quienes buscan qué hacer en familia o con amigos antes de que termine el año.</p><h2>Cómo conseguir las entradas</h2><p>Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas de la compañía. Reservá la tuya con tiempo y acompañá a la danza folklórica tucumana en una noche de escenario.</p><h2>Resumen</h2><ul><li><strong>Espectáculo:</strong> «Quimeras», de la compañía de danzas folklóricas Estrella Federal</li><li><strong>Dirección:</strong> Andrea Sosa</li><li><strong>Fecha:</strong> domingo 27 de diciembre de 2026</li><li><strong>Hora:</strong> 21</li><li><strong>Lugar:</strong> Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán</li><li><strong>Entradas:</strong> anticipadas a $15.000, con los artistas</li></ul><p><em>Fuente: Instagram de Teatro Puerto Libertad (instagram.com/p/Dg69wS8JueK/)</em></p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/quimeras-estrella-federal-teatro-puerto-libertad.jpg",
-    "price": 15000.0,
-    "currency": "ARS",
+    "price": null,
+    "currency": "",
     "is_free": false,
     "location": "Teatro Puerto Libertad",
     "address": "Las Piedras 1850, San Miguel de Tucumán",
@@ -1119,9 +1154,7 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [
-      "Teatro"
-    ],
+    "categories": [],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Puerto+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -1151,11 +1184,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.96
+      "overall": 0.91
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 200,
+      "rest_status": 429,
       "card_date": "2026-12-27",
       "card_time": "21:00",
       "date": "title_day",
@@ -1165,7 +1198,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "La prestigiosa compañía de danzas folklóricas Estrella Federal presenta el espectáculo «Quimeras», dirigido por Andrea Sosa. La función se realizará el domingo 27 de diciembre de 2026, a las 21, en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas anticipadas tienen un costo de $15.000 y se pueden conseguir directamente con los artistas de la compañía.",
+    "summary": "La compañía de danzas folklóricas Estrella Federal presentará el espectáculo «Quimeras», bajo la dirección de Andrea Sosa. La función será el domingo 27 de diciembre de 2026, a las 21, en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas anticipadas cuestan $15.000 y se pueden conseguir directamente con los artistas de la compañía.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "47545b7c5ad7192374256db557e18873c47bb8420e99a40e9d5710a01249651b"
