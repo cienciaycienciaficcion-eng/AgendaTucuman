@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-27T02:56:45.134125-03:00",
+  "generated_at": "2026-12-27T10:32:10.491970-03:00",
   "reference_date": "2026-12-27",
   "source": {
     "name": "Cinemacenter",
@@ -8,7 +8,7 @@
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "928af8b91138fb05e9da10d63608449b42ce297160e3a95571dfdd5cfc60936e"
+    "pdf_sha256": "57ecedde4bbb1db980ec61da63ea92f858fe96715bc737fe2b564d3695ba70fd"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -142,9 +142,7 @@
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [
-            "23:50"
-          ],
+          "sábado": [],
           "domingo": [
             "15:20",
             "16:00",
@@ -184,12 +182,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-26",
-            "time": "23:50",
-            "datetime": "2026-12-26T23:50:00",
-            "weekday": "sábado"
-          },
           {
             "date": "2026-12-27",
             "time": "15:20",
@@ -370,7 +362,7 @@
           "title": "AVENGERS DOOMSDAY - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-26",
+          "release_date": "2026-12-27",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"

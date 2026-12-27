@@ -414,19 +414,24 @@
     "time_end": "",
     "start_datetime": "2026-12-27T20:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>El ciclo <strong>Susini Cine-Café</strong> llega a su última función del año y lo hace con una propuesta muy pedida por su público: cine japonés. El <strong>domingo 27 de diciembre</strong>, a las <strong>20</strong>, <strong>El Atelier Espacio Cultural</strong> (Av. Mate de Luna 2930) proyectará <strong>«Linda Linda Linda»</strong>, la película dirigida por <strong>Nobuhiro Yamashita</strong> en 2005. La entrada es <strong>libre y gratuita</strong>.</p><h2>Cine japonés para cerrar la temporada</h2><p>Después de mucho tiempo sin títulos de Japón en su programación, el ciclo vuelve a ese cine con una película que sus propios seguidores venían reclamando. «Linda Linda Linda» sigue a un grupo de chicas de secundaria que arman una banda, una historia con guitarras, amistad y mucha música que encaja perfecto con el espíritu de una noche de domingo entre amigos.</p><h2>Función especial con Moscow on Fire</h2><p>La despedida trae un plus: antes de la película, la banda tucumana <strong>Moscow on Fire</strong> presentará <strong>«Clueless ;)»</strong>, su primer videoclip, que forma parte del álbum <strong>«2001»</strong>. Una buena oportunidad para conocer de primera mano el trabajo audiovisual de una banda local en pantalla grande.</p><h2>Café y galletas antes de la peli</h2><p>Fiel a su formato de cine-café, la previa de la proyección tendrá <strong>café y galletas veganas</strong> para compartir antes de que se apaguen las luces. Un plan tranquilo, cultural y sin costo para cerrar el último fin de semana del año.</p><h2>Un domingo distinto en la ciudad</h2><p>Si estás buscando qué hacer en Tucumán este domingo y te gusta el cine de autor, la música independiente o simplemente un buen encuentro en un espacio cultural, esta función es para vos. Acercate temprano, sumá a tus amigos y despedí el año con Susini en El Atelier.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> proyección de «Linda Linda Linda» (Nobuhiro Yamashita, 2005) y presentación del videoclip «Clueless ;)» de Moscow on Fire</li><li><strong>Cuándo:</strong> domingo 27 de diciembre, a las 20</li><li><strong>Dónde:</strong> El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán</li><li><strong>Entrada:</strong> libre y gratuita</li><li><strong>Extra:</strong> café y galletas veganas antes de la película</li></ul><p>Fuente: Susini Cine-Café (Instagram @susini.cinecafe)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
-    "highlighted_metadata": {},
+    "description": "El ciclo Susini Cine-Café llega a su última función del año y lo hace con una propuesta muy pedida por su público: cine japonés. El domingo 27 de diciembre , a las 20 , El Atelier Espacio Cultural (Av. Mate de Luna 2930) proyectará «Linda Linda Linda» , la película dirigida por Nobuhiro Yamashita en 2005. La entrada es libre y gratuita . Cine japonés para cerrar la temporada Después de mucho tiempo sin títulos de Japón en su programación, el ciclo vuelve a ese cine con una película que sus propios seguidores venían reclamando. «Linda Linda Linda» sigue a un grupo de chicas de secundaria que arman una banda, una historia con guitarras, amistad y mucha música que encaja perfecto con el espíritu de una noche de domingo entre amigos. Función especial con Moscow on Fire La despedida trae un plus: antes de la película, la banda tucumana Moscow on Fire presentará «Clueless ;)» , su primer videoclip, que forma parte del álbum «2001» . Una buena oportunidad para conocer de primera mano el trabajo audiovisual de una banda local en pantalla grande. Café y galletas antes de la peli Fiel a su formato de cine-café, la previa de la proyección tendrá café y galletas veganas para compartir antes de que se apaguen las luces. Un plan tranquilo, cultural y sin costo para cerrar el último fin de semana del año. Un domingo distinto en la ciudad Si estás buscando qué hacer en Tucumán este domingo y te gusta el cine de autor, la música independiente o simplemente un buen encuentro en un espacio cultural, esta función es para vos. Acercate temprano, sumá a tus amigos y despedí el año con Susini en El Atelier.\n\nQué: proyección de «Linda Linda Linda» (Nobuhiro Yamashita, 2005) y presentación del videoclip «Clueless ;)» de Moscow on Fire Cuándo: domingo 27 de diciembre, a las 20 Dónde: El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán Entrada: libre y gratuita Extra: café y galletas veganas antes de la película Fuente: Susini Cine-Café (Instagram @susini.cinecafe)",
+    "highlighted_metadata": {
+      "qué": "proyección de «Linda Linda Linda» (Nobuhiro Yamashita, 2005) y presentación del videoclip «Clueless ;)» de Moscow on Fire Cuándo: domingo 27 de diciembre, a las 20 Dónde: El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán Entrada: libre y gratuita Extra: café y galletas veganas antes de la película Fuente: Susini Cine-Café (Instagram @susini.cinecafe)"
+    },
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/linda-linda-linda-susini-cine-cafe-el-atelier.jpg",
     "price": null,
     "currency": "",
-    "is_free": false,
+    "is_free": true,
     "location": "El Atelier Espacio Cultural",
     "address": "Av. Mate de Luna 2930, San Miguel de Tucumán",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Cine",
+      "Gratis"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=El+Atelier+Espacio+Cultural%2C+Av.+Mate+de+Luna+2930%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -456,11 +461,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-27",
       "card_time": "20:00",
       "date": "title_day",
@@ -470,10 +475,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "El ciclo Susini Cine-Café despide el año el domingo 27 de diciembre a las 20 en El Atelier Espacio Cultural, ubicado en Av. Mate de Luna 2930. La función incluye la proyección de la película japonesa «Linda Linda Linda» y el estreno del videoclip de la banda local Moscow on Fire. La entrada es libre y gratuita e incluye café y galletas veganas en la previa.",
+    "summary": "El ciclo Susini Cine-Café despide el año el domingo 27 de diciembre a las 20 en El Atelier Espacio Cultural, ubicado en Av. Mate de Luna 2930. La velada incluye la proyección de la película japonesa Linda Linda Linda y el estreno del videoclip Clueless de la banda local Moscow on Fire. La entrada es libre y gratuita, y habrá café y galletas veganas en la previa.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "b334a008462779732721383576bb9a49ca1ea160abad023f94afc82d6465d7ce"
+    "summary_source_hash": "a16b5620e3b639835fb82dc4a49fe346cf67763905be7ee87820eef3af27455f"
   },
   {
     "id": "48313",
@@ -486,19 +491,24 @@
     "time_end": "",
     "start_datetime": "2026-12-27T20:30:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>San Pedro de Colalao suma una propuesta especial para estas Fiestas. Del <strong>miércoles 23 al domingo 27 de diciembre</strong>, la <strong>Gruta de Lourdes</strong> se ilumina con <strong>«Lourdes, un mensaje de amor»</strong>, una experiencia inmersiva de arte y fe que, a través del mapping, recrea las apariciones de Nuestra Señora de Lourdes. Hay funciones a las <strong>20.30 y a las 21</strong>, con <strong>entrada gratuita</strong>.</p><h2>Arte, luz y devoción en la villa veraniega</h2><p>La propuesta forma parte de la Ruta de la Fe que impulsa Tucumán Turismo junto a la Comuna de San Pedro de Colalao y el Arzobispado de Tucumán. Las proyecciones transforman la gruta en un escenario de imágenes y música que narra la historia de las apariciones de la Virgen, en uno de los rincones más queridos del valle.</p><h2>Funciones y recomendaciones</h2><p>El espectáculo se presenta de miércoles a domingos, con dos funciones por noche: 20.30 y 21. Conviene llegar unos minutos antes para conseguir una buena ubicación. La actividad se suspende en caso de lluvia, así que antes de salir revisá el pronóstico.</p><h2>Una escapada ideal para estas Fiestas</h2><p>Si estás armando tu agenda de qué hacer en Tucumán esta semana, una noche en San Pedro de Colalao es un plan perfecto: aire fresco, paseo por la villa y un espectáculo que emociona a grandes y chicos. Anotá la fecha, sumá a la familia y viví la Navidad de una manera distinta.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> «Lourdes, un mensaje de amor», mapping y experiencia inmersiva de arte y fe</li><li><strong>Cuándo:</strong> del miércoles 23 al domingo 27 de diciembre, funciones a las 20.30 y a las 21</li><li><strong>Dónde:</strong> Gruta de Lourdes, San Pedro de Colalao</li><li><strong>Entrada:</strong> libre y gratuita</li><li><strong>Importante:</strong> se suspende por lluvia</li></ul><p>Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
-    "highlighted_metadata": {},
+    "description": "San Pedro de Colalao suma una propuesta especial para estas Fiestas. Del miércoles 23 al domingo 27 de diciembre , la Gruta de Lourdes se ilumina con «Lourdes, un mensaje de amor» , una experiencia inmersiva de arte y fe que, a través del mapping, recrea las apariciones de Nuestra Señora de Lourdes. Hay funciones a las 20.30 y a las 21 , con entrada gratuita . Arte, luz y devoción en la villa veraniega La propuesta forma parte de la Ruta de la Fe que impulsa Tucumán Turismo junto a la Comuna de San Pedro de Colalao y el Arzobispado de Tucumán. Las proyecciones transforman la gruta en un escenario de imágenes y música que narra la historia de las apariciones de la Virgen, en uno de los rincones más queridos del valle. Funciones y recomendaciones El espectáculo se presenta de miércoles a domingos, con dos funciones por noche: 20.30 y 21. Conviene llegar unos minutos antes para conseguir una buena ubicación. La actividad se suspende en caso de lluvia, así que antes de salir revisá el pronóstico. Una escapada ideal para estas Fiestas Si estás armando tu agenda de qué hacer en Tucumán esta semana, una noche en San Pedro de Colalao es un plan perfecto: aire fresco, paseo por la villa y un espectáculo que emociona a grandes y chicos. Anotá la fecha, sumá a la familia y viví la Navidad de una manera distinta.\n\nQué: «Lourdes, un mensaje de amor», mapping y experiencia inmersiva de arte y fe Cuándo: del miércoles 23 al domingo 27 de diciembre, funciones a las 20.30 y a las 21 Dónde: Gruta de Lourdes, San Pedro de Colalao Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "«Lourdes, un mensaje de amor», mapping y experiencia inmersiva de arte y fe Cuándo: del miércoles 23 al domingo 27 de diciembre, funciones a las 20.30 y a las 21 Dónde: Gruta de Lourdes, San Pedro de Colalao Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)"
+    },
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/lourdes-un-mensaje-de-amor-san-pedro-de-colalao.jpg",
     "price": null,
     "currency": "",
-    "is_free": false,
+    "is_free": true,
     "location": "Gruta de Lourdes – San Pedro de Colalao",
     "address": "San Pedro de Colalao, Tucumán",
     "city": "San Pedro de Colalao",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Gruta+de+Lourdes+%E2%80%93+San+Pedro+de+Colalao%2C+San+Pedro+de+Colalao%2C+Tucum%C3%A1n",
@@ -528,11 +538,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-27",
       "card_time": "20:30",
       "date": "title_day",
@@ -542,10 +552,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "Del 23 al 27 de diciembre se presenta «Lourdes, un mensaje de amor», una experiencia inmersiva de mapping y fe que recrea las apariciones de la Virgen. Las funciones son a las 20.30 y 21 horas en la Gruta de Lourdes de San Pedro de Colalao, con entrada libre y gratuita. La actividad se suspende por lluvia.",
+    "summary": "Del miércoles 23 al domingo 27 de diciembre se presenta el espectáculo inmersivo de mapping «Lourdes, un mensaje de amor» en la Gruta de Lourdes de San Pedro de Colalao. Las funciones son a las 20:30 y 21:00 horas, con entrada libre y gratuita, y la actividad se suspende en caso de lluvia.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "53f2ef0629465408839ce77f742040c5884f5b9f0bf3a8c1395516c22652137a"
+    "summary_source_hash": "7f168f7c2706d95cc36dc00ee27b6e3a2ca2ec9b5652664d9c280e72f1937f7b"
   },
   {
     "id": "48312",
@@ -558,19 +568,24 @@
     "time_end": "",
     "start_datetime": "2026-12-27T20:30:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>Una de las postales más altas de Tucumán se transforma cada noche en una experiencia de luz y color. Del <strong>jueves 24 al domingo 27 de diciembre</strong>, la explanada del <strong>Cristo Bendicente de San Javier</strong> recibe <strong>«Cristo Resplandeciente»</strong>, un show de mapping que se proyecta sobre la escultura y la convierte en un lienzo luminoso, con funciones a las <strong>20.30 y a las 21</strong>. La propuesta es <strong>gratuita</strong>.</p><h2>Un espectáculo de luz sobre el cerro</h2><p>«Cristo Resplandeciente» forma parte de la Ruta de la Fe que impulsa Tucumán Turismo en estas Fiestas. El mapping recorre la emblemática figura del Cristo Bendicente con imágenes proyectadas que realzan sus formas y su valor simbólico, en un marco natural privilegiado: la cima de San Javier, con la ciudad iluminada a lo lejos.</p><h2>Días, horarios y recomendaciones</h2><p>El espectáculo se presenta de jueves a domingo, con dos pasadas por noche: a las 20.30 y a las 21. Conviene llegar con tiempo para estacionar, ubicarse en la explanada y disfrutar del atardecer en el cerro. Llevá un abrigo liviano: aun en pleno verano, en San Javier la noche refresca. La actividad se suspende en caso de lluvia, así que vale la pena mirar el pronóstico antes de subir.</p><h2>Un plan distinto para las Fiestas</h2><p>Si estás buscando qué hacer en Tucumán en estos días de Navidad, esta es una salida ideal para compartir en familia o con amigos: naturaleza, arte y una de las vistas más lindas de la provincia, sin pagar entrada. Subí al cerro, elegí tu función y dejate sorprender por el Cristo iluminado.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> «Cristo Resplandeciente», show de mapping sobre el Cristo Bendicente</li><li><strong>Cuándo:</strong> del jueves 24 al domingo 27 de diciembre, funciones a las 20.30 y a las 21</li><li><strong>Dónde:</strong> explanada del Cristo Bendicente, San Javier</li><li><strong>Entrada:</strong> libre y gratuita</li><li><strong>Importante:</strong> se suspende por lluvia</li></ul><p>Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
-    "highlighted_metadata": {},
+    "description": "Una de las postales más altas de Tucumán se transforma cada noche en una experiencia de luz y color. Del jueves 24 al domingo 27 de diciembre , la explanada del Cristo Bendicente de San Javier recibe «Cristo Resplandeciente» , un show de mapping que se proyecta sobre la escultura y la convierte en un lienzo luminoso, con funciones a las 20.30 y a las 21 . La propuesta es gratuita . Un espectáculo de luz sobre el cerro «Cristo Resplandeciente» forma parte de la Ruta de la Fe que impulsa Tucumán Turismo en estas Fiestas. El mapping recorre la emblemática figura del Cristo Bendicente con imágenes proyectadas que realzan sus formas y su valor simbólico, en un marco natural privilegiado: la cima de San Javier, con la ciudad iluminada a lo lejos. Días, horarios y recomendaciones El espectáculo se presenta de jueves a domingo, con dos pasadas por noche: a las 20.30 y a las 21. Conviene llegar con tiempo para estacionar, ubicarse en la explanada y disfrutar del atardecer en el cerro. Llevá un abrigo liviano: aun en pleno verano, en San Javier la noche refresca. La actividad se suspende en caso de lluvia, así que vale la pena mirar el pronóstico antes de subir. Un plan distinto para las Fiestas Si estás buscando qué hacer en Tucumán en estos días de Navidad, esta es una salida ideal para compartir en familia o con amigos: naturaleza, arte y una de las vistas más lindas de la provincia, sin pagar entrada. Subí al cerro, elegí tu función y dejate sorprender por el Cristo iluminado.\n\nQué: «Cristo Resplandeciente», show de mapping sobre el Cristo Bendicente Cuándo: del jueves 24 al domingo 27 de diciembre, funciones a las 20.30 y a las 21 Dónde: explanada del Cristo Bendicente, San Javier Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "«Cristo Resplandeciente», show de mapping sobre el Cristo Bendicente Cuándo: del jueves 24 al domingo 27 de diciembre, funciones a las 20.30 y a las 21 Dónde: explanada del Cristo Bendicente, San Javier Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)"
+    },
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/cristo-resplandeciente-san-javier.jpg",
     "price": null,
     "currency": "",
-    "is_free": false,
+    "is_free": true,
     "location": "Explanada del Cristo Bendicente – San Javier",
     "address": "Cerro San Javier, Yerba Buena, Tucumán",
     "city": "Yerba Buena",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Cristo+Bendicente+%E2%80%93+San+Javier%2C+Cerro+San+Javier%2C+Yerba+Buena%2C+Tucum%C3%A1n",
@@ -600,11 +615,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-27",
       "card_time": "20:30",
       "date": "title_day",
@@ -614,10 +629,10 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "Del 24 al 27 de diciembre se realizará «Cristo Resplandeciente», un show gratuito de mapping proyectado sobre el Cristo Bendicente en San Javier. Las funciones serán a las 20.30 y a las 21 en la explanada del cerro y la actividad se suspende por lluvia. Se recomienda llevar abrigo liviano y llegar con anticipación.",
+    "summary": "Cristo Resplandeciente es un show gratuito de mapping proyectado sobre la escultura del Cristo Bendicente en San Javier. Las funciones son del 24 al 27 de diciembre a las 20.30 y 21 en la explanada del cerro, y la actividad se suspende por lluvia. Se recomienda llevar abrigo liviano y llegar con anticipación.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "715ab590e7e044f03f7f45f0cfe276433ade3ba869492a3300cad5546da74d65"
+    "summary_source_hash": "ac1cfcb45f4c919fa83254283e407b7fd6eb54dcefe64062f9e653fa2f31b20c"
   },
   {
     "id": "48302",
@@ -630,11 +645,11 @@
     "time_end": "",
     "start_datetime": "2026-12-27T21:00:00-03:00",
     "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>La danza folklórica tiene una cita especial para cerrar el fin de semana. El <strong>domingo 27 de diciembre</strong>, a las 21, la compañía <strong>Estrella Federal</strong> presentará <strong>«Quimeras»</strong> en el <strong>Teatro Puerto Libertad</strong>, un espectáculo con dirección de <strong>Andrea Sosa</strong>.</p><h2>Estrella Federal sube al escenario</h2><p>Estrella Federal es una prestigiosa compañía de danzas folklóricas de Tucumán. En «Quimeras», sus bailarines suben al escenario bajo la dirección de Andrea Sosa, en una función pensada para disfrutar de la danza de nuestra tierra.</p><h2>Un plan para el domingo</h2><p>El Teatro Puerto Libertad, en Las Piedras 1850, será el escenario de esta función que llega en plena semana de fiestas, ideal para quienes buscan qué hacer en familia o con amigos antes de que termine el año.</p><h2>Cómo conseguir las entradas</h2><p>Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas de la compañía. Reservá la tuya con tiempo y acompañá a la danza folklórica tucumana en una noche de escenario.</p><h2>Resumen</h2><ul><li><strong>Espectáculo:</strong> «Quimeras», de la compañía de danzas folklóricas Estrella Federal</li><li><strong>Dirección:</strong> Andrea Sosa</li><li><strong>Fecha:</strong> domingo 27 de diciembre de 2026</li><li><strong>Hora:</strong> 21</li><li><strong>Lugar:</strong> Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán</li><li><strong>Entradas:</strong> anticipadas a $15.000, con los artistas</li></ul><p><em>Fuente: Instagram de Teatro Puerto Libertad (instagram.com/p/Dg69wS8JueK/)</em></p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
+    "description": "La danza folklórica tiene una cita especial para cerrar el fin de semana. El domingo 27 de diciembre , a las 21, la compañía Estrella Federal presentará «Quimeras» en el Teatro Puerto Libertad , un espectáculo con dirección de Andrea Sosa . Estrella Federal sube al escenario Estrella Federal es una prestigiosa compañía de danzas folklóricas de Tucumán. En «Quimeras», sus bailarines suben al escenario bajo la dirección de Andrea Sosa, en una función pensada para disfrutar de la danza de nuestra tierra. Un plan para el domingo El Teatro Puerto Libertad, en Las Piedras 1850, será el escenario de esta función que llega en plena semana de fiestas, ideal para quienes buscan qué hacer en familia o con amigos antes de que termine el año. Cómo conseguir las entradas Las entradas anticipadas cuestan $15.000 y se consiguen directamente con los artistas de la compañía. Reservá la tuya con tiempo y acompañá a la danza folklórica tucumana en una noche de escenario. Resumen Espectáculo: «Quimeras», de la compañía de danzas folklóricas Estrella Federal Dirección: Andrea Sosa Fecha: domingo 27 de diciembre de 2026 Hora: 21 Lugar: Teatro Puerto Libertad, Las Piedras 1850, San Miguel de Tucumán Entradas: anticipadas a $15.000, con los artistas Fuente: Instagram de Teatro Puerto Libertad (instagram.com/p/Dg69wS8JueK/)",
     "highlighted_metadata": {},
     "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/quimeras-estrella-federal-teatro-puerto-libertad.jpg",
-    "price": null,
-    "currency": "",
+    "price": 15000.0,
+    "currency": "ARS",
     "is_free": false,
     "location": "Teatro Puerto Libertad",
     "address": "Las Piedras 1850, San Miguel de Tucumán",
@@ -642,7 +657,9 @@
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Teatro"
+    ],
     "tags": [],
     "map_urls": [],
     "map_search_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Puerto+Libertad%2C+Las+Piedras+1850%2C+San+Miguel+de+Tucum%C3%A1n",
@@ -672,11 +689,11 @@
         "source": "jsonld",
         "score": 0.9
       },
-      "overall": 0.91
+      "overall": 0.96
     },
     "_sources": {
       "page_status": 200,
-      "rest_status": 429,
+      "rest_status": 200,
       "card_date": "2026-12-27",
       "card_time": "21:00",
       "date": "title_day",
@@ -686,7 +703,7 @@
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "La compañía de danzas folklóricas Estrella Federal presentará el espectáculo «Quimeras», bajo la dirección de Andrea Sosa. La función será el domingo 27 de diciembre de 2026, a las 21, en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas anticipadas cuestan $15.000 y se pueden conseguir directamente con los artistas de la compañía.",
+    "summary": "La compañía de danzas folklóricas Estrella Federal presenta el espectáculo «Quimeras», dirigido por Andrea Sosa. La función será el domingo 27 de diciembre de 2026, a las 21, en el Teatro Puerto Libertad, ubicado en Las Piedras 1850, San Miguel de Tucumán. Las entradas anticipadas cuestan $15.000 y se pueden conseguir directamente con los artistas de la compañía.",
     "summary_generated": true,
     "summary_version": 1,
     "summary_source_hash": "47545b7c5ad7192374256db557e18873c47bb8420e99a40e9d5710a01249651b"

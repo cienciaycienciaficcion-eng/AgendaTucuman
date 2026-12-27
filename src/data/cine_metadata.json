@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-27T02:56:45.133973-03:00",
+  "generated_at": "2026-12-27T10:32:10.491843-03:00",
   "source_policy": "Cinemacenter-only",
   "movies": [
     {
@@ -57,7 +57,7 @@
       "title": "AVENGERS DOOMSDAY - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-26",
+      "release_date": "2026-12-27",
       "duration_minutes": 165,
       "genres": [
         "Ciencia Ficción"
