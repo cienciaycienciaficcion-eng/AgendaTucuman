@@ -1,13 +1,13 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-27T10:32:10.491843-03:00",
+  "generated_at": "2026-12-27T19:25:17.994545-03:00",
   "source_policy": "Cinemacenter-only",
   "movies": [
     {
       "title": "DUNA: PARTE TRES - 2D CAST",
       "original_title": null,
       "year": 2026,
-      "release_date": "2026-12-27",
+      "release_date": "2026-12-28",
       "duration_minutes": 150,
       "genres": [
         "Acción Drama Ciencia Ficción"

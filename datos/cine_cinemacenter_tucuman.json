@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-27T10:32:10.491970-03:00",
+  "generated_at": "2026-12-27T19:25:17.994686-03:00",
   "reference_date": "2026-12-27",
   "source": {
     "name": "Cinemacenter",
@@ -8,7 +8,7 @@
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "57ecedde4bbb1db980ec61da63ea92f858fe96715bc737fe2b564d3695ba70fd"
+    "pdf_sha256": "77a3e15de96bbf516a80e59931b767953a7c5ae4ae5834c25e3dd7262e02dd90"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -36,9 +36,7 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "21:00"
-          ],
+          "domingo": [],
           "lunes": [
             "21:00"
           ],
@@ -50,12 +48,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-27",
-            "time": "21:00",
-            "datetime": "2026-12-27T21:00:00",
-            "weekday": "domingo"
-          },
           {
             "date": "2026-12-28",
             "time": "21:00",
@@ -80,7 +72,7 @@
           "title": "DUNA: PARTE TRES - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-27",
+          "release_date": "2026-12-28",
           "duration_minutes": 150,
           "genres": [
             "Acción Drama Ciencia Ficción"
@@ -144,9 +136,7 @@
           "viernes": [],
           "sábado": [],
           "domingo": [
-            "15:20",
             "16:00",
-            "17:40",
             "18:20",
             "18:40",
             "20:30",
@@ -184,20 +174,8 @@
         "occurrences": [
           {
             "date": "2026-12-27",
-            "time": "15:20",
-            "datetime": "2026-12-27T15:20:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-27",
             "time": "16:00",
             "datetime": "2026-12-27T16:00:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-27",
-            "time": "17:40",
-            "datetime": "2026-12-27T17:40:00",
             "weekday": "domingo"
           },
           {
