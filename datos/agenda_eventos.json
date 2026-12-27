@@ -1,166 +1,5 @@
 [
   {
-    "id": "48316",
-    "source": "MEC",
-    "title": "25 y 26 de Diciembre | La feria «Manos que crean» de Casa Azul reúne a familias emprendedoras en la plaza Libertad",
-    "url": "https://agendatucuman.com.ar/eventos/25-y-26-de-diciembre-la-feria-manos-que-crean-de-casa-azul-reune-a-familias-emprendedoras-en-la-plaza-libertad/",
-    "date_start": "2026-12-25",
-    "date_end": "2026-12-26",
-    "time_start": "18:00",
-    "time_end": "",
-    "start_datetime": "2026-12-25T18:00:00-03:00",
-    "end_datetime": "",
-    "description": "Una feria con un propósito que vale la pena acompañar. El viernes 25 y el sábado 26 de diciembre , de 18 a 21.30 , la plaza Libertad (Alberdi y Las Piedras) recibe la feria emprendedora «Manos que crean» , un espacio impulsado por Casa Azul para apoyar el trabajo artesanal de familias de niños y niñas con Condición del Espectro Autista (CEA). Artesanías, gastronomía y productos locales La feria reúne puestos de artesanías, propuestas gastronómicas y productos elaborados por las familias emprendedoras de Casa Azul. Es una buena oportunidad para hacer una compra con sentido y conocer de cerca el trabajo de quienes participan del proyecto. Baile y talleres para toda la familia Según la agenda municipal, la jornada del sábado se completa con clases de baile, folclore y talleres culturales para compartir en familia. La entrada es libre y gratuita, y la actividad se suspende en caso de lluvia. Un plan solidario para el finde Si estás buscando qué hacer en Tucumán estos días de Fiestas, date una vuelta por la plaza Libertad: vas a encontrar productos hechos con dedicación y vas a estar apoyando una iniciativa inclusiva.\n\nQué: feria emprendedora «Manos que crean», de Casa Azul Cuándo: viernes 25 y sábado 26 de diciembre, de 18 a 21.30 Dónde: plaza Libertad, Alberdi y Las Piedras, San Miguel de Tucumán Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "feria emprendedora «Manos que crean», de Casa Azul Cuándo: viernes 25 y sábado 26 de diciembre, de 18 a 21.30 Dónde: plaza Libertad, Alberdi y Las Piedras, San Miguel de Tucumán Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/feria-manos-que-crean-casa-azul.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Plaza Libertad",
-    "address": "Alberdi 250",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Libertad%2C+Alberdi+250%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-25",
-        "time_start": "18:00",
-        "time_end": "",
-        "start_datetime": "2026-12-25T18:00:00-03:00",
-        "end_datetime": ""
-      },
-      {
-        "date": "2026-12-26",
-        "time_start": "18:00",
-        "time_end": "",
-        "start_datetime": "2026-12-26T18:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_days",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-26",
-      "card_time": "18:00",
-      "date": "title_days",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "La feria emprendedora Manos que crean, impulsada por Casa Azul, se realizará el viernes 25 y sábado 26 de diciembre de 18 a 21.30 en la plaza Libertad, ubicada en Alberdi y Las Piedras. El evento solidario ofrece artesanías, gastronomía, clases de baile y talleres familiares elaborados por familias de niños con CEA. La entrada es libre y gratuita y la actividad se suspende en caso de lluvia.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "2d22d7a5b47625a792914c77e34fd5058560d964db739f739118d0adb1622a81"
-  },
-  {
-    "id": "48322",
-    "source": "MEC",
-    "title": "26 de Diciembre | Paseos gratuitos en bicicletas acuáticas por el lago San Miguel del Parque 9 de Julio",
-    "url": "https://agendatucuman.com.ar/eventos/26-de-diciembre-paseos-gratuitos-en-bicicletas-acuaticas-por-el-lago-san-miguel-del-parque-9-de-julio/",
-    "date_start": "2026-12-26",
-    "date_end": "2026-12-26",
-    "time_start": "10:00",
-    "time_end": "",
-    "start_datetime": "2026-12-26T10:00:00-03:00",
-    "end_datetime": "",
-    "description": "Con el calor que se siente en Tucumán, un paseo sobre el agua es un plan ideal. El sábado 26 de diciembre , de 10 a 13 y de 15 a 20 , la Municipalidad de San Miguel de Tucumán ofrece paseos gratuitos en bicicletas acuáticas por el lago San Miguel del Parque 9 de Julio . Pedalear sobre el lago Las bicicletas acuáticas permiten recorrer el lago del parque desde otra perspectiva, rodeados de árboles y con la ciudad de fondo. Es una actividad pensada para disfrutar en familia, con amigos o en pareja, y una forma distinta de pasar el día al aire libre. Qué hay que llevar Para acceder a los paseos es necesario presentar el DNI. Las bicicletas se asignan por orden de llegada, así que conviene ir temprano, sobre todo por la tarde. La actividad se suspende en caso de lluvia. Llevá agua, gorra y protector solar. Un sábado al aire libre Si estás pensando qué hacer en Tucumán este fin de semana con los chicos, combiná el paseo en bici acuática con una vuelta por el parque y, a la tardecita, con la Feria Parque 9 de Julio, que funciona de 18 a 00 en avenida Soldati al 300.\n\nQué: paseos gratuitos en bicicletas acuáticas Cuándo: sábado 26 de diciembre, de 10 a 13 y de 15 a 20 Dónde: lago San Miguel, Parque 9 de Julio Requisito: llevar DNI Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
-    "highlighted_metadata": {
-      "qué": "paseos gratuitos en bicicletas acuáticas Cuándo: sábado 26 de diciembre, de 10 a 13 y de 15 a 20 Dónde: lago San Miguel, Parque 9 de Julio Requisito: llevar DNI Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2025/12/Bicicletas-acuaticas.webp",
-    "price": null,
-    "currency": "",
-    "is_free": true,
-    "location": "Lago San Miguel",
-    "address": "Parque 9 de Julio",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Gratis",
-      "Variedades"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Lago+San+Miguel%2C+Parque+9+de+Julio%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-26",
-        "time_start": "10:00",
-        "time_end": "",
-        "start_datetime": "2026-12-26T10:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-26",
-      "card_time": "10:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "El sábado 26 de diciembre, de 10 a 13 y de 15 a 20, se realizan paseos gratuitos en bicicletas acuáticas en el lago San Miguel del Parque 9 de Julio. La actividad es por orden de llegada, requiere presentar DNI y se suspende por lluvia. Se recomienda llevar agua, gorra y protector solar.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "1d1c31782321194d9f9cc166db533ea3e8d3bb2222dc62fded97bc018aea4758"
-  },
-  {
     "id": "48319",
     "source": "MEC",
     "title": "26 y 27 de Diciembre | El Bus Turístico SMT recorre el centro histórico con su circuito cultural",
@@ -229,7 +68,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-26",
+      "card_date": "2026-12-27",
       "card_time": "10:00",
       "date": "title_days",
       "time": "mec_card",
@@ -313,7 +152,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-26",
+      "card_date": "2026-12-27",
       "card_time": "18:00",
       "date": "title_days",
       "time": "mec_card",
@@ -397,7 +236,7 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-26",
+      "card_date": "2026-12-27",
       "card_time": "19:00",
       "date": "title_days",
       "time": "mec_card",
@@ -412,366 +251,6 @@
     "summary_source_hash": "ab6b7315d1548a41085319a376c071651346f572f869f4bdec199b271bcae581"
   },
   {
-    "id": "48321",
-    "source": "MEC",
-    "title": "26 de Diciembre | El Cementerio del Oeste abre sus puertas de noche con visitas guiadas gratuitas",
-    "url": "https://agendatucuman.com.ar/eventos/26-de-diciembre-el-cementerio-del-oeste-abre-sus-puertas-de-noche-con-visitas-guiadas-gratuitas/",
-    "date_start": "2026-12-26",
-    "date_end": "2026-12-26",
-    "time_start": "20:00",
-    "time_end": "",
-    "start_datetime": "2026-12-26T20:00:00-03:00",
-    "end_datetime": "",
-    "description": "",
-    "highlighted_metadata": {},
-    "image": "",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-26",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-12-26T20:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "",
-        "score": 0
-      },
-      "overall": 0.63
-    },
-    "_sources": {
-      "page_status": 429,
-      "rest_status": 429,
-      "card_date": "2026-12-26",
-      "card_time": "20:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "",
-      "jsonld_count": 0,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "",
-    "summary_generated": false,
-    "summary_version": 1,
-    "summary_source_hash": ""
-  },
-  {
-    "id": "48318",
-    "source": "MEC",
-    "title": "26 de Diciembre | «Las luces de mi ciudad»: el Bus Turístico SMT propone un recorrido nocturno por la capital",
-    "url": "https://agendatucuman.com.ar/eventos/26-de-diciembre-las-luces-de-mi-ciudad-el-bus-turistico-smt-propone-un-recorrido-nocturno-por-la-capital/",
-    "date_start": "2026-12-26",
-    "date_end": "2026-12-26",
-    "time_start": "20:00",
-    "time_end": "",
-    "start_datetime": "2026-12-26T20:00:00-03:00",
-    "end_datetime": "",
-    "description": "",
-    "highlighted_metadata": {},
-    "image": "",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-26",
-        "time_start": "20:00",
-        "time_end": "",
-        "start_datetime": "2026-12-26T20:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "",
-        "score": 0
-      },
-      "overall": 0.63
-    },
-    "_sources": {
-      "page_status": 429,
-      "rest_status": 429,
-      "card_date": "2026-12-26",
-      "card_time": "20:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "",
-      "jsonld_count": 0,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "",
-    "summary_generated": false,
-    "summary_version": 1,
-    "summary_source_hash": ""
-  },
-  {
-    "id": "48300",
-    "source": "MEC",
-    "title": "26 de Diciembre | Konstantin Sibold abre en Tucumán su gira sudamericana con una noche electrónica en el Palacio de los Deportes",
-    "url": "https://agendatucuman.com.ar/eventos/26-de-diciembre-konstantin-sibold-abre-en-tucuman-su-gira-sudamericana-con-una-noche-electronica-en-el-palacio-de-los-deportes/",
-    "date_start": "2026-12-26",
-    "date_end": "2026-12-26",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-12-26T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "",
-    "highlighted_metadata": {},
-    "image": "",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-26",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-12-26T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "",
-        "score": 0
-      },
-      "overall": 0.63
-    },
-    "_sources": {
-      "page_status": 429,
-      "rest_status": 429,
-      "card_date": "2026-12-26",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "",
-      "jsonld_count": 0,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "",
-    "summary_generated": false,
-    "summary_version": 1,
-    "summary_source_hash": ""
-  },
-  {
-    "id": "48314",
-    "source": "MEC",
-    "title": "26 de Diciembre | La Escondida arma una Noche Pre Cosquín con los artistas que representarán a Tucumán en el certamen",
-    "url": "https://agendatucuman.com.ar/eventos/26-de-diciembre-la-escondida-arma-una-noche-pre-cosquin-con-los-artistas-que-representaran-a-tucuman-en-el-certamen/",
-    "date_start": "2026-12-26",
-    "date_end": "2026-12-26",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-12-26T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "",
-    "highlighted_metadata": {},
-    "image": "",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-26",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-12-26T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "",
-        "score": 0
-      },
-      "overall": 0.63
-    },
-    "_sources": {
-      "page_status": 429,
-      "rest_status": 429,
-      "card_date": "2026-12-26",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "",
-      "jsonld_count": 0,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "",
-    "summary_generated": false,
-    "summary_version": 1,
-    "summary_source_hash": ""
-  },
-  {
-    "id": "48329",
-    "source": "MEC",
-    "title": "26 de Diciembre | Ricardo Carrizo encabeza una Noche de Folclore en la Peña El Cardón con Sofía Castaño y Alina Di Vece",
-    "url": "https://agendatucuman.com.ar/eventos/26-de-diciembre-ricardo-carrizo-encabeza-una-noche-de-folclore-en-la-pena-el-cardon-con-sofia-castano-y-alina-di-vece/",
-    "date_start": "2026-12-26",
-    "date_end": "2026-12-26",
-    "time_start": "22:00",
-    "time_end": "",
-    "start_datetime": "2026-12-26T22:00:00-03:00",
-    "end_datetime": "",
-    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>La <strong>Peña Cultural El Cardón</strong> prepara su último show del año y lo hace con música de raíz. Este <strong>sábado 26 de diciembre</strong>, a las <strong>22</strong>, la casona de <strong>Las Heras 50</strong>, en pleno centro de San Miguel de Tucumán, presenta una <strong>Noche de Folclore</strong> encabezada por <strong>Ricardo Carrizo</strong>, con <strong>Sofía Castaño</strong> y <strong>Alina Di Vece</strong> como artistas invitadas.</p><h2>Un cierre de año a puro folclore</h2><p>Bajo la consigna de un «fin de semana navideño», El Cardón despide la temporada con una velada pensada para disfrutar de la música en vivo de cerca. Ricardo Carrizo, guitarra en mano, será el anfitrión de una noche en la que también sonarán las voces de dos artistas invitadas, en un formato íntimo y bien peñero.</p><h2>Comidas regionales y sin reserva</h2><p>Como es costumbre en la casa, la propuesta se completa con <strong>comidas regionales</strong> para acompañar el show. Además, desde la peña aclararon que <strong>no hace falta reservar</strong>: basta con acercarse a Las Heras 50 para sumarse a la noche.</p><h2>El último show del año en El Cardón</h2><p>Si estás buscando qué hacer en Tucumán este sábado a la noche y te gusta el folclore, esta es una gran opción para despedir el año entre zambas, chacareras y buena comida. Juntá a la familia o a los amigos y date una vuelta por El Cardón: es la última oportunidad de 2026 para disfrutar de un show en la peña.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> Noche de Folclore con Ricardo Carrizo y las artistas invitadas Sofía Castaño y Alina Di Vece</li><li><strong>Cuándo:</strong> sábado 26 de diciembre, a las 22</li><li><strong>Dónde:</strong> Peña Cultural El Cardón, Las Heras 50, San Miguel de Tucumán</li><li><strong>Reservas:</strong> no hace falta reservar</li><li><strong>Además:</strong> comidas regionales</li></ul><p>Fuente: El Cardón – Patio de Comidas (Instagram @elcardonpatiodecomidas)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
-    "highlighted_metadata": {},
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/noche-de-folclore-ricardo-carrizo-pena-el-cardon.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Peña El Cardón",
-    "address": "Las Heras 50, San Miguel de Tucumán",
-    "city": "San Miguel de Tucumán",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+El+Card%C3%B3n%2C+Las+Heras+50%2C+San+Miguel+de+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-26",
-        "time_start": "22:00",
-        "time_end": "",
-        "start_datetime": "2026-12-26T22:00:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.91
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 429,
-      "card_date": "2026-12-26",
-      "card_time": "22:00",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "La Peña Cultural El Cardón despide el año este sábado 26 de diciembre a las 22 con una Noche de Folclore encabezada por Ricardo Carrizo, junto a las invitadas Sofía Castaño y Alina Di Vece. La cita es en Las Heras 50, San Miguel de Tucumán, y habrá venta de comidas regionales. No es necesario realizar reservas previas para asistir al evento.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "94b9d91700fde02097e3c5a27d6365e136083610c9f88192f6b6d0cdbf2bc2cc"
-  },
-  {
     "id": "48320",
     "source": "MEC",
     "title": "27 de Diciembre | El City Tour del Bus Turístico SMT recorre los lugares notables de la ciudad con visita al Cementerio del Oeste",
@@ -782,22 +261,26 @@
     "time_end": "",
     "start_datetime": "2026-12-27T18:00:00-03:00",
     "end_datetime": "",
-    "description": "",
-    "highlighted_metadata": {},
-    "image": "",
+    "description": "El domingo por la tarde tiene un paseo guiado para conocer lo mejor de la capital. El domingo 27 de diciembre a las 18 , el Bus Turístico SMT realiza su City Tour por lugares notables de San Miguel de Tucumán, con salida desde la plaza Independencia y una parada especial en el Cementerio del Oeste . Los puntos más emblemáticos Se trata de un recorrido guiado que pasa por los sitios más representativos de la ciudad, con explicaciones sobre su historia y su valor patrimonial. El paseo incluye una visita al Cementerio del Oeste, uno de los espacios con mayor riqueza histórica y arquitectónica de Tucumán. Cómo participar La inscripción se realiza a través del formulario del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también está disponible la grilla de horarios de todas las salidas. La partida es desde la parada del Bus Turístico, en calle Laprida primera cuadra, frente a la plaza Independencia. Una tarde para redescubrir la ciudad Si te preguntás qué hacer en Tucumán el domingo, este City Tour combina paseo, historia y patrimonio en un mismo plan. Y al regresar, la plaza Independencia te espera con las ferias municipales y el concierto de la Banda de Música Municipal a las 19.\n\nQué: City Tour por lugares notables, con visita al Cementerio del Oeste Cuándo: domingo 27 de diciembre, 18 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "City Tour por lugares notables, con visita al Cementerio del Oeste Cuándo: domingo 27 de diciembre, 18 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/city-tour-cementerio-del-oeste.jpg",
     "price": null,
     "currency": "",
     "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
+    "location": "Parada del Bus Turístico SMT - Plaza Independencia",
+    "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
+    "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Variedades"
+    ],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -821,27 +304,27 @@
         "has_end": false
       },
       "location": {
-        "source": "",
-        "score": 0
+        "source": "jsonld",
+        "score": 0.9
       },
-      "overall": 0.63
+      "overall": 0.96
     },
     "_sources": {
-      "page_status": 429,
-      "rest_status": 429,
+      "page_status": 200,
+      "rest_status": 200,
       "card_date": "2026-12-27",
       "card_time": "18:00",
       "date": "title_day",
       "time": "mec_card",
-      "location": "",
-      "jsonld_count": 0,
+      "location": "jsonld",
+      "jsonld_count": 2,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "",
-    "summary_generated": false,
+    "summary": "El Bus Turístico SMT realiza un paseo guiado por los lugares notables de San Miguel de Tucumán, incluyendo una visita al Cementerio del Oeste. La actividad es el domingo 27 de diciembre a las 18 h, con salida desde la parada de plaza Independencia en Laprida 50. La inscripción se realiza a través del formulario online del Bus Turístico de la Municipalidad.",
+    "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": ""
+    "summary_source_hash": "6e91b41a956d548e6f93c03482bd11e40724009c464ed5acad8d57db48d0fd27"
   },
   {
     "id": "48317",
@@ -854,22 +337,27 @@
     "time_end": "",
     "start_datetime": "2026-12-27T19:00:00-03:00",
     "end_datetime": "",
-    "description": "",
-    "highlighted_metadata": {},
-    "image": "",
+    "description": "La música vuelve a sonar en el corazón de la ciudad para despedir el año. El domingo 27 de diciembre a las 19 , la Banda de Música Municipal «Maestro Luzbel Giacobbe» brinda un concierto gratuito en la plaza Independencia , una de las propuestas destacadas de la agenda municipal para el último fin de semana de 2026. La banda de la ciudad, al aire libre La formación municipal es una de las agrupaciones con más historia de San Miguel de Tucumán y suele acompañar las fechas importantes de la capital. Esta vez sale a la plaza para compartir su repertorio con vecinos y visitantes, en un concierto abierto a todo público. Un domingo con música y feria El concierto coincide con las ferias municipales que se instalan ese mismo día en la plaza Independencia, con paseo gastronómico y puestos de emprendedores desde las 17 y las 17.30. Así que se puede armar un plan completo: recorrer los puestos, comer algo y quedarse a escuchar a la banda. La actividad se suspende en caso de lluvia. El cierre ideal del finde Si estás buscando qué hacer en Tucumán el domingo a la tarde, esta es una propuesta gratuita y para toda la familia. Llevá a los chicos, acercá una silla o buscá un banco a la sombra de los naranjos y disfrutá del concierto.\n\nQué: concierto de la Banda de Música Municipal «Maestro Luzbel Giacobbe» Cuándo: domingo 27 de diciembre, 19 h Dónde: plaza Independencia, San Miguel de Tucumán Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "concierto de la Banda de Música Municipal «Maestro Luzbel Giacobbe» Cuándo: domingo 27 de diciembre, 19 h Dónde: plaza Independencia, San Miguel de Tucumán Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/banda-de-musica-municipal-plaza-independencia.jpg",
     "price": null,
     "currency": "",
-    "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
+    "is_free": true,
+    "location": "Plaza Independencia",
+    "address": "Laprida 50",
+    "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
-    "categories": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -893,27 +381,27 @@
         "has_end": false
       },
       "location": {
-        "source": "",
-        "score": 0
+        "source": "jsonld",
+        "score": 0.9
       },
-      "overall": 0.63
+      "overall": 0.96
     },
     "_sources": {
-      "page_status": 429,
-      "rest_status": 429,
+      "page_status": 200,
+      "rest_status": 200,
       "card_date": "2026-12-27",
       "card_time": "19:00",
       "date": "title_day",
       "time": "mec_card",
-      "location": "",
-      "jsonld_count": 0,
+      "location": "jsonld",
+      "jsonld_count": 2,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "",
-    "summary_generated": false,
+    "summary": "El domingo 27 de diciembre de 2026 a las 19 h, la Banda de Música Municipal «Maestro Luzbel Giacobbe» ofrecerá un concierto gratuito al aire libre en la plaza Independencia, ubicada en Laprida 50. La actividad forma parte de la agenda municipal para despedir el año y coincide con las ferias gastronómicas y de emprendedores desde las 17 h.",
+    "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": ""
+    "summary_source_hash": "e56143beca77811749d05936cc35909554b233a8daa0496ff1ee905747f2cd27"
   },
   {
     "id": "48328",
@@ -998,22 +486,22 @@
     "time_end": "",
     "start_datetime": "2026-12-27T20:30:00-03:00",
     "end_datetime": "",
-    "description": "",
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>San Pedro de Colalao suma una propuesta especial para estas Fiestas. Del <strong>miércoles 23 al domingo 27 de diciembre</strong>, la <strong>Gruta de Lourdes</strong> se ilumina con <strong>«Lourdes, un mensaje de amor»</strong>, una experiencia inmersiva de arte y fe que, a través del mapping, recrea las apariciones de Nuestra Señora de Lourdes. Hay funciones a las <strong>20.30 y a las 21</strong>, con <strong>entrada gratuita</strong>.</p><h2>Arte, luz y devoción en la villa veraniega</h2><p>La propuesta forma parte de la Ruta de la Fe que impulsa Tucumán Turismo junto a la Comuna de San Pedro de Colalao y el Arzobispado de Tucumán. Las proyecciones transforman la gruta en un escenario de imágenes y música que narra la historia de las apariciones de la Virgen, en uno de los rincones más queridos del valle.</p><h2>Funciones y recomendaciones</h2><p>El espectáculo se presenta de miércoles a domingos, con dos funciones por noche: 20.30 y 21. Conviene llegar unos minutos antes para conseguir una buena ubicación. La actividad se suspende en caso de lluvia, así que antes de salir revisá el pronóstico.</p><h2>Una escapada ideal para estas Fiestas</h2><p>Si estás armando tu agenda de qué hacer en Tucumán esta semana, una noche en San Pedro de Colalao es un plan perfecto: aire fresco, paseo por la villa y un espectáculo que emociona a grandes y chicos. Anotá la fecha, sumá a la familia y viví la Navidad de una manera distinta.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> «Lourdes, un mensaje de amor», mapping y experiencia inmersiva de arte y fe</li><li><strong>Cuándo:</strong> del miércoles 23 al domingo 27 de diciembre, funciones a las 20.30 y a las 21</li><li><strong>Dónde:</strong> Gruta de Lourdes, San Pedro de Colalao</li><li><strong>Entrada:</strong> libre y gratuita</li><li><strong>Importante:</strong> se suspende por lluvia</li></ul><p>Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
     "highlighted_metadata": {},
-    "image": "",
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/lourdes-un-mensaje-de-amor-san-pedro-de-colalao.jpg",
     "price": null,
     "currency": "",
     "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
+    "location": "Gruta de Lourdes – San Pedro de Colalao",
+    "address": "San Pedro de Colalao, Tucumán",
+    "city": "San Pedro de Colalao",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
     "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Gruta+de+Lourdes+%E2%80%93+San+Pedro+de+Colalao%2C+San+Pedro+de+Colalao%2C+Tucum%C3%A1n",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -1037,27 +525,27 @@
         "has_end": false
       },
       "location": {
-        "source": "",
-        "score": 0
+        "source": "jsonld",
+        "score": 0.9
       },
-      "overall": 0.63
+      "overall": 0.91
     },
     "_sources": {
-      "page_status": 429,
+      "page_status": 200,
       "rest_status": 429,
-      "card_date": "2026-12-26",
+      "card_date": "2026-12-27",
       "card_time": "20:30",
       "date": "title_day",
       "time": "mec_card",
-      "location": "",
-      "jsonld_count": 0,
+      "location": "jsonld",
+      "jsonld_count": 2,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "",
-    "summary_generated": false,
+    "summary": "Del 23 al 27 de diciembre se presenta «Lourdes, un mensaje de amor», una experiencia inmersiva de mapping y fe que recrea las apariciones de la Virgen. Las funciones son a las 20.30 y 21 horas en la Gruta de Lourdes de San Pedro de Colalao, con entrada libre y gratuita. La actividad se suspende por lluvia.",
+    "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": ""
+    "summary_source_hash": "53f2ef0629465408839ce77f742040c5884f5b9f0bf3a8c1395516c22652137a"
   },
   {
     "id": "48312",
@@ -1070,22 +558,22 @@
     "time_end": "",
     "start_datetime": "2026-12-27T20:30:00-03:00",
     "end_datetime": "",
-    "description": "",
+    "description": "<div class=\"mec-single-event-description mec-events-content\"><p>Una de las postales más altas de Tucumán se transforma cada noche en una experiencia de luz y color. Del <strong>jueves 24 al domingo 27 de diciembre</strong>, la explanada del <strong>Cristo Bendicente de San Javier</strong> recibe <strong>«Cristo Resplandeciente»</strong>, un show de mapping que se proyecta sobre la escultura y la convierte en un lienzo luminoso, con funciones a las <strong>20.30 y a las 21</strong>. La propuesta es <strong>gratuita</strong>.</p><h2>Un espectáculo de luz sobre el cerro</h2><p>«Cristo Resplandeciente» forma parte de la Ruta de la Fe que impulsa Tucumán Turismo en estas Fiestas. El mapping recorre la emblemática figura del Cristo Bendicente con imágenes proyectadas que realzan sus formas y su valor simbólico, en un marco natural privilegiado: la cima de San Javier, con la ciudad iluminada a lo lejos.</p><h2>Días, horarios y recomendaciones</h2><p>El espectáculo se presenta de jueves a domingo, con dos pasadas por noche: a las 20.30 y a las 21. Conviene llegar con tiempo para estacionar, ubicarse en la explanada y disfrutar del atardecer en el cerro. Llevá un abrigo liviano: aun en pleno verano, en San Javier la noche refresca. La actividad se suspende en caso de lluvia, así que vale la pena mirar el pronóstico antes de subir.</p><h2>Un plan distinto para las Fiestas</h2><p>Si estás buscando qué hacer en Tucumán en estos días de Navidad, esta es una salida ideal para compartir en familia o con amigos: naturaleza, arte y una de las vistas más lindas de la provincia, sin pagar entrada. Subí al cerro, elegí tu función y dejate sorprender por el Cristo iluminado.</p><h2>Datos destacados</h2><ul><li><strong>Qué:</strong> «Cristo Resplandeciente», show de mapping sobre el Cristo Bendicente</li><li><strong>Cuándo:</strong> del jueves 24 al domingo 27 de diciembre, funciones a las 20.30 y a las 21</li><li><strong>Dónde:</strong> explanada del Cristo Bendicente, San Javier</li><li><strong>Entrada:</strong> libre y gratuita</li><li><strong>Importante:</strong> se suspende por lluvia</li></ul><p>Fuente: Ente Tucumán Turismo (tucumanturismo.gob.ar)</p><div class=\"jp-relatedposts\" id=\"jp-relatedposts\"></div></div>",
     "highlighted_metadata": {},
-    "image": "",
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/cristo-resplandeciente-san-javier.jpg",
     "price": null,
     "currency": "",
     "is_free": false,
-    "location": "",
-    "address": "",
-    "city": "",
+    "location": "Explanada del Cristo Bendicente – San Javier",
+    "address": "Cerro San Javier, Yerba Buena, Tucumán",
+    "city": "Yerba Buena",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
     "categories": [],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Cristo+Bendicente+%E2%80%93+San+Javier%2C+Cerro+San+Javier%2C+Yerba+Buena%2C+Tucum%C3%A1n",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
@@ -1109,27 +597,27 @@
         "has_end": false
       },
       "location": {
-        "source": "",
-        "score": 0
+        "source": "jsonld",
+        "score": 0.9
       },
-      "overall": 0.63
+      "overall": 0.91
     },
     "_sources": {
-      "page_status": 429,
+      "page_status": 200,
       "rest_status": 429,
-      "card_date": "2026-12-26",
+      "card_date": "2026-12-27",
       "card_time": "20:30",
       "date": "title_day",
       "time": "mec_card",
-      "location": "",
-      "jsonld_count": 0,
+      "location": "jsonld",
+      "jsonld_count": 2,
       "v11_enrichment_error": "",
       "query_month": "2026-12"
     },
-    "summary": "",
-    "summary_generated": false,
+    "summary": "Del 24 al 27 de diciembre se realizará «Cristo Resplandeciente», un show gratuito de mapping proyectado sobre el Cristo Bendicente en San Javier. Las funciones serán a las 20.30 y a las 21 en la explanada del cerro y la actividad se suspende por lluvia. Se recomienda llevar abrigo liviano y llegar con anticipación.",
+    "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": ""
+    "summary_source_hash": "715ab590e7e044f03f7f45f0cfe276433ade3ba869492a3300cad5546da74d65"
   },
   {
     "id": "48302",
