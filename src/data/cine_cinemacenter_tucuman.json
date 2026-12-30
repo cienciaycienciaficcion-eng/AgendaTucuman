@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-27T19:25:17.994686-03:00",
-  "reference_date": "2026-12-27",
+  "generated_at": "2026-12-30T16:41:22.512134-03:00",
+  "reference_date": "2026-12-30",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "77a3e15de96bbf516a80e59931b767953a7c5ae4ae5834c25e3dd7262e02dd90"
+    "pdf_sha256": "6ea3dee365ebe292ceea5e2a04e73746c4975bb6d37854c2bfce5d792581fd85"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -37,29 +37,13 @@
           "viernes": [],
           "sábado": [],
           "domingo": [],
-          "lunes": [
-            "21:00"
-          ],
-          "martes": [
-            "21:00"
-          ],
+          "lunes": [],
+          "martes": [],
           "miércoles": [
             "21:00"
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-28",
-            "time": "21:00",
-            "datetime": "2026-12-28T21:00:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "21:00",
-            "datetime": "2026-12-29T21:00:00",
-            "weekday": "martes"
-          },
           {
             "date": "2026-12-30",
             "time": "21:00",
@@ -72,7 +56,7 @@
           "title": "DUNA: PARTE TRES - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-28",
+          "release_date": "2026-12-30",
           "duration_minutes": 150,
           "genres": [
             "Acción Drama Ciencia Ficción"
@@ -135,32 +119,9 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "16:00",
-            "18:20",
-            "18:40",
-            "20:30",
-            "22:20",
-            "22:40"
-          ],
-          "lunes": [
-            "16:00",
-            "17:40",
-            "18:20",
-            "18:40",
-            "20:30",
-            "22:20",
-            "22:40"
-          ],
-          "martes": [
-            "16:00",
-            "17:40",
-            "18:20",
-            "18:40",
-            "20:30",
-            "22:20",
-            "22:40"
-          ],
+          "domingo": [],
+          "lunes": [],
+          "martes": [],
           "miércoles": [
             "16:00",
             "17:40",
@@ -172,126 +133,6 @@
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-27",
-            "time": "16:00",
-            "datetime": "2026-12-27T16:00:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-27",
-            "time": "18:20",
-            "datetime": "2026-12-27T18:20:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-27",
-            "time": "18:40",
-            "datetime": "2026-12-27T18:40:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-27",
-            "time": "20:30",
-            "datetime": "2026-12-27T20:30:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-27",
-            "time": "22:20",
-            "datetime": "2026-12-27T22:20:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-27",
-            "time": "22:40",
-            "datetime": "2026-12-27T22:40:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "16:00",
-            "datetime": "2026-12-28T16:00:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "17:40",
-            "datetime": "2026-12-28T17:40:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "18:20",
-            "datetime": "2026-12-28T18:20:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "18:40",
-            "datetime": "2026-12-28T18:40:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "20:30",
-            "datetime": "2026-12-28T20:30:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "22:20",
-            "datetime": "2026-12-28T22:20:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "22:40",
-            "datetime": "2026-12-28T22:40:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "16:00",
-            "datetime": "2026-12-29T16:00:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "17:40",
-            "datetime": "2026-12-29T17:40:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "18:20",
-            "datetime": "2026-12-29T18:20:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "18:40",
-            "datetime": "2026-12-29T18:40:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "20:30",
-            "datetime": "2026-12-29T20:30:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "22:20",
-            "datetime": "2026-12-29T22:20:00",
-            "weekday": "martes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "22:40",
-            "datetime": "2026-12-29T22:40:00",
-            "weekday": "martes"
-          },
           {
             "date": "2026-12-30",
             "time": "16:00",
@@ -340,7 +181,7 @@
           "title": "AVENGERS DOOMSDAY - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-27",
+          "release_date": "2026-12-30",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -399,38 +240,14 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "21:40"
-          ],
-          "lunes": [
-            "21:40"
-          ],
-          "martes": [
-            "21:40"
-          ],
+          "domingo": [],
+          "lunes": [],
+          "martes": [],
           "miércoles": [
             "21:40"
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-27",
-            "time": "21:40",
-            "datetime": "2026-12-27T21:40:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "21:40",
-            "datetime": "2026-12-28T21:40:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "21:40",
-            "datetime": "2026-12-29T21:40:00",
-            "weekday": "martes"
-          },
           {
             "date": "2026-12-30",
             "time": "21:40",
@@ -443,7 +260,7 @@
           "title": "AVENGERS DOOMSDAY - 2D SUB",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-27",
+          "release_date": "2026-12-30",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -502,38 +319,14 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "19:20"
-          ],
-          "lunes": [
-            "19:20"
-          ],
-          "martes": [
-            "19:20"
-          ],
+          "domingo": [],
+          "lunes": [],
+          "martes": [],
           "miércoles": [
             "19:20"
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-27",
-            "time": "19:20",
-            "datetime": "2026-12-27T19:20:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "19:20",
-            "datetime": "2026-12-28T19:20:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "19:20",
-            "datetime": "2026-12-29T19:20:00",
-            "weekday": "martes"
-          },
           {
             "date": "2026-12-30",
             "time": "19:20",
@@ -546,7 +339,7 @@
           "title": "AVENGERS DOOMSDAY - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-27",
+          "release_date": "2026-12-30",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -605,45 +398,14 @@
           "jueves": [],
           "viernes": [],
           "sábado": [],
-          "domingo": [
-            "15:40",
-            "18:10"
-          ],
-          "lunes": [
-            "18:10"
-          ],
-          "martes": [
-            "18:10"
-          ],
+          "domingo": [],
+          "lunes": [],
+          "martes": [],
           "miércoles": [
             "18:10"
           ]
         },
         "occurrences": [
-          {
-            "date": "2026-12-27",
-            "time": "15:40",
-            "datetime": "2026-12-27T15:40:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-27",
-            "time": "18:10",
-            "datetime": "2026-12-27T18:10:00",
-            "weekday": "domingo"
-          },
-          {
-            "date": "2026-12-28",
-            "time": "18:10",
-            "datetime": "2026-12-28T18:10:00",
-            "weekday": "lunes"
-          },
-          {
-            "date": "2026-12-29",
-            "time": "18:10",
-            "datetime": "2026-12-29T18:10:00",
-            "weekday": "martes"
-          },
           {
             "date": "2026-12-30",
             "time": "18:10",
@@ -656,7 +418,7 @@
           "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
           "original_title": null,
           "year": 2026,
-          "release_date": "2026-12-27",
+          "release_date": "2026-12-30",
           "duration_minutes": 109,
           "genres": [
             "Animación"
