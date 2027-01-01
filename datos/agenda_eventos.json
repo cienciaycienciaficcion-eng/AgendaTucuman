@@ -1,119 +1,288 @@
 [
   {
-    "id": "48342",
+    "id": "48350",
     "source": "MEC",
-    "title": "31 de Diciembre | Medusa Club recibe el Año Nuevo con Victoria Whynot en una noche open air en Las Marías",
-    "url": "https://agendatucuman.com.ar/eventos/31-de-diciembre-medusa-club-recibe-el-ano-nuevo-con-victoria-whynot-en-una-noche-open-air-en-las-marias/",
-    "date_start": "2026-12-31",
-    "date_end": "2026-12-31",
-    "time_start": "23:59",
-    "time_end": "",
-    "start_datetime": "2026-12-31T23:59:00-03:00",
-    "end_datetime": "",
-    "description": "La electrónica también tiene su propuesta para despedir el año. Medusa Club recibe el 2027 con una experiencia Open Air en el Salón Las Marías (Ruta 338, al pie de Villa Nougués), en plena naturaleza y con las montañas como telón de fondo. La cita es este jueves 31 de diciembre a las 23.59 . Victoria Whynot, la gran protagonista La figura de la noche será Victoria Whynot , DJ que, según la organización, es una referente de la nueva escena electrónica internacional. Llegó a la electrónica de la mano de su hermano mayor, fue elegida entre más de 6.000 participantes como una de las diez mejores DJs emergentes del mundo y ganó el premio Carl Cox, que la distinguió como su DJ favorita de toda la competencia. «Acá gana el que no abandona», resumió en una entrevista con Billboard Argentina. Cómo será la fiesta El evento tendrá dos sectores diferenciados, General y Backstage , además de estacionamiento privado . A eso se suma una producción escenográfica de alto impacto, diseñada para acompañar la música en un entorno al aire libre. Con esta edición, Medusa apunta a consolidar su identidad dentro de la noche tucumana. Un Año Nuevo distinto Si estás buscando qué hacer en Tucumán para recibir el 2027 lejos del centro, esta propuesta combina electrónica de primer nivel y el paisaje del pedemonte. Consultá las entradas en las redes de Medusa Club y preparate para empezar el año al aire libre.\n\nQué: Medusa Año Nuevo, con Victoria Whynot Cuándo: jueves 31 de diciembre, desde las 23.59 Dónde: Salón Las Marías, Ruta 338, pie de Villa Nougués Sectores: General y Backstage, con estacionamiento privado Fuente: Agenda El Tucumano (agenda.eltucumano.com)",
+    "title": "2 de Enero | Paseos gratuitos en bicicletas acuáticas por el lago San Miguel del Parque 9 de Julio",
+    "url": "https://agendatucuman.com.ar/eventos/2-de-enero-paseos-gratuitos-en-bicicletas-acuaticas-por-el-lago-san-miguel-del-parque-9-de-julio/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-02",
+    "time_start": "10:00",
+    "time_end": "20:00",
+    "start_datetime": "2027-01-02T10:00:00-03:00",
+    "end_datetime": "2027-01-02T20:00:00-03:00",
+    "description": "El lago San Miguel del Parque 9 de Julio vuelve a llenarse de pedales. El sábado 2 de enero , de 10 a 13 y de 15 a 20 , la Municipalidad de San Miguel de Tucumán ofrece paseos gratuitos en bicicletas acuáticas . Un clásico del verano en el parque La propuesta permite recorrer el lago desde el agua y disfrutar de uno de los paisajes más lindos del pulmón verde de la ciudad. Es una actividad ideal para compartir en familia, en pareja o con amigos durante las vacaciones. Qué tener en cuenta Para acceder al paseo hay que llevar el DNI . La actividad es gratuita y se suspende en caso de lluvia , así que conviene revisar el pronóstico antes de salir. Un plan al aire libre Si estás pensando qué hacer en Tucumán el sábado, acercate al Parque 9 de Julio y date una vuelta por el lago. Es gratis, divertido y para todas las edades.\n\nQué: paseos gratuitos en bicicletas acuáticas Cuándo: sábado 2 de enero, de 10 a 13 y de 15 a 20 h Dónde: lago San Miguel, Parque 9 de Julio Requisito: llevar DNI Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
     "highlighted_metadata": {
-      "qué": "Medusa Año Nuevo, con Victoria Whynot Cuándo: jueves 31 de diciembre, desde las 23.59 Dónde: Salón Las Marías, Ruta 338, pie de Villa Nougués Sectores: General y Backstage, con estacionamiento privado Fuente: Agenda El Tucumano (agenda.eltucumano.com)"
+      "qué": "paseos gratuitos en bicicletas acuáticas Cuándo: sábado 2 de enero, de 10 a 13 y de 15 a 20 h Dónde: lago San Miguel, Parque 9 de Julio Requisito: llevar DNI Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
     },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/medusa-ano-nuevo-victoria-whynot-las-marias-scaled.jpg",
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2025/12/Bicicletas-acuaticas.webp",
     "price": null,
     "currency": "",
-    "is_free": false,
-    "location": "Salón Las Marías",
-    "address": "Ruta 338, pie de Villa Nougués, Tucumán",
-    "city": "",
-    "organizer": "",
-    "contact_email": [],
-    "contact_phone": [],
-    "categories": [
-      "Musica"
-    ],
-    "tags": [],
-    "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Las+Mar%C3%ADas%2C+Ruta+338%2C+pie+de+Villa+Nougu%C3%A9s%2C+Tucum%C3%A1n",
-    "registration_urls": [],
-    "external_urls": [],
-    "occurrences": [
-      {
-        "date": "2026-12-31",
-        "time_start": "23:59",
-        "time_end": "",
-        "start_datetime": "2026-12-31T23:59:00-03:00",
-        "end_datetime": ""
-      }
-    ],
-    "confidence": {
-      "date": {
-        "source": "title_day",
-        "score": 0.95
-      },
-      "time": {
-        "source": "mec_card",
-        "score": 1.0,
-        "has_start": true,
-        "has_end": false
-      },
-      "location": {
-        "source": "jsonld",
-        "score": 0.9
-      },
-      "overall": 0.96
-    },
-    "_sources": {
-      "page_status": 200,
-      "rest_status": 200,
-      "card_date": "2026-12-31",
-      "card_time": "23:59",
-      "date": "title_day",
-      "time": "mec_card",
-      "location": "jsonld",
-      "jsonld_count": 2,
-      "v11_enrichment_error": "",
-      "query_month": "2026-12"
-    },
-    "summary": "Medusa Club despide el año con una fiesta de música electrónica al aire libre junto a la DJ internacional Victoria Whynot. La cita es el jueves 31 de diciembre a las 23:59 en el Salón Las Marías, ubicado en la Ruta 338, al pie de Villa Nougués. El evento cuenta con sectores General y Backstage, además de estacionamiento privado.",
-    "summary_generated": true,
-    "summary_version": 1,
-    "summary_source_hash": "ddcc6dc4c467a3eb910745203f63445a34c81e5a03d75af579700c7f54eab88e"
-  },
-  {
-    "id": "48341",
-    "source": "MEC",
-    "title": "31 de Diciembre | Shake It recibe el 2027 con una fiesta en la terraza del Sheraton Tucumán",
-    "url": "https://agendatucuman.com.ar/eventos/31-de-diciembre-shake-it-recibe-el-2027-con-una-fiesta-en-la-terraza-del-sheraton-tucuman/",
-    "date_start": "2026-12-31",
-    "date_end": "2026-12-31",
-    "time_start": "23:59",
-    "time_end": "",
-    "start_datetime": "2026-12-31T23:59:00-03:00",
-    "end_datetime": "",
-    "description": "Para quienes quieren seguir el festejo después de la cena y el brindis, la terraza del Sheraton Tucumán Hotel será el escenario de Shake It – Welcome 2027 , la fiesta de Año Nuevo que arranca este jueves 31 de diciembre a las 23.59 y promete música hasta el amanecer. Una vista privilegiada para empezar el año La propuesta se apoya en una ubicación única: la terraza del hotel, sobre avenida Soldati 440, con una vista de la ciudad pensada para recibir el 2027 en altura. «Vamos a recibir el 2027 en la mejor ubicación, con el mejor evento y la mejor organización», adelantó Julio Ale, uno de los propietarios y organizadores de Shake It. Dos pistas, mesas VIP y alojamiento La música estará repartida en dos pistas con cuatro DJs . Además, la organización ofrece mesas VIP y paquetes especiales que incluyen alojamiento en el hotel , para vivir la celebración de punta a punta sin tener que volver a casa después de la fiesta. Cómo conseguir las entradas Las entradas se venden a través de Central Ticket o mediante transferencia con vendedores autorizados. Hay una promoción 3×2 pensada para ir con amigos. Las promociones vigentes, la disponibilidad de mesas VIP y los paquetes de alojamiento se pueden consultar en las redes oficiales del evento, en Instagram como @shakeit_ok. Arrancá el 2027 bailando Si todavía estás definiendo qué hacer en Tucumán en la noche de Año Nuevo, esta fiesta combina música, buena vista y comodidad. Asegurá tu lugar con tiempo y recibí el año en las alturas.\n\nQué: Shake It – Welcome 2027, fiesta de Año Nuevo Cuándo: jueves 31 de diciembre, desde las 23.59 Dónde: terraza del Sheraton Tucumán Hotel, avenida Soldati 440 Música: dos pistas y cuatro DJs Entradas: Central Ticket o vendedores autorizados; promo 3×2, mesas VIP y paquetes con alojamiento Fuente: Agenda El Tucumano (agenda.eltucumano.com)",
-    "highlighted_metadata": {
-      "qué": "Shake It – Welcome 2027, fiesta de Año Nuevo Cuándo: jueves 31 de diciembre, desde las 23.59 Dónde: terraza del Sheraton Tucumán Hotel, avenida Soldati 440 Música: dos pistas y cuatro DJs Entradas: Central Ticket o vendedores autorizados; promo 3×2, mesas VIP y paquetes con alojamiento Fuente: Agenda El Tucumano (agenda.eltucumano.com)"
-    },
-    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/shake-it-welcome-2027-sheraton-tucuman.jpg",
-    "price": null,
-    "currency": "",
-    "is_free": false,
-    "location": "Sheraton Tucumán Hotel",
-    "address": "Av. Soldati y Haití, San Miguel de Tucumán",
+    "is_free": true,
+    "location": "Lago San Miguel",
+    "address": "Parque 9 de Julio",
     "city": "San Miguel de Tucumán",
     "organizer": "",
     "contact_email": [],
     "contact_phone": [],
     "categories": [
-      "Musica"
+      "Gratis",
+      "Variedades"
     ],
     "tags": [],
     "map_urls": [],
-    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Sheraton+Tucum%C3%A1n+Hotel%2C+Av.+Soldati+y+Hait%C3%AD%2C+San+Miguel+de+Tucum%C3%A1n",
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Lago+San+Miguel%2C+Parque+9+de+Julio%2C+San+Miguel+de+Tucum%C3%A1n",
     "registration_urls": [],
     "external_urls": [],
     "occurrences": [
       {
-        "date": "2026-12-31",
-        "time_start": "23:59",
+        "date": "2027-01-02",
+        "time_start": "10:00",
+        "time_end": "20:00",
+        "start_datetime": "2027-01-02T10:00:00-03:00",
+        "end_datetime": "2027-01-02T20:00:00-03:00"
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": true
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "10:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El sábado 2 de enero, de 10 a 13 y de 15 a 20 h, se realizarán paseos gratuitos en bicicletas acuáticas en el lago San Miguel del Parque 9 de Julio. La actividad es libre para todas las edades y solo requiere presentar DNI. Se suspende en caso de lluvia.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "027d2d4a990f7173caf75d0872c1eea9fa564c0a2145d97ce9a24365609bc401"
+  },
+  {
+    "id": "48345",
+    "source": "MEC",
+    "title": "2 y 3 de Enero | El Bus Turístico SMT arranca el año con su circuito histórico y cultural por el centro",
+    "url": "https://agendatucuman.com.ar/eventos/2-y-3-de-enero-el-bus-turistico-smt-arranca-el-ano-con-su-circuito-historico-y-cultural-por-el-centro/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-03",
+    "time_start": "10:00",
+    "time_end": "",
+    "start_datetime": "2027-01-02T10:00:00-03:00",
+    "end_datetime": "",
+    "description": "El primer fin de semana de 2027 llega con una propuesta ideal para conocer —o redescubrir— la capital tucumana. El sábado 2 y el domingo 3 de enero a las 10 , el Bus Turístico SMT realiza su tradicional circuito histórico y cultural , con salida desde la plaza Independencia , por calle Laprida primera cuadra. Un recorrido por los edificios emblemáticos El paseo comienza con una explicación sobre los edificios que rodean a la plaza Independencia: el ex Banco Provincia, el Jockey Club, la Caja Popular de Ahorros, el ex Cine Plaza, la Casa de Gobierno, el Museo Casa Padilla, la Casa Nougués, el Centro Cultural Alberto Rougés y la Iglesia Catedral, entre otros. Luego continúa por los museos municipales y regresa al punto de partida. Cómo inscribirse Las inscripciones se realizan a través del formulario online del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también se puede consultar la grilla completa de salidas. Un plan para empezar el año Si estás pensando qué hacer en Tucumán el fin de semana, este circuito es una excelente opción para turistas y tucumanos que quieran conocer la historia de la ciudad de una manera cómoda y entretenida. Anotate con tiempo, porque los lugares son limitados.\n\nQué: circuito histórico y cultural del Bus Turístico SMT Cuándo: sábado 2 y domingo 3 de enero, 10 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario online del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "circuito histórico y cultural del Bus Turístico SMT Cuándo: sábado 2 y domingo 3 de enero, 10 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario online del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/bus-turistico-circuito-historico-1.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Parada del Bus Turístico SMT - Plaza Independencia",
+    "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "10:00",
         "time_end": "",
-        "start_datetime": "2026-12-31T23:59:00-03:00",
+        "start_datetime": "2027-01-02T10:00:00-03:00",
+        "end_datetime": ""
+      },
+      {
+        "date": "2027-01-03",
+        "time_start": "10:00",
+        "time_end": "",
+        "start_datetime": "2027-01-03T10:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_days",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "10:00",
+      "date": "title_days",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El Bus Turístico SMT realiza un circuito histórico y cultural por los edificios emblemáticos y museos de la capital. La actividad se lleva a cabo el sábado 2 y domingo 3 de enero a las 10, con salida desde la plaza Independencia, en Laprida 50. Los cupos son limitados y la inscripción previa se realiza a través del formulario online del Bus Turístico.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "6aaf82fb236282c742237d16bdcd7f5e41a9070e3a9baa80e76958b221979586"
+  },
+  {
+    "id": "48353",
+    "source": "MEC",
+    "title": "2 y 3 de Enero | El Campus Educativo Ambiental «Doctora Yolanda Ortiz» abre sus puertas con visitas guiadas y talleres gratuitos",
+    "url": "https://agendatucuman.com.ar/eventos/2-y-3-de-enero-el-campus-educativo-ambiental-doctora-yolanda-ortiz-abre-sus-puertas-con-visitas-guiadas-y-talleres-gratuitos/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-03",
+    "time_start": "16:00",
+    "time_end": "20:00",
+    "start_datetime": "2027-01-02T16:00:00-03:00",
+    "end_datetime": "2027-01-03T20:00:00-03:00",
+    "description": "Un plan verde para el primer fin de semana del año. El sábado 2 y el domingo 3 de enero, de 16 a 20 , el Campus Educativo Ambiental «Doctora Yolanda Ortiz» , ubicado en Lamadrid al 3.700 , abre sus puertas al público en general con visitas guiadas . Visitas guiadas para toda la familia El espacio municipal dedicado a la educación ambiental invita a vecinos y visitantes a recorrerlo y conocer sus propuestas. Las visitas son con entrada libre y gratuita . Talleres el sábado Además de las visitas, el sábado 2 de enero se dictarán talleres desde las 18 , una buena oportunidad para aprender y compartir en familia. Naturaleza en plena ciudad Si estás buscando qué hacer en Tucumán con chicos durante las vacaciones, el Campus Ambiental es una propuesta gratuita, educativa y al aire libre. Acercate el sábado o el domingo por la tarde.\n\nQué: visitas guiadas al Campus Educativo Ambiental «Doctora Yolanda Ortiz» (y talleres el sábado desde las 18 h) Cuándo: sábado 2 y domingo 3 de enero, de 16 a 20 h Dónde: Lamadrid al 3.700, San Miguel de Tucumán Entrada: libre y gratuita Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "visitas guiadas al Campus Educativo Ambiental «Doctora Yolanda Ortiz» (y talleres el sábado desde las 18 h) Cuándo: sábado 2 y domingo 3 de enero, de 16 a 20 h Dónde: Lamadrid al 3.700, San Miguel de Tucumán Entrada: libre y gratuita Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/01/campus-ambiental-tucuman.webp",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Campus Educativo Ambiental «Doctora Yolanda Ortiz»",
+    "address": "Lamadrid 3700, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Campus+Educativo+Ambiental+%C2%ABDoctora+Yolanda+Ortiz%C2%BB%2C+Lamadrid+3700%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "16:00",
+        "time_end": "20:00",
+        "start_datetime": "2027-01-02T16:00:00-03:00",
+        "end_datetime": "2027-01-02T20:00:00-03:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time_start": "16:00",
+        "time_end": "20:00",
+        "start_datetime": "2027-01-03T16:00:00-03:00",
+        "end_datetime": "2027-01-03T20:00:00-03:00"
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_days",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": true
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "16:00",
+      "date": "title_days",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El Campus Educativo Ambiental «Doctora Yolanda Ortiz», ubicado en Lamadrid 3700 en San Miguel de Tucumán, abre sus puertas con visitas guiadas gratuitas para toda la familia el sábado 2 y domingo 3 de enero de 2027, de 16 a 20 h. Además, el sábado desde las 18 h se dictarán talleres abiertos a la comunidad.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "56db2567f5d59b1f2036428f7e0fd1647af6e36dd588b9016735ec8a6febe77b"
+  },
+  {
+    "id": "48351",
+    "source": "MEC",
+    "title": "2 de Enero | La feria «Manos que crean» de Casa Azul reúne a familias emprendedoras en la plaza Libertad",
+    "url": "https://agendatucuman.com.ar/eventos/2-de-enero-la-feria-manos-que-crean-de-casa-azul-reune-a-familias-emprendedoras-en-la-plaza-libertad/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-02",
+    "time_start": "18:00",
+    "time_end": "",
+    "start_datetime": "2027-01-02T18:00:00-03:00",
+    "end_datetime": "",
+    "description": "La plaza Libertad vuelve a recibir una feria con mucho corazón. El sábado 2 de enero, de 18 a 21.30 , se realiza la feria emprendedora «Manos que crean» en la plaza Libertad (Alberdi y Las Piedras). Un espacio para el trabajo artesanal La feria es impulsada por Casa Azul para apoyar el trabajo artesanal de familias de niños y niñas con Condición del Espectro Autista (CEA). Cada compra es una forma concreta de acompañar a estas familias y valorar lo que producen con sus manos. Entrada libre La entrada es libre y gratuita . Como se trata de una actividad al aire libre, se suspende por lluvia . Comprá y acompañá Si estás buscando qué hacer en Tucumán el sábado a la tarde, date una vuelta por la plaza Libertad, recorré los puestos y llevate algo hecho a mano. Tu visita suma.\n\nQué: feria emprendedora «Manos que crean», de Casa Azul Cuándo: sábado 2 de enero, de 18 a 21.30 h Dónde: plaza Libertad, Alberdi y Las Piedras Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "feria emprendedora «Manos que crean», de Casa Azul Cuándo: sábado 2 de enero, de 18 a 21.30 h Dónde: plaza Libertad, Alberdi y Las Piedras Entrada: libre y gratuita Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/feria-manos-que-crean-casa-azul.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Plaza Libertad",
+    "address": "Alberdi 250",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Libertad%2C+Alberdi+250%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "18:00",
+        "time_end": "",
+        "start_datetime": "2027-01-02T18:00:00-03:00",
         "end_datetime": ""
       }
     ],
@@ -137,18 +306,731 @@
     "_sources": {
       "page_status": 200,
       "rest_status": 200,
-      "card_date": "2026-12-31",
-      "card_time": "23:59",
+      "card_date": "2027-01-02",
+      "card_time": "18:00",
       "date": "title_day",
       "time": "mec_card",
       "location": "jsonld",
       "jsonld_count": 2,
       "v11_enrichment_error": "",
-      "query_month": "2026-12"
+      "query_month": "2027-01"
     },
-    "summary": "Shake It – Welcome 2027 es la fiesta de Año Nuevo que se realizará el jueves 31 de diciembre desde las 23.59 en la terraza del Sheraton Tucumán Hotel, ubicada en Av. Soldati 440. El evento contará con dos pistas, cuatro DJs, mesas VIP y paquetes con alojamiento. Las entradas se consiguen en Central Ticket y vendedores autorizados, con una promoción 3x2 disponible.",
+    "summary": "El sábado 2 de enero, de 18 a 21.30, se realiza la feria emprendedora Manos que crean en la plaza Libertad, ubicada en Alberdi y Las Piedras. Organizada por Casa Azul, este espacio reúne trabajos artesanales de familias de niños y niñas con Condición del Espectro Autista. La entrada es libre y gratuita, y la actividad se suspende por lluvia.",
     "summary_generated": true,
     "summary_version": 1,
-    "summary_source_hash": "58e56085ae9270cb98adedd3a92a98ce35a8d975adac6e6ea95637a8366f308f"
+    "summary_source_hash": "bc2830e59d5d12f513647f6bba6c41d1631fc5152a3bf7bd22faeb61633eaa32"
+  },
+  {
+    "id": "48352",
+    "source": "MEC",
+    "title": "2 y 3 de Enero | Las ferias municipales de artesanos, emprendedores y gastronomía abren el año en parques y plazas de la capital",
+    "url": "https://agendatucuman.com.ar/eventos/2-y-3-de-enero-las-ferias-municipales-de-artesanos-emprendedores-y-gastronomia-abren-el-ano-en-parques-y-plazas-de-la-capital/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-03",
+    "time_start": "18:00",
+    "time_end": "01:00",
+    "start_datetime": "2027-01-02T18:00:00-03:00",
+    "end_datetime": "2027-01-03T01:00:00-03:00",
+    "description": "El primer fin de semana de 2027 llega con las ferias de la Municipalidad de San Miguel de Tucumán a pleno. El sábado 2 y el domingo 3 de enero , gastronómicos, artesanos y emprendedores ofrecerán sus productos en los parques El Provincial, Avellaneda y 9 de Julio y en el Barrio Manantial Sur . Sábado 2 de enero Feria Manantial Sur – 2500 Viviendas: de 18 a 22, sobre avenida Palavecino, entre Constitución y Pueyrredón. Feria de Artesanos: de 19 a 01, en el Parque El Provincial, predio de avenida Roca y Chacabuco. Feria de Emprendedores: de 19 a 01, en el Parque Avellaneda, sobre avenida Mate de Luna y caminería central. Feria Paseo Gastronómico: de 19 a 01, en el Parque Avellaneda, sobre calle Asunción. Domingo 3 de enero Feria Manantial Sur – 2500 Viviendas: de 18 a 22, sobre avenida Palavecino, entre Constitución y Pueyrredón. Feria de Artesanos: de 19 a 01, en el Parque El Provincial, predio de avenida Roca y Chacabuco. Feria Gourmet: de 19 a 01, en el Parque El Provincial, sobre calle Chacabuco al 900. Feria de Emprendedores: de 19 a 01, en el Parque Avellaneda, sobre avenida Mate de Luna y caminería central. Feria Paseo Gastronómico: de 19 a 01, en el Parque Avellaneda, sobre calle Asunción. Feria Parque 9 de Julio: de 19 a 01, en avenida Soldati al 300. Paseo, compras y sabores Si estás buscando qué hacer en Tucumán el fin de semana, las ferias son un clásico para pasear al fresco de la noche, comprar regalos para Reyes, conocer el trabajo de artesanos y emprendedores locales y comer algo rico. Elegí tu parque y sumate.\n\nQué: ferias municipales de artesanos, emprendedores y gastronomía Cuándo: sábado 2 y domingo 3 de enero; la mayoría de 19 a 01 h (Manantial Sur, de 18 a 22 h) Dónde: parques El Provincial, Avellaneda y 9 de Julio, y Barrio Manantial Sur Entrada: libre Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "ferias municipales de artesanos, emprendedores y gastronomía Cuándo: sábado 2 y domingo 3 de enero; la mayoría de 19 a 01 h (Manantial Sur, de 18 a 22 h) Dónde: parques El Provincial, Avellaneda y 9 de Julio, y Barrio Manantial Sur Entrada: libre Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/ferias-municipales-smt-2-3-enero.webp",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Parque Avellaneda",
+    "address": "Avenida Mate de Luna y caminería central, San Miguel de Tucumán, Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parque+Avellaneda%2C+Avenida+Mate+de+Luna+y+caminer%C3%ADa+central%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "18:00",
+        "time_end": "01:00",
+        "start_datetime": "2027-01-02T18:00:00-03:00",
+        "end_datetime": "2027-01-02T01:00:00-03:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time_start": "18:00",
+        "time_end": "01:00",
+        "start_datetime": "2027-01-03T18:00:00-03:00",
+        "end_datetime": "2027-01-03T01:00:00-03:00"
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_days",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": true
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "18:00",
+      "date": "title_days",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El sábado 2 y domingo 3 de enero de 2027 se realizarán las ferias municipales de artesanos, emprendedores y gastronomía en los parques Avellaneda, El Provincial y 9 de Julio, además de Barrio Manantial Sur. Funcionarán de 19 a 01 h, excepto en Manantial Sur, que será de 18 a 22 h. La entrada es libre.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "545f0f96b7ef65fbab5a1c616c45ce90509560e726e1cc89dc2bca3d5d622d7c"
+  },
+  {
+    "id": "48349",
+    "source": "MEC",
+    "title": "2 y 3 de Enero | El Autobús de la Aventura ofrece paseos gratuitos para chicos y grandes desde la plaza Independencia",
+    "url": "https://agendatucuman.com.ar/eventos/2-y-3-de-enero-el-autobus-de-la-aventura-ofrece-paseos-gratuitos-para-chicos-y-grandes-desde-la-plaza-independencia/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-03",
+    "time_start": "19:00",
+    "time_end": "",
+    "start_datetime": "2027-01-02T19:00:00-03:00",
+    "end_datetime": "",
+    "description": "Las vacaciones de verano tienen un plan sobre ruedas para toda la familia. El sábado 2 y el domingo 3 de enero , con salidas a las 19 y a las 20 , el Autobús de la Aventura ofrece paseos gratuitos desde la parada del Bus Turístico SMT frente a la plaza Independencia , por calle Laprida primera cuadra. Diversión para chicos y grandes Se trata de una propuesta impulsada por la Dirección de Niñez y Juventud de la Municipalidad de San Miguel de Tucumán, pensada para que chicos y grandes compartan momentos de diversión durante estas vacaciones. Cómo conseguir un asiento No hace falta inscribirse online: las inscripciones se reciben de manera presencial en el lugar, desde las 18.40 , por orden de llegada. La actividad se suspende en caso de lluvia . Un plan para las vacaciones Si estás buscando qué hacer en Tucumán con los chicos este fin de semana, el Autobús de la Aventura es una salida gratuita y entretenida. Llegá temprano para asegurar tu lugar.\n\nQué: paseos gratuitos del Autobús de la Aventura Cuándo: sábado 2 y domingo 3 de enero, salidas a las 19 y a las 20 h Dónde: parada del Bus Turístico SMT, frente a plaza Independencia (Laprida primera cuadra) Inscripción: presencial desde las 18.40, por orden de llegada Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "paseos gratuitos del Autobús de la Aventura Cuándo: sábado 2 y domingo 3 de enero, salidas a las 19 y a las 20 h Dónde: parada del Bus Turístico SMT, frente a plaza Independencia (Laprida primera cuadra) Inscripción: presencial desde las 18.40, por orden de llegada Importante: se suspende por lluvia Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/01/Autobus.webp",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Parada del Bus Turístico SMT - Plaza Independencia",
+    "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "19:00",
+        "time_end": "",
+        "start_datetime": "2027-01-02T19:00:00-03:00",
+        "end_datetime": ""
+      },
+      {
+        "date": "2027-01-03",
+        "time_start": "19:00",
+        "time_end": "",
+        "start_datetime": "2027-01-03T19:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_days",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "19:00",
+      "date": "title_days",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El Autobús de la Aventura ofrece paseos familiares gratuitos el sábado 2 y domingo 3 de enero, con salidas a las 19 y 20 h desde la parada del Bus Turístico SMT frente a la plaza Independencia, en Laprida 50. La inscripción es presencial y por orden de llegada desde las 18:40 h, y la actividad se suspende por lluvia.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "0b3a0a2591ffb9b433e3d4f95a901b52a1dbe62a3657b5bcf48c476f17e6108a"
+  },
+  {
+    "id": "48346",
+    "source": "MEC",
+    "title": "2 de Enero | «Las luces de mi ciudad»: el Bus Turístico SMT propone su recorrido nocturno gratuito",
+    "url": "https://agendatucuman.com.ar/eventos/2-de-enero-las-luces-de-mi-ciudad-el-bus-turistico-smt-propone-su-recorrido-nocturno-gratuito/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-02",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2027-01-02T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "San Miguel de Tucumán se ve distinta cuando cae la noche. El sábado 2 de enero a las 20 , el Bus Turístico SMT realiza su recorrido nocturno «Las luces de mi ciudad» , con salida desde la plaza Independencia , por calle Laprida primera cuadra. La actividad es gratuita . La ciudad iluminada El paseo propone descubrir la capital de una manera diferente, recorriendo sus principales espacios y edificios con la iluminación nocturna como protagonista. Es una salida pensada para quienes visitan Tucumán en vacaciones y también para los tucumanos que quieren redescubrir su ciudad. Cómo inscribirse Para participar hay que anotarse a través del formulario online del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también figura la grilla completa de salidas. La actividad se suspende en caso de lluvias fuertes . Un plan nocturno para el primer sábado del año Si estás armando tu lista de qué hacer en Tucumán el sábado a la noche, este recorrido es una opción gratuita, cómoda y para toda la familia. Inscribite con tiempo, porque los lugares son limitados.\n\nQué: «Las luces de mi ciudad», recorrido nocturno del Bus Turístico SMT Cuándo: sábado 2 de enero, 20 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: gratuita, por el formulario del Bus Turístico SMT Importante: se suspende por lluvias fuertes Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "«Las luces de mi ciudad», recorrido nocturno del Bus Turístico SMT Cuándo: sábado 2 de enero, 20 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: gratuita, por el formulario del Bus Turístico SMT Importante: se suspende por lluvias fuertes Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/las-luces-de-mi-ciudad-bus-nocturno.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Parada del Bus Turístico SMT - Plaza Independencia",
+    "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2027-01-02T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "20:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El Bus Turístico SMT ofrece el recorrido nocturno gratuito Las luces de mi ciudad el sábado 2 de enero a las 20 h. La salida es desde la plaza Independencia, en Laprida primera cuadra, y requiere inscripción previa mediante formulario online. La actividad se suspende por lluvias fuertes.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "64e9dd6c6e7b89e916d59eff84185db12c5148359ec497a464adbce772c1af4d"
+  },
+  {
+    "id": "48348",
+    "source": "MEC",
+    "title": "2 y 3 de Enero | El Cementerio del Oeste abre sus puertas de noche con visitas guiadas gratuitas",
+    "url": "https://agendatucuman.com.ar/eventos/2-y-3-de-enero-el-cementerio-del-oeste-abre-sus-puertas-de-noche-con-visitas-guiadas-gratuitas/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-03",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2027-01-02T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "Una de las propuestas más originales del verano tucumano sigue en marcha. El sábado 2 y el domingo 3 de enero a las 20 , el Cementerio del Oeste (Asunción 150) ofrece visitas guiadas gratuitas para redescubrir su valor histórico y arquitectónico. Historia y arquitectura al caer la tarde El recorrido invita a redescubrir el valor histórico y arquitectónico del cementerio, uno de los espacios patrimoniales de la ciudad. Una manera distinta de acercarse a la historia de San Miguel de Tucumán. Sin inscripción previa La entrada es libre y gratuita y no requiere inscripción previa : solo hay que acercarse al ingreso del cementerio en el horario indicado. Una salida diferente para el finde Si estás buscando qué hacer en Tucumán este fin de semana y te interesan la historia y el patrimonio, esta visita nocturna es una propuesta imperdible. Llevá calzado cómodo y sumate al recorrido.\n\nQué: visitas guiadas nocturnas al Cementerio del Oeste Cuándo: sábado 2 y domingo 3 de enero, 20 h Dónde: Cementerio del Oeste, Asunción 150 Entrada: libre y gratuita, sin inscripción previa Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "visitas guiadas nocturnas al Cementerio del Oeste Cuándo: sábado 2 y domingo 3 de enero, 20 h Dónde: Cementerio del Oeste, Asunción 150 Entrada: libre y gratuita, sin inscripción previa Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/cementerio-del-oeste-visita-nocturna-1-scaled.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Cementerio del Oeste",
+    "address": "Asunción 150, San Miguel de Tucumán, Tucumán, Argentina",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Cementerio+del+Oeste%2C+Asunci%C3%B3n+150%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n%2C+Argentina",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2027-01-02T20:00:00-03:00",
+        "end_datetime": ""
+      },
+      {
+        "date": "2027-01-03",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2027-01-03T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_days",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "20:00",
+      "date": "title_days",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El Cementerio del Oeste abre sus puertas los días sábado 2 y domingo 3 de enero a las 20 para realizar visitas guiadas nocturnas y conocer su valor histórico y arquitectónico. La actividad se realiza en Asunción 150, San Miguel de Tucumán. La entrada es libre, gratuita y no requiere inscripción previa.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "e023890300c312d0312cce72f315b5ee3ea04502909260538e4fb8b94b67b02a"
+  },
+  {
+    "id": "48343",
+    "source": "MEC",
+    "title": "2 de Enero | San Pedro de Colalao abre la temporada Verano 2027 con una gran noche de música gratuita",
+    "url": "https://agendatucuman.com.ar/eventos/2-de-enero-san-pedro-de-colalao-abre-la-temporada-verano-2027-con-una-gran-noche-de-musica-gratuita/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-02",
+    "time_start": "21:00",
+    "time_end": "",
+    "start_datetime": "2027-01-02T21:00:00-03:00",
+    "end_datetime": "",
+    "description": "La «Sucursal del Cielo» pone primera para el verano. Este sábado 2 de enero a las 21 , el Centro Cívico Cultural de San Pedro de Colalao será el escenario de la Apertura de Temporada – Verano 2027 , una gran noche de música en vivo con entrada libre . Cinco propuestas sobre el escenario La grilla reúne a artistas y grupos que pondrán ritmo a la primera noche del verano colaleño: Eli Cortalezzi Los Arrieros Los Orejanos D’ Pura CPA Instinto El puntapié de un verano cargado de actividades La apertura encabeza el calendario de verano que difundió la Comuna de San Pedro de Colalao, con propuestas durante enero y febrero entre naturaleza, música, tradición y diversión. Es una buena excusa para escaparse a uno de los destinos más elegidos de los valles del norte tucumano y disfrutar en familia y con amigos. Una escapada para arrancar el año Si estás pensando qué hacer en Tucumán el primer fin de semana de 2027, San Pedro de Colalao propone una noche gratuita, con música en vivo y el aire fresco de la villa veraniega. Agendá la fecha y sumate a la fiesta.\n\nQué: Apertura de Temporada Verano 2027 Cuándo: sábado 2 de enero, 21 h Dónde: Centro Cívico Cultural, San Pedro de Colalao Artistas: Eli Cortalezzi, Los Arrieros, Los Orejanos, D’ Pura CPA e Instinto Entrada: libre y gratuita Fuente: Comuna de San Pedro de Colalao (Instagram @comunasanpedrodecolalao)",
+    "highlighted_metadata": {
+      "qué": "Apertura de Temporada Verano 2027 Cuándo: sábado 2 de enero, 21 h Dónde: Centro Cívico Cultural, San Pedro de Colalao Artistas: Eli Cortalezzi, Los Arrieros, Los Orejanos, D’ Pura CPA e Instinto Entrada: libre y gratuita Fuente: Comuna de San Pedro de Colalao (Instagram @comunasanpedrodecolalao)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/apertura-temporada-verano-2027-san-pedro-de-colalao.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "Centro Cívico Cultural de San Pedro de Colalao",
+    "address": "San Pedro de Colalao, Tucumán",
+    "city": "San Pedro de Colalao",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Gratis",
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Centro+C%C3%ADvico+Cultural+de+San+Pedro+de+Colalao%2C+San+Pedro+de+Colalao%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "21:00",
+        "time_end": "",
+        "start_datetime": "2027-01-02T21:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "21:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "San Pedro de Colalao dará inicio a su temporada de verano 2027 con un evento de música en vivo gratuito. Se realizará el sábado 2 de enero a las 21 h en el Centro Cívico Cultural. Participarán Eli Cortalezzi, Los Arrieros, Los Orejanos, D’ Pura CPA e Instinto.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "1e2dfaa27c9c1cf32d7c5e300afa9266c5c5261a340285df76547990b5236954"
+  },
+  {
+    "id": "48361",
+    "source": "MEC",
+    "title": "2 de Enero | La Escondida arranca el año con la Primera Peña del 2027 junto a Belén Reyes, Labio Morao, La R’Junta y Matheo Alderete",
+    "url": "https://agendatucuman.com.ar/eventos/2-de-enero-la-escondida-arranca-el-ano-con-la-primera-pena-del-2027-junto-a-belen-reyes-labio-morao-la-rjunta-y-matheo-alderete/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-02",
+    "time_start": "22:00",
+    "time_end": "",
+    "start_datetime": "2027-01-02T22:00:00-03:00",
+    "end_datetime": "",
+    "description": "Arranca el 2027 y las peñas tucumanas no se toman descanso. Este sábado 2 de enero, desde las 22 , La Escondida abre su temporada con la Primera Peña del 2027 , una noche de bar, peña y guitarreada en su casa de Miguel Lillo 234 , en San Miguel de Tucumán. Una cartelera para recibir el año bien arriba La casa prometió empezar el año «bien arriba» y armó una grilla con cuatro propuestas que van a poner ritmo a la primera noche peñera del calendario: Belén Reyes Labio Morao La R’Junta Matheo Alderete Folclore en vivo, chacareras para bailar y ese clima de encuentro entre amigos que la casa resume en tres palabras: encuentro, tradición y amistad. Comida, bebida y guitarreada Como cada fin de semana, la propuesta combina música con gastronomía: la idea es llegar temprano, comer algo rico, brindar por el año que empieza y quedarse hasta tarde entre zambas y guitarras. Es una buena opción para quienes buscan qué hacer el primer sábado del año en la capital tucumana sin alejarse del centro. Cómo reservar tu mesa Las mesas se reservan por mensaje de WhatsApp al 3815616818 . Como suele pasar en las fechas especiales, conviene asegurarse un lugar con anticipación. Si tenés ganas de arrancar el 2027 con folclore, baile y buena compañía, la cita es este sábado en La Escondida: armá la mesa con tus amigos y vení a ser parte de la primera peña del año.\n\nQué: Primera Peña del 2027 Cuándo: sábado 2 de enero, desde las 22 h Dónde: Peña La Escondida, Miguel Lillo 234, San Miguel de Tucumán Artistas: Belén Reyes, Labio Morao, La R’Junta y Matheo Alderete Reservas: WhatsApp 3815616818 Fuente: La Escondida (Instagram @laescondida.tucuman)",
+    "highlighted_metadata": {
+      "qué": "Primera Peña del 2027 Cuándo: sábado 2 de enero, desde las 22 h Dónde: Peña La Escondida, Miguel Lillo 234, San Miguel de Tucumán Artistas: Belén Reyes, Labio Morao, La R’Junta y Matheo Alderete Reservas: WhatsApp 3815616818 Fuente: La Escondida (Instagram @laescondida.tucuman)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/la-escondida-primera-pena-2027.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Peña La Escondida",
+    "address": "Miguel Lillo 234, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [
+      "3815616818"
+    ],
+    "categories": [
+      "Musica"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+La+Escondida%2C+Miguel+Lillo+234%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "22:00",
+        "time_end": "",
+        "start_datetime": "2027-01-02T22:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "22:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "La Peña La Escondida inicia su temporada el sábado 2 de enero de 2027 a las 22 h en Miguel Lillo 234, San Miguel de Tucumán. Disfrutá de folclore en vivo con Belén Reyes, Labio Morao, La R’Junta y Matheo Alderete, además de gastronomía regional. Las reservas se realizan por WhatsApp al 3815616818.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "3fcbbf5716db1243ede295c07b96252c5e7dae81123a933f5e7e5e7e94a84574"
+  },
+  {
+    "id": "48344",
+    "source": "MEC",
+    "title": "2 de Enero | «¡IA no entiendo nada! ¿Y vos?»: La Teoría del Gran JA! estrena su Verano con Humor en CiTá",
+    "url": "https://agendatucuman.com.ar/eventos/2-de-enero-ia-no-entiendo-nada-y-vos-la-teoria-del-gran-ja-estrena-su-verano-con-humor-en-cita/",
+    "date_start": "2027-01-02",
+    "date_end": "2027-01-02",
+    "time_start": "22:00",
+    "time_end": "",
+    "start_datetime": "2027-01-02T22:00:00-03:00",
+    "end_datetime": "",
+    "description": "El humor también tiene temporada de verano. Este sábado 2 de enero , CiTá Abasto de Cultura (Lamadrid 1457) estrena «¡IA no entiendo nada! ¿Y vos?» , el nuevo Verano con Humor de La Teoría del Gran JA!, con Pablo Vera, Benjamín Tannuré y Chabela Díaz . Humor 100 % natural La premisa es clara: en un mundo donde la inteligencia es cada vez más artificial y la estupidez sigue siendo 100 % natural, lo mejor es morirse de risa. El espectáculo combina sketchs, monólogos, música y transformismo , «y absolutamente nada de artificial… ¡o casi!», como lo presentan sus protagonistas. Horarios y entradas La sala se habilita a las 21.30 y el show comienza a las 22 . La sala está climatizada y habrá servicio de bar; además, «el postre corre por cuenta» de la casa. La entrada general cuesta $25.000 y las anticipadas, $15.000 , con reserva por WhatsApp. Arrancá el año a pura carcajada Si te preguntás qué hacer en Tucumán en enero, este estreno es una opción ideal para el primer sábado del año: risas, música y una sala fresca en pleno verano. Reservá tu anticipada y no te lo pierdas.\n\nQué: «¡IA no entiendo nada! ¿Y vos?», Verano con Humor de La Teoría del Gran JA! Elenco: Pablo Vera, Benjamín Tannuré y Chabela Díaz Cuándo: sábado 2 de enero (estreno); sala a las 21.30, show a las 22 Dónde: CiTá Abasto de Cultura, Lamadrid 1457 (sala climatizada) Entradas: general $25.000; anticipadas $15.000 con reserva por WhatsApp Fuente: CiTá Abasto de Cultura (Facebook)",
+    "highlighted_metadata": {
+      "qué": "«¡IA no entiendo nada! ¿Y vos?», Verano con Humor de La Teoría del Gran JA! Elenco: Pablo Vera, Benjamín Tannuré y Chabela Díaz Cuándo: sábado 2 de enero (estreno); sala a las 21.30, show a las 22 Dónde: CiTá Abasto de Cultura, Lamadrid 1457 (sala climatizada) Entradas: general $25.000; anticipadas $15.000 con reserva por WhatsApp Fuente: CiTá Abasto de Cultura (Facebook)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/ia-no-entiendo-nada-cita.jpg",
+    "price": 25000.0,
+    "currency": "ARS",
+    "is_free": false,
+    "location": "CiTá Abasto de Cultura",
+    "address": "Lamadrid 1457, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Teatro"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=CiT%C3%A1+Abasto+de+Cultura%2C+Lamadrid+1457%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-02",
+        "time_start": "22:00",
+        "time_end": "",
+        "start_datetime": "2027-01-02T22:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-02",
+      "card_time": "22:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El sábado 2 de enero se presenta el show de humor ¡IA no entiendo nada! ¿Y vos?, a cargo de La Teoría del Gran JA! en CiTá Abasto de Cultura, ubicado en Lamadrid 1457. La función comienza a las 22 horas, con apertura de sala a las 21:30. Las entradas generales cuestan $25.000 y las anticipadas $15.000 mediante reserva por WhatsApp.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "c58317efceeaa4a96d562602e5c2f8e12e711121ed2b07982b4f799b7731738a"
+  },
+  {
+    "id": "48347",
+    "source": "MEC",
+    "title": "3 de Enero | El City Tour del Bus Turístico SMT recorre los lugares notables de la ciudad con visita al Cementerio del Oeste",
+    "url": "https://agendatucuman.com.ar/eventos/3-de-enero-el-city-tour-del-bus-turistico-smt-recorre-los-lugares-notables-de-la-ciudad-con-visita-al-cementerio-del-oeste/",
+    "date_start": "2027-01-03",
+    "date_end": "2027-01-03",
+    "time_start": "18:00",
+    "time_end": "",
+    "start_datetime": "2027-01-03T18:00:00-03:00",
+    "end_datetime": "",
+    "description": "El domingo también tiene su paseo guiado. El domingo 3 de enero a las 18 , el Bus Turístico SMT realiza su City Tour por los lugares notables de la ciudad , con salida desde la plaza Independencia , por calle Laprida primera cuadra. Los puntos más emblemáticos de la capital Se trata de un recorrido guiado que pasa por los sitios más representativos de San Miguel de Tucumán. Como valor agregado, el paseo incluye una visita al Cementerio del Oeste , uno de los espacios con mayor riqueza histórica y arquitectónica de la ciudad. Inscripciones Para participar hay que anotarse a través del formulario online del Bus Turístico de la Municipalidad de San Miguel de Tucumán, donde también está la grilla de horarios de todas las salidas. Un cierre de fin de semana distinto Si buscás qué hacer en Tucumán el domingo a la tarde, el City Tour es una propuesta cómoda para recorrer la ciudad, aprender de su historia y compartir en familia. Reservá tu lugar con anticipación.\n\nQué: City Tour por lugares notables, con visita al Cementerio del Oeste Cuándo: domingo 3 de enero, 18 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario online del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)",
+    "highlighted_metadata": {
+      "qué": "City Tour por lugares notables, con visita al Cementerio del Oeste Cuándo: domingo 3 de enero, 18 h Dónde: salida desde plaza Independencia, Laprida primera cuadra Inscripción: por el formulario online del Bus Turístico SMT Fuente: Municipalidad de San Miguel de Tucumán (comunicacionsmt.gob.ar)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/city-tour-cementerio-del-oeste.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": false,
+    "location": "Parada del Bus Turístico SMT - Plaza Independencia",
+    "address": "Laprida 50, San Miguel de Tucumán, Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Variedades"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=Parada+del+Bus+Tur%C3%ADstico+SMT+-+Plaza+Independencia%2C+Laprida+50%2C+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-03",
+        "time_start": "18:00",
+        "time_end": "",
+        "start_datetime": "2027-01-03T18:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-03",
+      "card_time": "18:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El domingo 3 de enero a las 18 h se realizará un City Tour en el Bus Turístico SMT para recorrer los lugares notables de San Miguel de Tucumán, incluyendo una visita al Cementerio del Oeste. La salida será desde la plaza Independencia, en Laprida 50. Para participar es necesario inscribirse previamente mediante el formulario online del Bus Turístico de la Municipalidad.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "ced09b56c6501420097f95b26ed144b3eac4313c47b348a40178834cbbd60488"
+  },
+  {
+    "id": "48365",
+    "source": "MEC",
+    "title": "3 de Enero | Susini Cine-Café arranca el 2027 con «Perfect Blue», de Satoshi Kon, en El Atelier",
+    "url": "https://agendatucuman.com.ar/eventos/3-de-enero-susini-cine-cafe-arranca-el-2027-con-perfect-blue-de-satoshi-kon-en-el-atelier/",
+    "date_start": "2027-01-03",
+    "date_end": "2027-01-03",
+    "time_start": "20:00",
+    "time_end": "",
+    "start_datetime": "2027-01-03T20:00:00-03:00",
+    "end_datetime": "",
+    "description": "El ciclo Susini Cine-Café vuelve con todo en el arranque del 2027. Después del receso por las fiestas, la primera función del año será el domingo 3 de enero , a las 20 , en El Atelier Espacio Cultural (Av. Mate de Luna 2930), con la proyección de «Perfect Blue» , el clásico de animación japonesa dirigido por Satoshi Kon en 1997. La entrada es libre y gratuita . Cine japonés para empezar el año Susini sigue con la línea de cine japonés con la que cerró el 2026 y elige ahora un título de culto que muchos ya vieron, pero que siempre vale la pena volver a ver en pantalla grande y en compañía. «Perfect Blue» es el primer largometraje de Satoshi Kon, uno de los nombres fundamentales del animé, y se convirtió con los años en una referencia ineludible del thriller psicológico. La película sigue a Mima, una joven cantante que deja su grupo pop para dedicarse a la actuación. A partir de ese cambio, su vida empieza a mezclarse con la ficción que interpreta, mientras la acecha un admirador obsesivo y la frontera entre lo real y lo imaginado se vuelve cada vez más difusa. Es una obra intensa, con escenas de violencia, pensada para un público adulto. Café y galletas veganas antes de la función Como es costumbre en el ciclo, la propuesta va más allá de la película. Antes de la proyección, el equipo de Susini recibe al público con café y galletas veganas, un momento para charlar, encontrarse y entrar en clima antes de que se apaguen las luces. El Atelier, en plena avenida Mate de Luna, cuenta además con estacionamiento propio, un detalle que suma comodidad para quienes se acerquen en auto. Un domingo de cine para arrancar el 2027 Si estás buscando qué hacer en Tucumán este primer fin de semana del año y te gusta el cine de autor, la animación o simplemente compartir una buena película con amigos, esta función es una gran opción. Llegá un rato antes, servite un café y dejate llevar por una de las películas más inquietantes del cine japonés.\n\nQué: proyección de «Perfect Blue» (Satoshi Kon, 1997), ciclo Susini Cine-Café Cuándo: domingo 3 de enero, a las 20 Dónde: El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán Entrada: libre y gratuita Extra: café y galletas veganas antes de la película; estacionamiento propio Aclaración: película con escenas de violencia, recomendada para público adulto Fuente: Susini Cine-Café (Instagram @susini.cinecafe)",
+    "highlighted_metadata": {
+      "qué": "proyección de «Perfect Blue» (Satoshi Kon, 1997), ciclo Susini Cine-Café Cuándo: domingo 3 de enero, a las 20 Dónde: El Atelier Espacio Cultural, Av. Mate de Luna 2930, San Miguel de Tucumán Entrada: libre y gratuita Extra: café y galletas veganas antes de la película; estacionamiento propio Aclaración: película con escenas de violencia, recomendada para público adulto Fuente: Susini Cine-Café (Instagram @susini.cinecafe)"
+    },
+    "image": "https://agendatucuman.com.ar/wp-content/uploads/2026/12/perfect-blue-susini-atelier.jpg",
+    "price": null,
+    "currency": "",
+    "is_free": true,
+    "location": "El Atelier Espacio Cultural",
+    "address": "Av. Mate de Luna 2930, San Miguel de Tucumán",
+    "city": "San Miguel de Tucumán",
+    "organizer": "",
+    "contact_email": [],
+    "contact_phone": [],
+    "categories": [
+      "Cine",
+      "Gratis"
+    ],
+    "tags": [],
+    "map_urls": [],
+    "map_search_url": "https://www.google.com/maps/search/?api=1&query=El+Atelier+Espacio+Cultural%2C+Av.+Mate+de+Luna+2930%2C+San+Miguel+de+Tucum%C3%A1n",
+    "registration_urls": [],
+    "external_urls": [],
+    "occurrences": [
+      {
+        "date": "2027-01-03",
+        "time_start": "20:00",
+        "time_end": "",
+        "start_datetime": "2027-01-03T20:00:00-03:00",
+        "end_datetime": ""
+      }
+    ],
+    "confidence": {
+      "date": {
+        "source": "title_day",
+        "score": 0.95
+      },
+      "time": {
+        "source": "mec_card",
+        "score": 1.0,
+        "has_start": true,
+        "has_end": false
+      },
+      "location": {
+        "source": "jsonld",
+        "score": 0.9
+      },
+      "overall": 0.96
+    },
+    "_sources": {
+      "page_status": 200,
+      "rest_status": 200,
+      "card_date": "2027-01-03",
+      "card_time": "20:00",
+      "date": "title_day",
+      "time": "mec_card",
+      "location": "jsonld",
+      "jsonld_count": 2,
+      "v11_enrichment_error": "",
+      "query_month": "2027-01"
+    },
+    "summary": "El ciclo Susini Cine-Café proyectará la película de animación japonesa Perfect Blue de Satoshi Kon el domingo 3 de enero de 2027 a las 20 en El Atelier Espacio Cultural, ubicado en Av. Mate de Luna 2930, San Miguel de Tucumán. La entrada es libre y gratuita e incluye café y galletas veganas antes de la función. Es un evento recomendado para público adulto debido a sus escenas de violencia.",
+    "summary_generated": true,
+    "summary_version": 1,
+    "summary_source_hash": "9eb48760aef107853b76ba102794e49eac8878b3416e17d9ee87887c4d302262"
   }
 ]
