@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-30T16:41:22.512134-03:00",
-  "reference_date": "2026-12-30",
+  "generated_at": "2027-01-01T16:58:42.485055-03:00",
+  "reference_date": "2027-01-01",
   "source": {
     "name": "Cinemacenter",
     "homepage": "https://www.cinemacenter.com.ar/cartelera#contenido",
     "city": "Tucumán",
     "city_id": 13,
     "official_schedule_url": "https://www.cinemacenter.com.ar/pdf/horariospdf.php?cityId=13",
-    "pdf_sha256": "6ea3dee365ebe292ceea5e2a04e73746c4975bb6d37854c2bfce5d792581fd85"
+    "pdf_sha256": "4741aab52697e6e6c67d3606c7b3e7bbf5bec9db952e4f80924763cda6f7438b"
   },
   "cinema": {
     "name": "Cinemacenter Tucumán",
@@ -17,8 +17,8 @@
     "country": "Argentina"
   },
   "cartelera": {
-    "week_start": "2026-12-24",
-    "week_end": "2026-12-30",
+    "week_start": "2026-12-31",
+    "week_end": "2027-01-06",
     "movies": [
       {
         "id": "cinemacenter-tucuman-duna-parte-tres-2d-cast",
@@ -30,33 +30,57 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-24",
-        "week_end": "2026-12-30",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
-            "21:00"
-          ]
+          "sábado": [
+            "19:40"
+          ],
+          "domingo": [
+            "19:40"
+          ],
+          "lunes": [
+            "19:40"
+          ],
+          "martes": [
+            "19:40"
+          ],
+          "miércoles": []
         },
         "occurrences": [
           {
-            "date": "2026-12-30",
-            "time": "21:00",
-            "datetime": "2026-12-30T21:00:00",
-            "weekday": "miércoles"
+            "date": "2027-01-02",
+            "time": "19:40",
+            "datetime": "2027-01-02T19:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "19:40",
+            "datetime": "2027-01-03T19:40:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "19:40",
+            "datetime": "2027-01-04T19:40:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "19:40",
+            "datetime": "2027-01-05T19:40:00",
+            "weekday": "martes"
           }
         ],
         "cinemacenter_movie_id": 5777,
         "metadata": {
           "title": "DUNA: PARTE TRES - 2D CAST",
           "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-30",
+          "year": 2027,
+          "release_date": "2027-01-02",
           "duration_minutes": 150,
           "genres": [
             "Acción Drama Ciencia Ficción"
@@ -113,66 +137,196 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-24",
-        "week_end": "2026-12-30",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
-          "miércoles": [
-            "16:00",
-            "17:40",
+          "sábado": [
+            "16:30",
+            "17:10",
             "18:20",
-            "18:40",
-            "20:30",
-            "22:20",
-            "22:40"
+            "20:40",
+            "22:30"
+          ],
+          "domingo": [
+            "16:30",
+            "17:10",
+            "18:20",
+            "20:40",
+            "22:30"
+          ],
+          "lunes": [
+            "16:30",
+            "17:10",
+            "18:20",
+            "20:40",
+            "22:30"
+          ],
+          "martes": [
+            "16:30",
+            "17:10",
+            "18:20",
+            "20:40",
+            "22:30"
+          ],
+          "miércoles": [
+            "16:30",
+            "17:10",
+            "18:20",
+            "20:40",
+            "22:30"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-30",
-            "time": "16:00",
-            "datetime": "2026-12-30T16:00:00",
-            "weekday": "miércoles"
+            "date": "2027-01-02",
+            "time": "16:30",
+            "datetime": "2027-01-02T16:30:00",
+            "weekday": "sábado"
           },
           {
-            "date": "2026-12-30",
-            "time": "17:40",
-            "datetime": "2026-12-30T17:40:00",
-            "weekday": "miércoles"
+            "date": "2027-01-02",
+            "time": "17:10",
+            "datetime": "2027-01-02T17:10:00",
+            "weekday": "sábado"
           },
           {
-            "date": "2026-12-30",
+            "date": "2027-01-02",
             "time": "18:20",
-            "datetime": "2026-12-30T18:20:00",
+            "datetime": "2027-01-02T18:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "20:40",
+            "datetime": "2027-01-02T20:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "22:30",
+            "datetime": "2027-01-02T22:30:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "16:30",
+            "datetime": "2027-01-03T16:30:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "17:10",
+            "datetime": "2027-01-03T17:10:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "18:20",
+            "datetime": "2027-01-03T18:20:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "20:40",
+            "datetime": "2027-01-03T20:40:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "22:30",
+            "datetime": "2027-01-03T22:30:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "16:30",
+            "datetime": "2027-01-04T16:30:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "17:10",
+            "datetime": "2027-01-04T17:10:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "18:20",
+            "datetime": "2027-01-04T18:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "20:40",
+            "datetime": "2027-01-04T20:40:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "22:30",
+            "datetime": "2027-01-04T22:30:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "16:30",
+            "datetime": "2027-01-05T16:30:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "17:10",
+            "datetime": "2027-01-05T17:10:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "18:20",
+            "datetime": "2027-01-05T18:20:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "20:40",
+            "datetime": "2027-01-05T20:40:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "22:30",
+            "datetime": "2027-01-05T22:30:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "16:30",
+            "datetime": "2027-01-06T16:30:00",
             "weekday": "miércoles"
           },
           {
-            "date": "2026-12-30",
-            "time": "18:40",
-            "datetime": "2026-12-30T18:40:00",
+            "date": "2027-01-06",
+            "time": "17:10",
+            "datetime": "2027-01-06T17:10:00",
             "weekday": "miércoles"
           },
           {
-            "date": "2026-12-30",
-            "time": "20:30",
-            "datetime": "2026-12-30T20:30:00",
+            "date": "2027-01-06",
+            "time": "18:20",
+            "datetime": "2027-01-06T18:20:00",
             "weekday": "miércoles"
           },
           {
-            "date": "2026-12-30",
-            "time": "22:20",
-            "datetime": "2026-12-30T22:20:00",
+            "date": "2027-01-06",
+            "time": "20:40",
+            "datetime": "2027-01-06T20:40:00",
             "weekday": "miércoles"
           },
           {
-            "date": "2026-12-30",
-            "time": "22:40",
-            "datetime": "2026-12-30T22:40:00",
+            "date": "2027-01-06",
+            "time": "22:30",
+            "datetime": "2027-01-06T22:30:00",
             "weekday": "miércoles"
           }
         ],
@@ -180,8 +334,8 @@
         "metadata": {
           "title": "AVENGERS DOOMSDAY - 2D CAST",
           "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-30",
+          "year": 2027,
+          "release_date": "2027-01-02",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -234,24 +388,56 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "SUB",
-        "week_start": "2026-12-24",
-        "week_end": "2026-12-30",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
+          "sábado": [
+            "21:40"
+          ],
+          "domingo": [
+            "21:40"
+          ],
+          "lunes": [
+            "21:40"
+          ],
+          "martes": [
+            "21:40"
+          ],
           "miércoles": [
             "21:40"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-30",
+            "date": "2027-01-02",
             "time": "21:40",
-            "datetime": "2026-12-30T21:40:00",
+            "datetime": "2027-01-02T21:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "21:40",
+            "datetime": "2027-01-03T21:40:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "21:40",
+            "datetime": "2027-01-04T21:40:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "21:40",
+            "datetime": "2027-01-05T21:40:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "21:40",
+            "datetime": "2027-01-06T21:40:00",
             "weekday": "miércoles"
           }
         ],
@@ -259,8 +445,8 @@
         "metadata": {
           "title": "AVENGERS DOOMSDAY - 2D SUB",
           "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-30",
+          "year": 2027,
+          "release_date": "2027-01-02",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -313,24 +499,56 @@
         "status": "cartelera_vigente",
         "format": "3D",
         "language": "CAST",
-        "week_start": "2026-12-24",
-        "week_end": "2026-12-30",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
+          "sábado": [
+            "19:00"
+          ],
+          "domingo": [
+            "19:00"
+          ],
+          "lunes": [
+            "19:00"
+          ],
+          "martes": [
+            "19:00"
+          ],
           "miércoles": [
-            "19:20"
+            "19:00"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-30",
-            "time": "19:20",
-            "datetime": "2026-12-30T19:20:00",
+            "date": "2027-01-02",
+            "time": "19:00",
+            "datetime": "2027-01-02T19:00:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "19:00",
+            "datetime": "2027-01-03T19:00:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "19:00",
+            "datetime": "2027-01-04T19:00:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "19:00",
+            "datetime": "2027-01-05T19:00:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "19:00",
+            "datetime": "2027-01-06T19:00:00",
             "weekday": "miércoles"
           }
         ],
@@ -338,8 +556,8 @@
         "metadata": {
           "title": "AVENGERS DOOMSDAY - 2D CAST",
           "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-30",
+          "year": 2027,
+          "release_date": "2027-01-02",
           "duration_minutes": 165,
           "genres": [
             "Ciencia Ficción"
@@ -392,24 +610,56 @@
         "status": "cartelera_vigente",
         "format": "2D",
         "language": "CAST",
-        "week_start": "2026-12-24",
-        "week_end": "2026-12-30",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
         "schedule": {
           "jueves": [],
           "viernes": [],
-          "sábado": [],
-          "domingo": [],
-          "lunes": [],
-          "martes": [],
+          "sábado": [
+            "16:00"
+          ],
+          "domingo": [
+            "16:00"
+          ],
+          "lunes": [
+            "16:00"
+          ],
+          "martes": [
+            "16:00"
+          ],
           "miércoles": [
-            "18:10"
+            "16:00"
           ]
         },
         "occurrences": [
           {
-            "date": "2026-12-30",
-            "time": "18:10",
-            "datetime": "2026-12-30T18:10:00",
+            "date": "2027-01-02",
+            "time": "16:00",
+            "datetime": "2027-01-02T16:00:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "16:00",
+            "datetime": "2027-01-03T16:00:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "16:00",
+            "datetime": "2027-01-04T16:00:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "16:00",
+            "datetime": "2027-01-05T16:00:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "16:00",
+            "datetime": "2027-01-06T16:00:00",
             "weekday": "miércoles"
           }
         ],
@@ -417,8 +667,8 @@
         "metadata": {
           "title": "HECHIZO: BIENVENIDOS A HEXE - 2D CAST",
           "original_title": null,
-          "year": 2026,
-          "release_date": "2026-12-30",
+          "year": 2027,
+          "release_date": "2027-01-02",
           "duration_minutes": 109,
           "genres": [
             "Animación"
@@ -452,6 +702,529 @@
           ],
           "metadata_status": "complete_source",
           "cinemacenter_movie_id": 6132,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-jumanji-en-el-mundo-real-2d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "JUMANJI EN EL MUNDO REAL",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "CAST",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [
+            "17:00",
+            "19:30",
+            "22:10"
+          ],
+          "domingo": [
+            "17:00",
+            "19:30"
+          ],
+          "lunes": [
+            "17:00",
+            "19:30",
+            "22:10"
+          ],
+          "martes": [
+            "17:00",
+            "19:30",
+            "22:10"
+          ],
+          "miércoles": [
+            "17:00",
+            "19:30",
+            "22:10"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2027-01-02",
+            "time": "17:00",
+            "datetime": "2027-01-02T17:00:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "19:30",
+            "datetime": "2027-01-02T19:30:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "22:10",
+            "datetime": "2027-01-02T22:10:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "17:00",
+            "datetime": "2027-01-03T17:00:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "19:30",
+            "datetime": "2027-01-03T19:30:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "17:00",
+            "datetime": "2027-01-04T17:00:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "19:30",
+            "datetime": "2027-01-04T19:30:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "22:10",
+            "datetime": "2027-01-04T22:10:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "17:00",
+            "datetime": "2027-01-05T17:00:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "19:30",
+            "datetime": "2027-01-05T19:30:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "22:10",
+            "datetime": "2027-01-05T22:10:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "17:00",
+            "datetime": "2027-01-06T17:00:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "19:30",
+            "datetime": "2027-01-06T19:30:00",
+            "weekday": "miércoles"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "22:10",
+            "datetime": "2027-01-06T22:10:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 6190,
+        "metadata": {
+          "title": "JUMANJI EN EL MUNDO REAL - 2D CAST",
+          "original_title": null,
+          "year": 2027,
+          "release_date": "2027-01-02",
+          "duration_minutes": 121,
+          "genres": [
+            "Aventuras"
+          ],
+          "director": [
+            "Jake Kasdan"
+          ],
+          "cast": [
+            "Dwayne Johnson",
+            "Jack Black",
+            "Kevin Hart y Karen Gillan"
+          ],
+          "synopsis": "Esta Navidad, Dwayne Johnson, Kevin Hart, Jack Black y Karen Gillan vuelven a unirse en Jumanji: En El Mundo Real la divertidísima nueva entrega de la aclamada franquicia mundial de acción y aventura. Nuestros héroes lograron escapar de las traicioneras selvas de Jumanji en el pasado, pero esta vez la partida se juega aquí: el juego ha roto los límites de la consola para desatar el caos en nuestro propio mundo.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3672_img2.jpg",
+          "classification": "G - Audiencia General",
+          "nationality": "Estados Unidos",
+          "distributor": "UIP",
+          "trailer": "https://www.youtube.com/embed/iizTYuNtoSY",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6190-JUMANJI-EN-EL-MUNDO-REAL---2D-CAST",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Viernes 1 de Enero de 2027",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6190,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-jumanji-en-el-mundo-real-2d-sub",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "JUMANJI EN EL MUNDO REAL",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "SUB",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [],
+          "domingo": [
+            "22:10"
+          ],
+          "lunes": [],
+          "martes": [],
+          "miércoles": []
+        },
+        "occurrences": [
+          {
+            "date": "2027-01-03",
+            "time": "22:10",
+            "datetime": "2027-01-03T22:10:00",
+            "weekday": "domingo"
+          }
+        ],
+        "cinemacenter_movie_id": 6191,
+        "metadata": {
+          "title": "JUMANJI EN EL MUNDO REAL - 2D SUB",
+          "original_title": null,
+          "year": 2027,
+          "release_date": "2027-01-03",
+          "duration_minutes": 121,
+          "genres": [
+            "Aventuras"
+          ],
+          "director": [
+            "Jake Kasdan"
+          ],
+          "cast": [
+            "Dwayne Johnson",
+            "Jack Black",
+            "Kevin Hart y Karen Gillan"
+          ],
+          "synopsis": "Esta Navidad, Dwayne Johnson, Kevin Hart, Jack Black y Karen Gillan vuelven a unirse en Jumanji: En El Mundo Real la divertidísima nueva entrega de la aclamada franquicia mundial de acción y aventura. Nuestros héroes lograron escapar de las traicioneras selvas de Jumanji en el pasado, pero esta vez la partida se juega aquí: el juego ha roto los límites de la consola para desatar el caos en nuestro propio mundo.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3672_img2.jpg",
+          "classification": "G - Audiencia General",
+          "nationality": "Estados Unidos",
+          "distributor": "UIP",
+          "trailer": "https://www.youtube.com/embed/iizTYuNtoSY",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6191-JUMANJI-EN-EL-MUNDO-REAL---2D-SUB",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Viernes 1 de Enero de 2027",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6191,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-jumanji-en-el-mundo-real-3d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "JUMANJI EN EL MUNDO REAL",
+        "status": "cartelera_vigente",
+        "format": "3D",
+        "language": "CAST",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [
+            "16:20"
+          ],
+          "domingo": [
+            "16:20"
+          ],
+          "lunes": [
+            "16:20"
+          ],
+          "martes": [
+            "16:20"
+          ],
+          "miércoles": [
+            "16:20"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2027-01-02",
+            "time": "16:20",
+            "datetime": "2027-01-02T16:20:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "16:20",
+            "datetime": "2027-01-03T16:20:00",
+            "weekday": "domingo"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "16:20",
+            "datetime": "2027-01-04T16:20:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "16:20",
+            "datetime": "2027-01-05T16:20:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "16:20",
+            "datetime": "2027-01-06T16:20:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 6190,
+        "metadata": {
+          "title": "JUMANJI EN EL MUNDO REAL - 2D CAST",
+          "original_title": null,
+          "year": 2027,
+          "release_date": "2027-01-02",
+          "duration_minutes": 121,
+          "genres": [
+            "Aventuras"
+          ],
+          "director": [
+            "Jake Kasdan"
+          ],
+          "cast": [
+            "Dwayne Johnson",
+            "Jack Black",
+            "Kevin Hart y Karen Gillan"
+          ],
+          "synopsis": "Esta Navidad, Dwayne Johnson, Kevin Hart, Jack Black y Karen Gillan vuelven a unirse en Jumanji: En El Mundo Real la divertidísima nueva entrega de la aclamada franquicia mundial de acción y aventura. Nuestros héroes lograron escapar de las traicioneras selvas de Jumanji en el pasado, pero esta vez la partida se juega aquí: el juego ha roto los límites de la consola para desatar el caos en nuestro propio mundo.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3672_img2.jpg",
+          "classification": "G - Audiencia General",
+          "nationality": "Estados Unidos",
+          "distributor": "UIP",
+          "trailer": "https://www.youtube.com/embed/iizTYuNtoSY",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6190-JUMANJI-EN-EL-MUNDO-REAL---2D-CAST",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Viernes 1 de Enero de 2027",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6190,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-sanguine-sangre-maldita-2d-cast",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "SANGUINE SANGRE MALDITA",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "CAST",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [
+            "22:40"
+          ],
+          "domingo": [],
+          "lunes": [
+            "22:40"
+          ],
+          "martes": [
+            "22:40"
+          ],
+          "miércoles": [
+            "22:40"
+          ]
+        },
+        "occurrences": [
+          {
+            "date": "2027-01-02",
+            "time": "22:40",
+            "datetime": "2027-01-02T22:40:00",
+            "weekday": "sábado"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "22:40",
+            "datetime": "2027-01-04T22:40:00",
+            "weekday": "lunes"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "22:40",
+            "datetime": "2027-01-05T22:40:00",
+            "weekday": "martes"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "22:40",
+            "datetime": "2027-01-06T22:40:00",
+            "weekday": "miércoles"
+          }
+        ],
+        "cinemacenter_movie_id": 6193,
+        "metadata": {
+          "title": "SANGUINE SANGRE MALDITA - 2D CAST",
+          "original_title": null,
+          "year": 2027,
+          "release_date": "2027-01-02",
+          "duration_minutes": 103,
+          "genres": [
+            "Terror"
+          ],
+          "director": [
+            "Marion Le Corroller"
+          ],
+          "cast": [
+            "Mara Taquin",
+            "Karin Viard",
+            "Kim Higelin",
+            "Sami Outalbali"
+          ],
+          "synopsis": "Margot es una joven interna que trabaja en una de las salas de urgencias más exigentes del país. Mientras intenta sobrevivir a la presión de un entorno laboral extremo, comienzan a llegar pacientes de su misma edad afectados por una extraña condición. A medida que los síntomas se multiplican, Margot descubre que su propio cuerpo está comenzando a cambiar de formas imposibles de explicar.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3689_img2.jpg",
+          "classification": "R17 - Restringida para menores de 17 años",
+          "nationality": "Francia",
+          "distributor": "BF + PARIS FILM",
+          "trailer": "https://www.youtube.com/embed/L-TXzml_nT4",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6193-SANGUINE-SANGRE-MALDITA---2D-CAST",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 31 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6193,
+          "cinemacenter_cinema_id": null,
+          "cinemacenter_city_id": 13,
+          "cinemacenter_ficha_source": "direct_ficha_link",
+          "release_date_source": "Cinemacenter cartelera Tucumán"
+        }
+      },
+      {
+        "id": "cinemacenter-tucuman-sanguine-sangre-maldita-2d-sub",
+        "source": "cinemacenter",
+        "source_url": "https://www.cinemacenter.com.ar/cartelera#contenido",
+        "cinema": "Cinemacenter Tucumán",
+        "city": "San Miguel de Tucumán",
+        "title": "SANGUINE SANGRE MALDITA",
+        "status": "cartelera_vigente",
+        "format": "2D",
+        "language": "SUB",
+        "week_start": "2026-12-31",
+        "week_end": "2027-01-06",
+        "schedule": {
+          "jueves": [],
+          "viernes": [],
+          "sábado": [],
+          "domingo": [
+            "22:40"
+          ],
+          "lunes": [],
+          "martes": [],
+          "miércoles": []
+        },
+        "occurrences": [
+          {
+            "date": "2027-01-03",
+            "time": "22:40",
+            "datetime": "2027-01-03T22:40:00",
+            "weekday": "domingo"
+          }
+        ],
+        "cinemacenter_movie_id": 6195,
+        "metadata": {
+          "title": "SANGUINE SANGRE MALDITA - 2D SUB",
+          "original_title": null,
+          "year": 2027,
+          "release_date": "2027-01-03",
+          "duration_minutes": 103,
+          "genres": [
+            "Terror"
+          ],
+          "director": [
+            "Marion Le Corroller"
+          ],
+          "cast": [
+            "Mara Taquin",
+            "Karin Viard",
+            "Kim Higelin",
+            "Sami Outalbali"
+          ],
+          "synopsis": "Margot es una joven interna que trabaja en una de las salas de urgencias más exigentes del país. Mientras intenta sobrevivir a la presión de un entorno laboral extremo, comienzan a llegar pacientes de su misma edad afectados por una extraña condición. A medida que los síntomas se multiplican, Margot descubre que su propio cuerpo está comenzando a cambiar de formas imposibles de explicar.",
+          "poster": "https://www.cinemacenter.com.ar/img_movies/3689_img2.jpg",
+          "classification": "R17 - Restringida para menores de 17 años",
+          "nationality": "Francia",
+          "distributor": "BF + PARIS FILM",
+          "trailer": "https://www.youtube.com/embed/L-TXzml_nT4",
+          "source_url": "https://www.cinemacenter.com.ar/ficha/6195-SANGUINE-SANGRE-MALDITA---2D-SUB",
+          "source": "Cinemacenter",
+          "trailer_source": "iframe",
+          "metadata_missing": [],
+          "metadata_unavailable_on_source": [
+            "original_title"
+          ],
+          "metadata_warnings": [
+            "Fecha de estreno de Cinemacenter no válida: Jueves 31 de Diciembre de 2026",
+            "La fecha de estreno de la ficha no se utiliza; se usa la primera fecha de cartelera de Tucumán."
+          ],
+          "metadata_status": "complete_source",
+          "cinemacenter_movie_id": 6195,
           "cinemacenter_cinema_id": null,
           "cinemacenter_city_id": 13,
           "cinemacenter_ficha_source": "direct_ficha_link",
@@ -504,9 +1277,9 @@
   ],
   "mi_boleteria_url": "https://www.miboleteria.com.ar",
   "summary": {
-    "cartelera_total": 5,
-    "metadata_con_movie_id": 5,
-    "metadata_ok": 5,
+    "cartelera_total": 10,
+    "metadata_con_movie_id": 10,
+    "metadata_ok": 10,
     "metadata_failures": 0,
     "metadata_source": "Cinemacenter-only",
     "failures": []
